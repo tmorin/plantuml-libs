@@ -60,6 +60,7 @@ jobs:
           overwrite: true
           path: |
             .cache/tmorin-plantuml-libs.zip
+          retention-days: 3
 
   GithubRelease:
     name: "Github Release"
@@ -122,6 +123,7 @@ jobs:
           overwrite: true
           path: |
             tmorin-plantuml-public.zip
+          retention-days: 3
       - name: "Publish Github Pages"
         uses: peaceiris/actions-gh-pages@v4
         with:

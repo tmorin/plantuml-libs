@@ -49,6 +49,7 @@ jobs:
             .workdir/tmp.tar
             .workdir/source
             .workdir/library.yaml
+          retention-days: 3
 
   generate-distribution:
     name: Generate the distribution
@@ -78,6 +79,7 @@ jobs:
           name: distribution
           overwrite: true
           path: distribution.tar
+          retention-days: 3
 
   push-distribution:
     name: Push the distribution
