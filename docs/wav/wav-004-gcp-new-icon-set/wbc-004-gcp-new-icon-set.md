@@ -1,7 +1,7 @@
 ---
 type: wbc
 wave: 004
-status: planned
+status: completed
 date: 2026-12-04
 related:
   - https://github.com/tmorin/plantuml-libs/issues/98

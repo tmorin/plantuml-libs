@@ -1,7 +1,7 @@
 ---
 type: wave
 wave: 004
-status: planned
+status: completed
 date: 2026-12-04
 related:
   - docs/wav/wav-004-gcp-new-icon-set/wbc-004-gcp-new-icon-set.md
@@ -54,7 +54,7 @@ ready for a major release.
 wave_manifest:
   wave: 004
   slug: gcp-new-icon-set
-  status: planned
+  status: completed
   sources: []
   phases:
     - id: P1
@@ -73,7 +73,7 @@ wave_manifest:
       slug: gcp-new-icon-package
       phase: P1
       depends_on: []
-      run: null
+      run: 0018
       delegation: hard_judgment
       delegation_reason: 'data deletion or migration: removes public URNs'
       focus: 'a diagram author gets Google current icons, named as Google names them'
@@ -81,7 +81,7 @@ wave_manifest:
       slug: distribution-regen-gcp-on-ci
       phase: P2
       depends_on: [W-1]
-      run: null
+      run: 0019
       delegation: standard
       focus: 'the committed distribution/gcp shows the new icons'
 ```
