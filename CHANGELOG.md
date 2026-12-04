@@ -2,6 +2,19 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+## [19.0.0](https://github.com/tmorin/plantuml-libs/compare/v18.3.0...v19.0.0) (2026-12-04)
+
+
+### ⚠ BREAKING CHANGES
+
+* **gcp:** replace the legacy icons with Google's current icon set. `gcp/Item/*` is removed: use `gcp/Core/*` (core products) or `gcp/Category/*` (product categories). `gcp/Group/*` is unchanged.
+
+### Features
+
+* **gcp:** refresh the package ([ae0eaf0](https://github.com/tmorin/plantuml-libs/commit/ae0eaf0f5c85a5651777eb626089e9ce1e97a89a))
+* **gcp:** replace the legacy icons with Google's current icon set ([25874e7](https://github.com/tmorin/plantuml-libs/commit/25874e7736e0442b0660d9f9fa709410cd3a84d1))
+* **gcp:** upgrade to latest ([be9b663](https://github.com/tmorin/plantuml-libs/commit/be9b66352966582c4da3945f87ad3ff918919a9b))
+
 ## [18.3.0](https://github.com/tmorin/plantuml-libs/compare/v18.2.0...v18.3.0) (2026-11-11)
 
 
