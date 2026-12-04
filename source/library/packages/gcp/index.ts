@@ -4,7 +4,7 @@ import {
   PackageContext,
   PackageFactory,
 } from "../../../generator/workdir/factories"
-import { Item, Package } from "../../../generator/workdir/manifest"
+import { Item, Module, Package } from "../../../generator/workdir/manifest"
 import { fetchArchive } from "../../../generator/workdir/archive"
 import { getAbsoluteImagePath } from "../../../generator/workdir/paths"
 import { toCamelCase, toSnakeCase } from "../../../generator/workdir/naming"
@@ -14,70 +14,78 @@ import {
 } from "../../../generator/workdir/discovery"
 
 // https://cloud.google.com/icons/
-// Google restructured its icon library in 2024-2025, splitting it into a new
-// "category icons" set, a new "core product icons" set, and this "legacy
-// console icons" set — the direct, content-preserving continuation of the
-// old fixed URL above (`google-cloud-icons.zip`), which now returns HTTP 404.
-// The legacy set keeps this package's expected flat `<name>/<name>.svg`
-// layout; GCP publishes no version string or dated URL to pin against, so
-// this comment is the closest available freshness checkpoint.
-// Last verified: 2026-10-04 — 216 icons, 22 groups (unchanged from the prior
-// checked-in distribution). See run 0006's TDD/prg for the full comparison:
-// docs/wav/wav-001-dependency-ci-refresh/run/run-0006-gcp-icons-refresh/
-const ICONS_URL =
-  "https://services.google.com/fh/files/misc/google-cloud-legacy-icons.zip"
+// The package mirrors two of Google's archives, the core products icons
+// (gcp/Core) and the category icons (gcp/Category). Both are laid out as
+// `<root>/<folder>/SVG/<file>.svg`, and the folder gives the item its name.
+// GCP publishes no version string or dated URL to pin against, so this comment
+// is the closest available freshness checkpoint.
+// Last verified: 2026-12-04 — 19 core products icons, 26 category icons.
+const CORE_ICONS_URL =
+  "https://services.google.com/fh/files/misc/core-products-icons.zip"
+const CATEGORY_ICONS_URL =
+  "https://services.google.com/fh/files/misc/category-icons.zip"
+const HOWTO = "doc/howto.upgrade-gcp-package.md"
 
 export class GcpFactory implements PackageFactory {
   getUrn(): string {
     return "gcp"
   }
 
-  private getItemUrn(imageSrcPath: string) {
-    const parts = imageSrcPath
-      .split(P.sep)
-      .slice(1)
-      .map((part) =>
-        part
-          .replace(/&/g, " ")
-          .replace(/ /g, "-")
-          .replace(/-512/g, "")
-          .replace(/-color/g, "")
-          .replace(/\.svg$/g, "")
+  private getItemUrn(
+    moduleUrn: string,
+    url: string,
+    relativeImagePath: string,
+  ) {
+    const parts = relativeImagePath.split(P.sep)
+    if (parts.length !== 4 || parts[2] !== "SVG") {
+      throw new Error(
+        `GCP icon discovery found (${relativeImagePath}) in (${url}), expected <root>/<folder>/SVG/<file>.svg — see ${HOWTO}`,
       )
-      .map(toCamelCase)
-      .filter((part) => !!part)
-    const name = parts[parts.length - 1].replace(/^[0-9]/, (s) => `_${s}`)
-    return `${this.getUrn()}/Item/${[...parts.slice(0, -1), name].join("/")}`
+    }
+    const name = toCamelCase(parts[1]).replace(/^[0-9]/, (s) => `_${s}`)
+    return `${moduleUrn}/${name}`
   }
 
   private async discover(
     context: PackageContext,
+    moduleUrn: string,
+    url: string,
     cwd: string,
-    globPattern: string
   ): Promise<Array<Item>> {
     const discoveredSvg = (
-      await glob(globPattern, {
+      await glob("**/*.svg", {
         cwd,
         nodir: true,
       })
     ).sort()
-    context.info(
-      "discovered %s pictures file from %s",
-      discoveredSvg.length,
-      cwd
-    )
+    context.info("found (%s) icons for %s", discoveredSvg.length, moduleUrn)
+    if (discoveredSvg.length === 0) {
+      throw new Error(
+        `GCP icon discovery returned 0 icons from (${url}) — upstream may have moved or changed structure again; see ${HOWTO}`,
+      )
+    }
+
+    // two files must never share a URN, one of them would be lost
+    const filesByUrn = new Map<string, string>()
 
     return discoveredSvg.map((relativeImagePathToGlob) => {
       const absoluteImagePath = getAbsoluteImagePath(
         context,
         cwd,
-        relativeImagePathToGlob
+        relativeImagePathToGlob,
       )
       const imageSrcPath = P.relative(
         context.absoluteDstYamlDirPath,
-        absoluteImagePath
+        absoluteImagePath,
       )
-      const itemUrn = this.getItemUrn(relativeImagePathToGlob)
+      const itemUrn = this.getItemUrn(moduleUrn, url, relativeImagePathToGlob)
+      const otherImagePath = filesByUrn.get(itemUrn)
+      if (otherImagePath) {
+        throw new Error(
+          `GCP icon discovery derived (${itemUrn}) from both (${otherImagePath}) and (${relativeImagePathToGlob}) in (${url}) — see ${HOWTO}`,
+        )
+      }
+      filesByUrn.set(itemUrn, relativeImagePathToGlob)
       return {
         urn: itemUrn,
         icon: {
@@ -105,26 +113,35 @@ export class GcpFactory implements PackageFactory {
     })
   }
 
-  async create(context: PackageContext): Promise<Package> {
-    const iconsZipPath = P.join(context.pkgTmpDirPath, "icons.zip")
-    const iconsZipDst = P.join(context.pkgTmpDirPath, "icons")
-    await fetchArchive(context, ICONS_URL, iconsZipPath, iconsZipDst)
+  private async createIconModule(
+    context: PackageContext,
+    name: "Core" | "Category",
+    url: string,
+  ): Promise<Module> {
+    const cacheName = name.toLowerCase()
+    const zipPath = P.join(context.pkgTmpDirPath, `${cacheName}.zip`)
+    const zipDst = P.join(context.pkgTmpDirPath, cacheName)
+    await fetchArchive(context, url, zipPath, zipDst)
 
-    const iconItems: Array<Item> = await this.discover(
+    const urn = `${this.getUrn()}/${name}`
+    return { urn, items: await this.discover(context, urn, url, zipDst) }
+  }
+
+  async create(context: PackageContext): Promise<Package> {
+    const coreModule = await this.createIconModule(
       context,
-      iconsZipDst,
-      "**/*.svg"
+      "Core",
+      CORE_ICONS_URL,
     )
-    context.info("found (%s) icons", iconItems.length)
-    if (iconItems.length === 0) {
-      throw new Error(
-        `GCP icon discovery returned 0 icons from (${ICONS_URL}) — upstream may have moved or changed structure again; see doc/howto.upgrade-gcp-package.md`
-      )
-    }
+    const categoryModule = await this.createIconModule(
+      context,
+      "Category",
+      CATEGORY_ICONS_URL,
+    )
 
     const groupItems: Array<Item> = await csvToCustomGroups(
       this,
-      P.join(__dirname, "groups.csv")
+      P.join(__dirname, "groups.csv"),
     )
     context.info("found (%s) groups", groupItems.length)
 
@@ -134,10 +151,8 @@ export class GcpFactory implements PackageFactory {
         bootstrap: `${this.getUrn()}/bootstrap.tera`,
       },
       modules: [
-        {
-          urn: `${this.getUrn()}/Item`,
-          items: unifyItems(iconItems),
-        },
+        coreModule,
+        categoryModule,
         {
           urn: `${this.getUrn()}/Group`,
           items: unifyItems(groupItems),
