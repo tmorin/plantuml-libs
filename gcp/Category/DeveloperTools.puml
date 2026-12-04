@@ -1,0 +1,24 @@
+' definition of the Item gcp/Category/DeveloperTools
+
+sprite $DeveloperToolsXs [10x10/16z] JS510GD140GXQdlYttA-1puU1Je3bYR4Ue4HjXyDPrpeXkVZ3m
+
+sprite $DeveloperToolsSm [12x12/16z] LSk55GD120JGZ-rB_mt7pd56F2BFGJIPW2uPG3NnYae4EWx6863DsamqivceyCU30v8UyG4
+
+sprite $DeveloperToolsMd [16x16/16z] XKw30G1H2CtOV-3FCxDxy4-6tJfk1MqXsZw0USw3blcvaZr5SpFVLnoNxfPk9ChQKygHEkCuI357TIhaik80BAEnhFloPuE4y4uL
+
+sprite $DeveloperToolsLg [20x20/16z] {
+ZOw50SKm24I3m_u3Lv3lqdWUShUk3-1-w0FKWYgFcPBGdylzJ8ad99bYz8OM-G6bXB0GAfd7Q3V2l7yWm1loZbWS4yPJ3hOZCvxGoXGxQzWJZDM0B9ay209h
+Mwm3pNYA6DRriGC
+}
+
+!procedure DeveloperTools($id, $name="", $tech="", $desc="")
+  IconElement($id, 'IconElement', 'gcp/Category/DeveloperTools', $name, $tech, $desc)
+!endprocedure
+
+!procedure DeveloperToolsCard($id, $funcName="", $content="")
+  IconCardElement($id, 'IconCardElement', '<$DeveloperToolsLg>', '', $funcName, $content)
+!endprocedure
+
+!procedure DeveloperToolsGroup($id, $name='Developer Tools', $tech='')
+  IconGroupElement($id, 'IconGroupElement', '<$DeveloperToolsLg>', $name, $tech)
+!endprocedure

@@ -1,0 +1,24 @@
+' definition of the Item gcp/Category/Containers
+
+sprite $ContainersXs [10x10/16z] FOk50O104CDIOV-HWTUSI_cHM4GAFxcv5QWFc3GXuAK8P7KzYWPGVyJ4vkS3
+
+sprite $ContainersSm [12x12/16z] JSw54G0W241H-jn_OZzdvpD1kgZAAMxcIsjsOuYnjaQmRSKM0tQECi4oPtAjkXosR5YysWMxH2tzEKm
+
+sprite $ContainersMd [16x16/16z] RSg55GD1409Gnad_3MVrdDK_3tp68koKP8EbBBhVNevd3DZlp9pCB074O3ICAxfxFQgoDxPXXfjLlnpTr6tzDKEgPBY_8qetyzxRSTBncJy
+
+sprite $ContainersLg [20x20/16z] {
+XP250GCn24Nx8TZ-2pTkbOlduRp-3AZYGcA0oKwIShbOqo2aCjMLwgrEou9TcoldQU9kbG7kA2zO47MMWuJaHwIYsLbHSRVoM7hbofetOtvWUZBlEIz6hZrt
+GsFGcEbBI64bopLWeHfsTP3Cw5_Ftm
+}
+
+!procedure Containers($id, $name="", $tech="", $desc="")
+  IconElement($id, 'IconElement', 'gcp/Category/Containers', $name, $tech, $desc)
+!endprocedure
+
+!procedure ContainersCard($id, $funcName="", $content="")
+  IconCardElement($id, 'IconCardElement', '<$ContainersLg>', '', $funcName, $content)
+!endprocedure
+
+!procedure ContainersGroup($id, $name='Containers', $tech='')
+  IconGroupElement($id, 'IconGroupElement', '<$ContainersLg>', $name, $tech)
+!endprocedure

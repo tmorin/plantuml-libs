@@ -1,0 +1,21 @@
+' definition of the Item gcp/Category/Compute
+
+sprite $ComputeXs [10x10/16z] FSP70S1040EnsMBpPvnSrqjCmL5wonjw9o7JSufvbgROyWQz1TCF
+
+sprite $ComputeSm [12x12/16z] ROwr0G0n30FFlF_4ZucgN6Esn8SXV12LIXFbReojYm3tx6yvpB_6XpNcXsEo4ACDMRW1
+
+sprite $ComputeMd [16x16/16z] ROs54KKn3CFa2pJTV-2FZmew2XZOeyv0rh2QvQ0Esg1csDsWCY8kDKYoGvE6VZATuUu5vjmqI8OzD3IQyQIIWIxsl04
+
+sprite $ComputeLg [20x20/16z] VSs52G1134JHkFJVyFcjxs3XmIUmNU90CXhPQ8RHcpBqHWQ36Pv6RIbmMcP6IYc_o_-IXelidCTvYRQVJqE3PXXNETXPzdQMlQNHQ0AZmNO7
+
+!procedure Compute($id, $name="", $tech="", $desc="")
+  IconElement($id, 'IconElement', 'gcp/Category/Compute', $name, $tech, $desc)
+!endprocedure
+
+!procedure ComputeCard($id, $funcName="", $content="")
+  IconCardElement($id, 'IconCardElement', '<$ComputeLg>', '', $funcName, $content)
+!endprocedure
+
+!procedure ComputeGroup($id, $name='Compute', $tech='')
+  IconGroupElement($id, 'IconGroupElement', '<$ComputeLg>', $name, $tech)
+!endprocedure

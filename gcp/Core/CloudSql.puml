@@ -1,0 +1,24 @@
+' definition of the Item gcp/Core/CloudSql
+
+sprite $CloudSqlXs [10x10/16z] JOdN0K0X20F9nLVsNrZA5wT0IcpamzoZ27wNAW2LegLfDMWhB35jwxwB1
+
+sprite $CloudSqlSm [12x12/16z] NKg54S1028lLzb-uv3XzD8Qp72wW23ekZAfStrfIDiIOSttr4YERhEC8fK1rDhxwPN8EMgiVzGC
+
+sprite $CloudSqlMd [16x16/16z] ZKs50GD138h3xJzm--uMLv1hqNqNHVZScLi_I-Hm5M7Zt5kRYl1kpN4jVT98wr-6zw8FLuHDY8u2P_nXhDeTWkCaMAerurMFLsFise5fkfhn39suV94_
+
+sprite $CloudSqlLg [20x20/16z] {
+bL3L0GCn2CNXTVzzsruydvVW3lJoSQRS5Z5J0vnNY9eqHRnIcqdDbblgapIjqdWXU7SmKqVfr0DDr17QSoMHSWaqAyMPsqLtldDZvkvGie8vQWqQhIv7S0jD
+kaRbGDaQsG6pQZTOhoK9lNm_
+}
+
+!procedure CloudSql($id, $name="", $tech="", $desc="")
+  IconElement($id, 'IconElement', 'gcp/Core/CloudSql', $name, $tech, $desc)
+!endprocedure
+
+!procedure CloudSqlCard($id, $funcName="", $content="")
+  IconCardElement($id, 'IconCardElement', '<$CloudSqlLg>', '', $funcName, $content)
+!endprocedure
+
+!procedure CloudSqlGroup($id, $name='Cloud Sql', $tech='')
+  IconGroupElement($id, 'IconGroupElement', '<$CloudSqlLg>', $name, $tech)
+!endprocedure

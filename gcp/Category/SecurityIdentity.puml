@@ -1,0 +1,24 @@
+' definition of the Item gcp/Category/SecurityIdentity
+
+sprite $SecurityIdentityXs [10x10/16z] JSQ75S0W24LHVZlPV-FOzIbmwmtYX4b23Mr05Ajzj9QSeVhQKggNfffvuFO3
+
+sprite $SecurityIdentitySm [12x12/16z] NSQ73S1030EnioKzil_2wPrev4-wbohrtb784A14jdNj5sMQunb60551ssocWXeSeZQNRluM
+
+sprite $SecurityIdentityMd [16x16/16z] ZSUt0O103C10EPlz1oQ3srUbOwceT4Qj866Fj0s953GL81HAP0FnrshWDYQWO9pP_Lc3KB325O0g1R0AdfxnZ-0DQKpQAInr
+
+sprite $SecurityIdentityLg [20x20/16z] {
+bSv50e1030F0IbBv_uDnvxI1jUabCXYD-4d34s_XUdfSokBgQGyjNHvfthwE3bjMB6xRvRPSB_qsS7doRHRPPGzpqN1Lj8aTvgMXwyLQmuw2KJYQ1kLklOqr
+87UyiVMMPxI28Ty0CfeP
+}
+
+!procedure SecurityIdentity($id, $name="", $tech="", $desc="")
+  IconElement($id, 'IconElement', 'gcp/Category/SecurityIdentity', $name, $tech, $desc)
+!endprocedure
+
+!procedure SecurityIdentityCard($id, $funcName="", $content="")
+  IconCardElement($id, 'IconCardElement', '<$SecurityIdentityLg>', '', $funcName, $content)
+!endprocedure
+
+!procedure SecurityIdentityGroup($id, $name='Security Identity', $tech='')
+  IconGroupElement($id, 'IconGroupElement', '<$SecurityIdentityLg>', $name, $tech)
+!endprocedure

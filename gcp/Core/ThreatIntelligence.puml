@@ -1,0 +1,24 @@
+' definition of the Item gcp/Core/ThreatIntelligence
+
+sprite $ThreatIntelligenceXs [10x10/16z] JOc70S0m2CEmeEF_YsleYXB08txI8xNIsGehwh3gjAYTKPbaOuLVoCerA8RfLYu
+
+sprite $ThreatIntelligenceSm [12x12/16z] NOo50G0n30AJexB_nX_QzxW0yJPSClSorwmrZrgIy2Bwh3k6DTGcMPllafC2GNqKo88zQrbSB-3FDgFZPmS
+
+sprite $ThreatIntelligenceMd [16x16/16z] XOY5OKLH38NWHb_ttxVkzebokCabm8buTPy387tr5Kp9Pv-JTm8XyUnCN9v3FhjbkUlXgS0qRUdd1sY6gYwM1cZFeC1vTfSpcGiX06T5ES4hTcTsomVAxpm
+
+sprite $ThreatIntelligenceLg [20x20/16z] {
+bOzNWaCn2CGqZ4F9_G-yfBxVZTpb1lmRntkqBdT_IvtpjJ7cO-Fh9W0Vm-VaX9-IE2jXSPErqYACnL9cE2kFECWi7T5KtjUyz59IqI6fN_CbpU2MvZb95XTv
+MzacaZ8i8-R64X3zYHbogYQlv3aZa222Bp5boJNhBfnL6Vp67m
+}
+
+!procedure ThreatIntelligence($id, $name="", $tech="", $desc="")
+  IconElement($id, 'IconElement', 'gcp/Core/ThreatIntelligence', $name, $tech, $desc)
+!endprocedure
+
+!procedure ThreatIntelligenceCard($id, $funcName="", $content="")
+  IconCardElement($id, 'IconCardElement', '<$ThreatIntelligenceLg>', '', $funcName, $content)
+!endprocedure
+
+!procedure ThreatIntelligenceGroup($id, $name='Threat Intelligence', $tech='')
+  IconGroupElement($id, 'IconGroupElement', '<$ThreatIntelligenceLg>', $name, $tech)
+!endprocedure

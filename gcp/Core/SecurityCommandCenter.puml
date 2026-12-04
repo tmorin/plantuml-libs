@@ -1,0 +1,24 @@
+' definition of the Item gcp/Core/SecurityCommandCenter
+
+sprite $SecurityCommandCenterXs [10x10/16z] LOp50O1G048VyNN_YUsaJ_32JJSP0XBaq1ZdwWnJ0aQ9261i2Y39yNt43oi
+
+sprite $SecurityCommandCenterSm [12x12/16z] NOU50OHG5CDI-RB_mkS2v4bJJlG3u42UPx3UhgSRZ-6NQtN3wX9WcfGyFT32152GcE9TqY4-o5ov0m
+
+sprite $SecurityCommandCenterMd [16x16/16z] ZOo50KLH24B1Tl-1VxxkSrC5i8SJlpBImwi-L_gtpk-bEdqNTOorLCbK4soo2Fxgg6m5jAD-jHAinLnaz9lYYmtvBFonN_rr31ZLj8a9iJ0yuWq
+
+sprite $SecurityCommandCenterLg [20x20/16z] {
+bOw50K8n30NZqlq7fY-umpLwN-btl43cD1_5BHkEOFJYSKN0RDetnvdyu6IvBzb37bqpSocH5eQJgwgUvp2C8ySZldlkuUGC1V_CU8W6KTI8gKv7ZC__fprY
+f1oTDTDLAbn2NL7pAAS7HEXV3W
+}
+
+!procedure SecurityCommandCenter($id, $name="", $tech="", $desc="")
+  IconElement($id, 'IconElement', 'gcp/Core/SecurityCommandCenter', $name, $tech, $desc)
+!endprocedure
+
+!procedure SecurityCommandCenterCard($id, $funcName="", $content="")
+  IconCardElement($id, 'IconCardElement', '<$SecurityCommandCenterLg>', '', $funcName, $content)
+!endprocedure
+
+!procedure SecurityCommandCenterGroup($id, $name='Security Command Center', $tech='')
+  IconGroupElement($id, 'IconGroupElement', '<$SecurityCommandCenterLg>', $name, $tech)
+!endprocedure

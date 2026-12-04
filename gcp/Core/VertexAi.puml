@@ -1,0 +1,21 @@
+' definition of the Item gcp/Core/VertexAi
+
+sprite $VertexAiXs [10x10/16z] NOc55G0W44BvFDr_P3klICLX04ieqsOeTqX3Rejb2uQatQgiRoe
+
+sprite $VertexAiSm [12x12/16z] VOk50G1H249ziF_Cbx_BbeX3yDONqdFel-qNVucyhEhHUwF_4Fy3OP8R_5_PtiSD
+
+sprite $VertexAiMd [16x16/16z] XOp50S0m3CHawFuZ5rLwMU4SC1FndjuIydbr7KhilE_t1Kjpw5IRjgkA7-fgNho-6qG7cUSXLIXAjEB81W
+
+sprite $VertexAiLg [20x20/16z] bOxL0G0X34DJtN_aEoJe5mzjgdZ0ZJypJ7HS4-T5CgZDt8XgCexQ5PS9AQyKRqU4Or2RVGsH5CmPv-MYON27qIfX0YdQ_p2m_efMlQGQCsY6Zg296bxv
+
+!procedure VertexAi($id, $name="", $tech="", $desc="")
+  IconElement($id, 'IconElement', 'gcp/Core/VertexAi', $name, $tech, $desc)
+!endprocedure
+
+!procedure VertexAiCard($id, $funcName="", $content="")
+  IconCardElement($id, 'IconCardElement', '<$VertexAiLg>', '', $funcName, $content)
+!endprocedure
+
+!procedure VertexAiGroup($id, $name='Vertex Ai', $tech='')
+  IconGroupElement($id, 'IconGroupElement', '<$VertexAiLg>', $name, $tech)
+!endprocedure

@@ -1,0 +1,21 @@
+' definition of the Item gcp/Category/Migration
+
+sprite $MigrationXs [10x10/16z] Oq02ZCnCGC0CP361-SmW0XkBbHN6OWQnM40Op6C4QSK
+
+sprite $MigrationSm [12x12/16z] Oq05JCnWm0XYiq24M444Cn33XN2mcTdO4EAi23OhI3SBApEO2GUC35W1
+
+sprite $MigrationMd [16x16/16z] XOp50S1020HnwB_XUCvbVgim0Zy-gS9omu6lXWyTQseqRBIPMvMJUwMLtjmUZLTuQNRpLzQlbTno0W
+
+sprite $MigrationLg [20x20/16z] fOt50GG130A9aluRFbbtdIUAEsWCf7LQglHuzHe6X6jDUoqsSdYXPP6nq4ISNFn2qhd8AKMgKM1zFlMN1C2gia4QsPFWYeTy0G
+
+!procedure Migration($id, $name="", $tech="", $desc="")
+  IconElement($id, 'IconElement', 'gcp/Category/Migration', $name, $tech, $desc)
+!endprocedure
+
+!procedure MigrationCard($id, $funcName="", $content="")
+  IconCardElement($id, 'IconCardElement', '<$MigrationLg>', '', $funcName, $content)
+!endprocedure
+
+!procedure MigrationGroup($id, $name='Migration', $tech='')
+  IconGroupElement($id, 'IconGroupElement', '<$MigrationLg>', $name, $tech)
+!endprocedure

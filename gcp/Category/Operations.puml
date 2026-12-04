@@ -1,0 +1,24 @@
+' definition of the Item gcp/Category/Operations
+
+sprite $OperationsXs [10x10/16z] DSM70GCm38J0GxBt7pazNm3D3jYgWmtcAEfg9krvO_-OYRw_mE8CBTwQy0G
+
+sprite $OperationsSm [12x12/16z] DSQ73S003CCmoN7G_p_k9XQvcCYhCRDoMHw7KEHI5WEq2sE49eLS_Xi7Q878mglWmMEvkACfBoToEG4
+
+sprite $OperationsMd [16x16/16z] LKy50e0W4DkuzFyFLkcE5N3eZSHkD1EBA0EgTjPzmEctIb0XGuSNm4QA3y4OM3Ep9W8K4CWs22DjuATY8MBu5MZX87eRkCG1g-Q6-wCUG-smHi9KxIfnWWy
+
+sprite $OperationsLg [20x20/16z] {
+TOy5baKX3CLIFPVzBtYa_IvvIg36LooxfVO7qxEoa8p5rnWGn_VKg7NucKyxnH9DQ8vnnK-07FAQeLA-P-bLfqevVuAUx5rGDPK4khi6SnfarzXjuzzrN6TP
+vGakU6Isb8_AUrFvWxfcEFce5fF2ngnQlANkDBxo2m
+}
+
+!procedure Operations($id, $name="", $tech="", $desc="")
+  IconElement($id, 'IconElement', 'gcp/Category/Operations', $name, $tech, $desc)
+!endprocedure
+
+!procedure OperationsCard($id, $funcName="", $content="")
+  IconCardElement($id, 'IconCardElement', '<$OperationsLg>', '', $funcName, $content)
+!endprocedure
+
+!procedure OperationsGroup($id, $name='Operations', $tech='')
+  IconGroupElement($id, 'IconGroupElement', '<$OperationsLg>', $name, $tech)
+!endprocedure

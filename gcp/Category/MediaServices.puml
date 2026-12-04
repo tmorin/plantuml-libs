@@ -1,0 +1,24 @@
+' definition of the Item gcp/Category/MediaServices
+
+sprite $MediaServicesXs [10x10/16z] DSkt0S0030CWPFd_bzCpCO5C0swoAB0IYcH8DxJ_c0o3n0B53Ybk9ZW1
+
+sprite $MediaServicesSm [12x12/16z] DSot0S0m4810-63jlx4LhwA2oKWvAZHRfcORGd4r1kJ7b8OGLe6PktEsOSvkfl1jziJnDfET6czjXam_
+
+sprite $MediaServicesMd [16x16/16z] HSq95WCX20FGn2Omzxzmss5vPjQl0kYGkA4bPvwXtD-CfZ1nrE5R-9OKpLa0LD_7OvQ5ptFg7DrclXQHhyCzn6YBM9zQ6BBEBjL5aKqttvAqPEA6Yny
+
+sprite $MediaServicesLg [20x20/16z] {
+TOu73iH020EF4f_v_uDJJ7hPQaQ3nEzpMG8a_4IWoeAq5Rc8LbP7ExTuoJoGJ4gJR1lahAIqeOQLnUoWKw92oTXCjgsJKAVPR_YBOMOc5W7rYdLCv3RX79oA
+igKjYQknQf1HVaRMV-KLoIJ3H7QaYWHIv7rD
+}
+
+!procedure MediaServices($id, $name="", $tech="", $desc="")
+  IconElement($id, 'IconElement', 'gcp/Category/MediaServices', $name, $tech, $desc)
+!endprocedure
+
+!procedure MediaServicesCard($id, $funcName="", $content="")
+  IconCardElement($id, 'IconCardElement', '<$MediaServicesLg>', '', $funcName, $content)
+!endprocedure
+
+!procedure MediaServicesGroup($id, $name='Media Services', $tech='')
+  IconGroupElement($id, 'IconGroupElement', '<$MediaServicesLg>', $name, $tech)
+!endprocedure

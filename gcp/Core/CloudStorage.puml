@@ -1,0 +1,24 @@
+' definition of the Item gcp/Core/CloudStorage
+
+sprite $CloudStorageXs [10x10/16z] HSn70S0m4C0mtU8FkRk9_BUjQ-hIn9M99AzKDE92aA-W3PrDNUb8-xAT
+
+sprite $CloudStorageSm [12x12/16z] JOl50S103CCCH_jFNELNXS7waxs6xaXuoVNMz6PyMlGsUoTR57nYsWGdw7ToxBHR8ob-Q72pSIPd3UsA_dm
+
+sprite $CloudStorageMd [16x16/16z] RK-50S0W3AkboFy7Zy1y2nf1AX_e3QGLMN80GADW8iwSgu3STzuR-UMRBHxkuGDcLib_tkCW9csPbGy2oVSK8hZkcpoPRFNYqzV56r3vsU1_t_Lyi04
+
+sprite $CloudStorageLg [20x20/16z] {
+bSw5WGGn243HO87qt_2Xjsv__36slaxCJDKcIMD45gn0B8ny0wf7S64QmvYUys1eqaPkw5PH6L-tTVsGsZdcsyc3QHhvjtUE_MjK5jzD0-N-5qMVxdvBszpd
+2OmnW2XwW74MnkfjdMHztHy
+}
+
+!procedure CloudStorage($id, $name="", $tech="", $desc="")
+  IconElement($id, 'IconElement', 'gcp/Core/CloudStorage', $name, $tech, $desc)
+!endprocedure
+
+!procedure CloudStorageCard($id, $funcName="", $content="")
+  IconCardElement($id, 'IconCardElement', '<$CloudStorageLg>', '', $funcName, $content)
+!endprocedure
+
+!procedure CloudStorageGroup($id, $name='Cloud Storage', $tech='')
+  IconGroupElement($id, 'IconGroupElement', '<$CloudStorageLg>', $name, $tech)
+!endprocedure

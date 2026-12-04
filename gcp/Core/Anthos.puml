@@ -1,0 +1,24 @@
+' definition of the Item gcp/Core/Anthos
+
+sprite $AnthosXs [10x10/16z] LKo53G0W3AEpXlyFndMHrTDtm4RYMshu89r0H6s8Ae17by94B3VHs17zMQq
+
+sprite $AnthosSm [12x12/16z] NOh50GD14CCqO6_IVy77h8-HBn5Sb1zrvLM3hph8OyWefOvBGe_OR5Tt_Go4Hw_zFo6rzQtaoGm
+
+sprite $AnthosMd [16x16/16z] ZSk53KDH34DHE_ps7xZzp7GLOOxnBNNiikBkJOdT6zW29R051fKDKD9BLg3izveJ45MGoFHfRHgPeTK681v1W9urW6hDpRkh4N0JJlq1
+
+sprite $AnthosLg [20x20/16z] {
+bSzL0WGn309Go11Xxd_VTVVbf_RQ9lWt4NYA-fcfzSH0Fp7W4Oe0_SI0qVrho0JNMxOWqhfxKQ20LVGDExvdNQ6MutkOdZEJ8brbQQmJo-eyjjnpV77fcII3
+f6QEDMPNLSzq7oQ5dxC5
+}
+
+!procedure Anthos($id, $name="", $tech="", $desc="")
+  IconElement($id, 'IconElement', 'gcp/Core/Anthos', $name, $tech, $desc)
+!endprocedure
+
+!procedure AnthosCard($id, $funcName="", $content="")
+  IconCardElement($id, 'IconCardElement', '<$AnthosLg>', '', $funcName, $content)
+!endprocedure
+
+!procedure AnthosGroup($id, $name='Anthos', $tech='')
+  IconGroupElement($id, 'IconGroupElement', '<$AnthosLg>', $name, $tech)
+!endprocedure
