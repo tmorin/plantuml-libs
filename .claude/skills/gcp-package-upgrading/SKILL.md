@@ -18,6 +18,10 @@ You are acting as a maintenance agent for this repository.
 Goal:
 - Upgrade the GCP package.
 
+Rules:
+- The package mirrors Google's two archives, core products icons (`gcp/Core`) and category icons (`gcp/Category`).
+- URNs are never hand-mapped: they come from the archives' folder names, without renaming table, alias or exception list.
+
 Steps:
 1) Follow the instructions in the "doc/howto.upgrade-gcp-package.md" file to upgrade the GCP package with the latest Google Cloud Icons.
 2) On errors, analyze the problem, fix it and improve the documentation if needed.

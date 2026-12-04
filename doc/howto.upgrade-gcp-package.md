@@ -1,229 +1,162 @@
 # How to upgrade the GCP package
 
-This guide provides concrete, step-by-step instructions to upgrade the GCP package in the plantuml-libs repository. It follows the [Diátaxis How-to Guide](https://diataxis.fr/how-to-guides/) style and is designed for AI agents to execute.
+This guide gives step-by-step instructions to upgrade the GCP package of the plantuml-libs repository. It follows the [Diátaxis How-to Guide](https://diataxis.fr/how-to-guides/) style and is designed for AI agents to execute.
 
-## Prerequisites & Tool Selection
+## What the package mirrors
 
-This guide assumes an AI agent has access to:
-- **Primary**: GitHub MCP server (via `github-mcp-server-*` tools) - **Use this when available**
-- **Fallback**: GitHub CLI `gh` command (when MCP is unavailable)
-- **Required**: [Node.js 22+](https://nodejs.org/) is installed
+The package mirrors two of Google's archives, published on <https://cloud.google.com/icons/>:
+
+| Module | Archive |
+|---|---|
+| `gcp/Core` | `https://services.google.com/fh/files/misc/core-products-icons.zip` |
+| `gcp/Category` | `https://services.google.com/fh/files/misc/category-icons.zip` |
+
+Both URLs are constants of `source/library/packages/gcp/index.ts`. They carry no version, so the only way to know whether the icons changed is to download them again.
+
+`gcp/Group` does not come from these archives: it is built from `source/library/packages/gcp/groups.csv`.
+
+### Expected layout and naming rule
+
+- Every SVG file must be at `<root>/<folder>/SVG/<file>.svg`. The name of `<root>` is not checked.
+- The item URN is `gcp/<Module>/<Name>`, where `<Name>` is `<folder>` in camel case, prefixed with `_` when it starts with a digit. The file name is not used.
+- Only SVG files are read. Hidden entries and files with an upper-case `.SVG` extension are not matched.
+- URNs are never hand-mapped: do not add a renaming table, an alias or a list of exceptions.
+
+## Prerequisites
+
+- The repository dependencies are installed (`npm ci`), with the Node.js version required by `engines` in `package.json`.
+- The GitHub CLI `gh` is authenticated, to dispatch the build and open the pull request.
 
 ## Notes
 
-Do not modify these directories directly—they are generated:
-- `./.workdir`
-- `./distribution`
-- `./public`
+Do not modify these directories by hand, they are generated: `./.workdir`, `./distribution` and `./public`.
 
 ## Steps
 
 ### 1. Create a feature branch
 
-**Primary (MCP)**: Use `github-mcp-server-create_branch` to create the branch
-```
-create_branch(owner="tmorin", repo="plantuml-libs", branch="feat/upgrade-gcp-icons", from_branch="master")
-```
-
-**Fallback (CLI)**:
 ```bash
 git checkout master
 git pull
 git checkout -b feat/upgrade-gcp-icons
 ```
 
-### 2. Check if new icons are available
-
-GCP uses a fixed URL — currently
-`https://services.google.com/fh/files/misc/google-cloud-legacy-icons.zip`
-("Legacy console icons"). Google restructured its icon library in
-2024-2025: the old URL
-(`https://cloud.google.com/icons/files/google-cloud-icons.zip`) now 404s,
-and the site serves three separate archives — "category icons" and "core
-product icons" (a new, much smaller redesigned icon system), plus the
-"legacy console icons" above, which is the one this package tracks because
-it preserves this package's existing flat `<name>/<name>.svg` layout and
-icon set. If `cloud.google.com/icons` has moved the download links again,
-render the page in a browser (it is JS-driven; a plain HTTP fetch of the
-page cannot see the real `<a href>` links) and look for the "Legacy
-console icons" download button. See run 0006's TDD/prg for the full
-investigation that found this:
-`docs/wav/wav-001-dependency-ci-refresh/run/run-0006-gcp-icons-refresh/`.
-
-Proceed to Step 3 to update the package. If new icons have been released by Google, the workdir generation in Step 4 will detect the changes.
-
-### 3. Review the GCP package source
-
-Edit `source/library/packages/gcp/index.ts` and verify the setup:
-
-1. Check the `ICONS_URL` constant contains the correct, currently-resolving URL:
-   ```typescript
-   const ICONS_URL =
-     "https://services.google.com/fh/files/misc/google-cloud-legacy-icons.zip"
-   ```
-
-2. If Google has changed the icon directory structure, update:
-   - The `discover()` method's glob pattern if SVG paths have changed
-   - The `getItemUrn()` method's path parsing if folder names differ
-   - `source/library/packages/gcp/groups.csv` if custom groupings need updates
-
-3. Review templates in `source/templates/gcp/`:
-   - `source/templates/gcp/bootstrap.tera` - main template definitions
-   - `source/templates/gcp/examples/` - example templates used in documentation
-   - Ensure all `.tera` files reference icon paths that match the new structure
-
-### 4. Generate the work directory
-
-Validate your changes by generating the work directory:
+### 2. Generate the work directory from fresh archives
 
 ```bash
-npm run generate:workdir -- -p gcp
+SCRATCH="$(mktemp -d)"
+npm run generate:workdir -- -p gcp -c -w "$SCRATCH"
 ```
 
-Check the output:
-- `.workdir/library.yaml` should list the `gcp` package with correct modules and examples
-- `.workdir/.cache/gcp` should contain all expected elements
-- Compare item count with previous version (changes indicate new/updated icons from Google)
+`-c` forces a new download: without it, an archive already in the work directory is reused. `-w` keeps the shared `.workdir` untouched.
 
-### 5. Commit and push the branch
+The log gives one icon count per module. If the command fails, see [Failure messages](#failure-messages).
 
-**Primary (MCP)**: Use `github-mcp-server-push_files` to commit changes
-```
-push_files(owner="tmorin", repo="plantuml-libs", branch="feat/upgrade-gcp-icons", 
-  files=[...], message="feat(gcp): update icons from Google Cloud\n\nUpdated GCP package with latest available icons from Google Cloud's official icon library.\n\nCo-authored-by: Copilot <223556219+Copilot@users.noreply.github.com>")
-```
+If the download URLs no longer resolve, open <https://cloud.google.com/icons/> in a browser (the page needs JavaScript to show its links), find the core product icons and category icons downloads, and update the constants.
 
-**Fallback (CLI)**:
+### 3. Compare the item counts with the SVG counts
+
+The two numbers of each module must be equal:
+
 ```bash
-git add .
-git commit -m "feat(gcp): update icons from Google Cloud
+unzip -Z1 "$SCRATCH/.tmp/gcp/core.zip" | grep -ci '\.svg$'
+grep -c 'urn: gcp/Core/' "$SCRATCH/library.yaml"
 
-Updated GCP package with latest available icons from Google Cloud's official icon library.
+unzip -Z1 "$SCRATCH/.tmp/gcp/category.zip" | grep -ci '\.svg$'
+grep -c 'urn: gcp/Category/' "$SCRATCH/library.yaml"
+```
 
-Co-authored-by: Copilot <223556219+Copilot@users.noreply.github.com>"
+A higher SVG count means that some entries are not matched (hidden entry or upper-case extension). List them with `unzip -Z1` and decide whether they are real icons.
 
+### 4. Look for names shared by Core and Category
+
+PlantUML names are global. An icon name present in both `gcp/Core` and `gcp/Category` gives two distinct URNs, so the generation does not detect it, but one definition overrides the other in `gcp/full` and `gcp/single`. This command must print nothing:
+
+```bash
+grep -oE 'urn: gcp/(Core|Category)/[A-Za-z0-9_]+' "$SCRATCH/library.yaml" | awk -F/ '{print $NF}' | sort | uniq -d
+```
+
+If it prints a name, report it to the maintainer before going further.
+
+### 5. Review the changes
+
+- List the URNs with `grep -E 'urn: gcp/(Core|Category)/' "$SCRATCH/library.yaml"` and compare them with the files of `distribution/gcp/Core` and `distribution/gcp/Category`. A removed or renamed folder removes a public URN without any failure.
+- Check that every `include('gcp/...')` of `source/templates/gcp/examples/`, `bootstrap` aside, still matches an item URN, as well as the procedure calls using it. Nothing automated checks this.
+- Update the "Last verified" date and counts in the header comment of `source/library/packages/gcp/index.ts`.
+- If the factory or a template changed, run `npm run lint` and `npm test`.
+
+### 6. Commit and push the branch
+
+Add the files you changed, then commit. When a URN disappears, the change is breaking: mark it with `!`.
+
+```bash
+git add source/library/packages/gcp source/templates/gcp
+git commit -m "feat(gcp): update the icons from Google Cloud"
 git push -u origin feat/upgrade-gcp-icons
 ```
 
-### 6. Trigger the Package Builder pipeline
+If Google changed the icons but no file of the repository changed, there is nothing to commit: push the branch as it is.
 
-**Primary (MCP)**: Use `github-mcp-server-create_dispatch_event` or similar to trigger the workflow
-```
-create_dispatch_event(owner="tmorin", repo="plantuml-libs", event_type="package-builder", 
-  client_payload={"pkgName": "gcp", "pkgVersion": "latest", "branch": "feat/upgrade-gcp-icons"})
-```
+### 7. Dispatch the Package Builder
 
-Alternatively, use the MCP workflow trigger method (check your MCP server's available tools):
-```
-trigger_workflow(owner="tmorin", repo="plantuml-libs", workflow_id="package-builder.yaml",
-  inputs={"pkgName": "gcp", "pkgVersion": "latest"}, ref="feat/upgrade-gcp-icons")
-```
+`distribution/` is regenerated only on GitHub, with this command:
 
-**Fallback (CLI)**:
 ```bash
-gh workflow run package-builder.yaml \
-  -f pkgName=gcp \
-  -f pkgVersion=latest \
-  --ref feat/upgrade-gcp-icons
+gh workflow run package-builder.yaml --ref <branch> -f pkgName=gcp
 ```
 
-The pipeline will:
-1. Generate the work directory
-2. Render all PlantUML diagrams and examples
-3. Push generated distribution files back to the branch
+Here `<branch>` is `feat/upgrade-gcp-icons`. The workflow generates the work directory, renders the package, then commits `distribution/` and pushes it to that branch. Dispatch once at a time per branch.
 
-Processing typically takes several minutes. Monitor the run at the GitHub Actions tab.
+Follow the run with `gh run list --workflow package-builder.yaml` and `gh run watch <run-id>`.
 
-### 7. Pull the generated changes
+### 8. Pull the generated changes
 
-Once the pipeline completes, pull the generated files:
-
-**Primary (MCP)**: Use `github-mcp-server-get_commit` to verify changes and pull
-
-**Fallback (CLI)**:
 ```bash
 git pull origin feat/upgrade-gcp-icons
 ```
 
-### 8. Verify the outputs
-
-Inspect the generated files:
+### 9. Check the outputs
 
 ```bash
-ls -la distribution/gcp/
+ls distribution/gcp distribution/gcp/Core distribution/gcp/Category distribution/gcp/Group
 ```
 
-Verify:
-- `distribution/gcp/Item/` - all icons render correctly as PlantUML files
-- `distribution/gcp/Group/` - all groups are properly styled
-- `distribution/gcp/README.md` - auto-generated with updated icon counts and examples
+Check that:
 
-### 9. Create a pull request
+- `distribution/gcp/Core/` and `distribution/gcp/Category/` hold the icons listed in the work directory, and no icon that was removed upstream
+- `distribution/gcp/Group/` holds the groups of `groups.csv`
+- the rendered pictures show the icons: open several of them and `distribution/gcp/diagram_elements_overview.png`, and look for blank or black shapes
+- `distribution/gcp/README.md` lists the modules and the example
 
-**Primary (MCP)**: Use `github-mcp-server-create_pull_request`
-```
-create_pull_request(owner="tmorin", repo="plantuml-libs", 
-  title="feat(gcp): update icons", 
-  head="feat/upgrade-gcp-icons", 
-  base="master",
-  body="Updated GCP package with latest available icons from Google Cloud's official icon library.")
-```
+### 10. Create a pull request
 
-**Fallback (CLI)**:
 ```bash
 gh pr create \
-  --title "feat(gcp): update icons" \
-  --body "Updated GCP package with latest available icons from Google Cloud's official icon library." \
+  --title "feat(gcp): update the icons" \
+  --body "Updated the GCP package with the latest Google Cloud icons." \
   --base master
 ```
 
----
-
-## Troubleshooting
-
-### Pipeline fails with "unable to render" error
-
-**Cause**: Template references outdated icon paths or incorrect structure.
-
-**Solution**:
-- Check `source/templates/gcp/bootstrap.tera` and `source/templates/gcp/examples/` for hardcoded icon references
-- Verify all icon paths match the new Google Cloud archive structure
-- Extract the `google-cloud-legacy-icons.zip` (current `ICONS_URL` target) locally and inspect the directory structure to understand changes
-
-### Icon count differs significantly from previous version
-
-**Cause**: Google has changed the icon structure or categories.
-
-**Solution**:
-- Verify the change on the [Google Cloud Icons page](https://cloud.google.com/icons/)
-- If the glob pattern in `source/library/packages/gcp/index.ts` `discover()` method needs updating, do so to match the new structure
-- Check that `getItemUrn()` path parsing still matches the new icon organization
-
-### Pipeline fails with "nothing to commit, working tree clean"
-
-**Cause**: Google has not released new icons since the last upgrade.
-
-**Solution**:
-- This is expected behavior—the package is already up-to-date
-- No further action is needed; the upgrade process confirmed no new icons are available
-
-### Pipeline creates a commit but you want to override it
-
-If you need to force-push your changes:
-
-```bash
-git push -f origin feat/upgrade-gcp-icons
-```
-
-Then re-run the pipeline.
-
-### General debugging
-
-- Review the full build output in GitHub Actions for specific error messages
-- Check `.workdir/library.yaml` structure matches expectations
-- Verify TypeScript compilation: `npm run lint` should pass
-- For detailed build process information, see [doc/howto.build-package.md](./howto.build-package.md)
+If a URN disappeared, keep the `!` in the title and in the subject of a squash commit: the commit made by the Package Builder carries no breaking marker.
 
 ---
 
-This guide keeps maintenance changes small, reviewable, and focused. Always validate locally before pushing to remote.
+## Failure messages
+
+The messages of the discovery name the archive URL. None of them is solved by renaming or mapping icons by hand: either Google changed the archive, or the discovery rules of `source/library/packages/gcp/index.ts` have to follow it.
+
+| Message | Meaning | What to do |
+|---|---|---|
+| `GCP icon discovery returned 0 icons from (<url>)` | The archive holds no `.svg` file that is matched. | List the archive with `unzip -Z1`: it may have moved, or its format changed. |
+| `GCP icon discovery found (<path>) in (<url>), expected <root>/<folder>/SVG/<file>.svg` | An SVG file is not at the expected depth, or its parent directory is not `SVG`. | Inspect the archive and adapt `getItemUrn()` to the new layout. |
+| `GCP icon discovery derived (<urn>) from both (<path>) and (<path>) in (<url>)` | Two SVG files give the same URN: two files in one folder (such as a second colour variant), or two folder names equal once in camel case. | Decide with the maintainer which rule selects the files. |
+| `unexpected response status (<status>) for (<url>)` | The download was refused, often because the URL moved. | Find the new link and update the constant. |
+| `no response body`, `empty response body` or `response body is not a zip archive` | The URL does not serve the archive. | Retry, then check the link. |
+
+A failure of the `gcp` discovery also stops a full `npm run generate:workdir`, which the npm publication runs on a tag: fix it before releasing.
+
+## Troubleshooting the Package Builder
+
+- **Render error**: check the `include` lines and procedure calls of `source/templates/gcp/bootstrap.tera` and `source/templates/gcp/examples/`.
+- **"nothing to commit, working tree clean"**: the rendered files are identical to those of the branch, the package is already up to date.
+- **Anything else**: read the logs of the run, and see [How to build a package](./howto.build-package.md).
