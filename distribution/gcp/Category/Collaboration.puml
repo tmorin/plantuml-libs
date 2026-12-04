@@ -1,0 +1,24 @@
+' definition of the Item gcp/Category/Collaboration
+
+sprite $CollaborationXs [10x10/16z] TOU14S10404NvlelEGh80_0B2LA35QswkqEILK-o2uQR5RCZ7lW
+
+sprite $CollaborationSm [12x12/16z] VS410G9020Im7GTg_yGs-CrRjj1RgGuJcuIbP5o-yEbFcYsTz8fD1XTa0ecNFm
+
+sprite $CollaborationMd [16x16/16z] dKm70G0W3De3xPzOn0Rk7o1-BS7rfYPLcT4-J4TlDOtUuQURpfhl8sFGk-zUIEY9BkleCOk9jBBbX37KF7XWkKt6UtJ7dnq
+
+sprite $CollaborationLg [20x20/16z] {
+jK-r0GCn31J3_WCRprNQl9Y1_WRy4_6e5jWQkKrp8kbR6iRQklIfzIt5joZ4z4Wx8tPCjZwUxZhknM5MGGT2LwkkXb3B4foGlKppqzNyDcavkYmmZcutlMtu
+9ryiS1L6V0GJ
+}
+
+!procedure Collaboration($id, $name="", $tech="", $desc="")
+  IconElement($id, 'IconElement', 'gcp/Category/Collaboration', $name, $tech, $desc)
+!endprocedure
+
+!procedure CollaborationCard($id, $funcName="", $content="")
+  IconCardElement($id, 'IconCardElement', '<$CollaborationLg>', '', $funcName, $content)
+!endprocedure
+
+!procedure CollaborationGroup($id, $name='Collaboration', $tech='')
+  IconGroupElement($id, 'IconGroupElement', '<$CollaborationLg>', $name, $tech)
+!endprocedure

@@ -1,0 +1,24 @@
+' definition of the Item gcp/Category/Networking
+
+sprite $NetworkingXs [10x10/16z] LOc54O0m54DVfFklpEK4w9SetxZ321g3dOKdgTbuToitEPFniXIK5JNVF
+
+sprite $NetworkingSm [12x12/16z] POp50G11308pnFglUFLp4XV0NfRQ5T-ZnPvzkIaAYN3Ekw7sj6Tk_kQ2vee54XMwOil2SjKhfhINJG
+
+sprite $NetworkingMd [16x16/16z] TO-54GHH24EnaDz_nJV8-UuRmINoZtuxcPmGWKgcM5Je9b4TDBgeYi7GVU4y064kIshDlGz4j-bTBFZgTmE1Guyf6gpkEPqpR3vdwyw-MJ3pIiyt3m
+
+sprite $NetworkingLg [20x20/16z] {
+ZSy75iCW30DG6oF9kV-1En3fuyr66S1dn_D0kAiJjIc9czAeZ6mR8t9rWqdPCB_lghKqTLqgW8kyK5T4iUA8LnuuZRluPnZVV-4WBrzzR4gWlcUPKiE4xxiY
+xciYVujtnf1NJamREEHgBJAQ7kOD
+}
+
+!procedure Networking($id, $name="", $tech="", $desc="")
+  IconElement($id, 'IconElement', 'gcp/Category/Networking', $name, $tech, $desc)
+!endprocedure
+
+!procedure NetworkingCard($id, $funcName="", $content="")
+  IconCardElement($id, 'IconCardElement', '<$NetworkingLg>', '', $funcName, $content)
+!endprocedure
+
+!procedure NetworkingGroup($id, $name='Networking', $tech='')
+  IconGroupElement($id, 'IconGroupElement', '<$NetworkingLg>', $name, $tech)
+!endprocedure

@@ -1,0 +1,24 @@
+' definition of the Item gcp/Core/AlloyDb
+
+sprite $AlloyDbXs [10x10/16z] LOdP0O1G3CBI5jn_PF7svOSZBFJKbLNTIbVJZJSOyaq27uBnyKsWZtPmH1zvnCSE
+
+sprite $AlloyDbSm [12x12/16z] NOo50O1054BX7TR-0r_O-Zi0_QsKQm9vofZSQo9lz3xETlgk7b2E8GixQTvNPZopto_DVTvj7xXczBO6
+
+sprite $AlloyDbMd [16x16/16z] ZSn90e0m20D0ra3__s53tOxA8MQmhVmQHqDV1RjnyofpRqY5AmECMagdHCo-It8C8lWWEyQhZJcjUZAlRq5oUtgXs2zpp1Ylzrp6Qz0VSm
+
+sprite $AlloyDbLg [20x20/16z] {
+bSw50SD020NGms7_XNiVwXvF7hgE7kxq96AYbNTAgeptLZwBjAZYaT6vfe9sMO5NPJUNJgIT81Nci20qR2bU56qoOwBGLjfy-ZA4F7tojCxxMkda8SlAyR1r
+wJT5jHajRjQxlDZveBPyC4uyZHxoRFrzd
+}
+
+!procedure AlloyDb($id, $name="", $tech="", $desc="")
+  IconElement($id, 'IconElement', 'gcp/Core/AlloyDb', $name, $tech, $desc)
+!endprocedure
+
+!procedure AlloyDbCard($id, $funcName="", $content="")
+  IconCardElement($id, 'IconCardElement', '<$AlloyDbLg>', '', $funcName, $content)
+!endprocedure
+
+!procedure AlloyDbGroup($id, $name='Alloy Db', $tech='')
+  IconGroupElement($id, 'IconGroupElement', '<$AlloyDbLg>', $name, $tech)
+!endprocedure

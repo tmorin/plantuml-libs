@@ -1,0 +1,24 @@
+' definition of the Item gcp/Category/ServerlessComputing
+
+sprite $ServerlessComputingXs [10x10/16z] NKg30G0n40iUtN_XsiS8Hv5G1GQ_jm50B4SZvFQU0ZbGaEG2Ilgg1
+
+sprite $ServerlessComputingSm [12x12/16z] ROk50S0m20Hns7_XDkw7oyC3R5M8IEiWAJJgbUUZJP7sdVJ_BbEaX66U5JFrIF3W1m
+
+sprite $ServerlessComputingMd [16x16/16z] ZOx70K0X24E19Ch-2_zYF_gizDWL3eGnfYcw0_9Xja0efws_Wi3AjfEopR_EYosoZJ9VZTh7SyVRBVnGYMPNUMF9gsxNl
+
+sprite $ServerlessComputingLg [20x20/16z] {
+dSxL0SKm20NGYzFz1tuIbx-Uk09UKSR4vkuCb-NS6I0hGoDM1lASUrvsdeWaDEGuIIeE_12c-dC85b4sax2WB3sWCNzgKqqCAMtBjF98Hy5fn9NGcis57Mzy
+0G
+}
+
+!procedure ServerlessComputing($id, $name="", $tech="", $desc="")
+  IconElement($id, 'IconElement', 'gcp/Category/ServerlessComputing', $name, $tech, $desc)
+!endprocedure
+
+!procedure ServerlessComputingCard($id, $funcName="", $content="")
+  IconCardElement($id, 'IconCardElement', '<$ServerlessComputingLg>', '', $funcName, $content)
+!endprocedure
+
+!procedure ServerlessComputingGroup($id, $name='Serverless Computing', $tech='')
+  IconGroupElement($id, 'IconGroupElement', '<$ServerlessComputingLg>', $name, $tech)
+!endprocedure

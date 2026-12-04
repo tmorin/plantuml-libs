@@ -1,0 +1,21 @@
+' definition of the Item gcp/Category/WebMobile
+
+sprite $WebMobileXs [10x10/16z] LOY50S1020CXb-u_SjyDud5TedOrqRigZ4RoMEdG1vefOywe9GFnNW4
+
+sprite $WebMobileSm [12x12/16z] NOo50G0X30Fh-s_y0lL3gWbC-89_RjxwFysSXLWy_xitlv5DHSdpeyl-TS6_lj1TtRm
+
+sprite $WebMobileMd [16x16/16z] ROy54a0X20KV3dd_0_-qPQTSQMHGfQfpHQkZmd-6BSvipAKxlL7It_jJHlnpjHSVyS9uIRtcwnmVkuS-3CUu9EC6
+
+sprite $WebMobileLg [20x20/16z] bSx50S1024HH6Bp_WkFk-SUt0lGdTLl2P2Ky9pORqnpV6n32s9cvTfblBSSh5yQNzpAogtRt9C1Tj7jhDBKQ77oq_hDORTrbDaENx4ooBq2_Qm4
+
+!procedure WebMobile($id, $name="", $tech="", $desc="")
+  IconElement($id, 'IconElement', 'gcp/Category/WebMobile', $name, $tech, $desc)
+!endprocedure
+
+!procedure WebMobileCard($id, $funcName="", $content="")
+  IconCardElement($id, 'IconCardElement', '<$WebMobileLg>', '', $funcName, $content)
+!endprocedure
+
+!procedure WebMobileGroup($id, $name='Web Mobile', $tech='')
+  IconGroupElement($id, 'IconGroupElement', '<$WebMobileLg>', $name, $tech)
+!endprocedure

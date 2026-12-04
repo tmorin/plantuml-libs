@@ -1,0 +1,21 @@
+' definition of the Item gcp/Category/ManagementTools
+
+sprite $ManagementToolsXs [10x10/16z] Oq05J2oC89APYPcLWOq9BCB0o0AaW2GGCZ8Yin2o21q8Kn
+
+sprite $ManagementToolsSm [12x12/16z] PKq50G0m39f1_yPt_rn1Ve7Lg6vc58_M5A64jxsLvDhACc7TlRNeljc_6_FakYK3
+
+sprite $ManagementToolsMd [16x16/16z] TO_50G1130BZq7_3vxeodxWWK_GN6Gkd5mVSdFAZOgPgLCdGppHHjm_mK_4AKTX16xVzxRxsNljF-s-hfsS5
+
+sprite $ManagementToolsLg [20x20/16z] bP250S0m20GVX_q7hhltui71VoI2Zb_5KjEd-4WoOA6C3fQH5C2DT-PSQeK5CkTkTzrybKhnBfw6TdlA2D_yxMstCMmROvkBZBaSSZPZEjRMXPER7ZpswfaM
+
+!procedure ManagementTools($id, $name="", $tech="", $desc="")
+  IconElement($id, 'IconElement', 'gcp/Category/ManagementTools', $name, $tech, $desc)
+!endprocedure
+
+!procedure ManagementToolsCard($id, $funcName="", $content="")
+  IconCardElement($id, 'IconCardElement', '<$ManagementToolsLg>', '', $funcName, $content)
+!endprocedure
+
+!procedure ManagementToolsGroup($id, $name='Management Tools', $tech='')
+  IconGroupElement($id, 'IconGroupElement', '<$ManagementToolsLg>', $name, $tech)
+!endprocedure

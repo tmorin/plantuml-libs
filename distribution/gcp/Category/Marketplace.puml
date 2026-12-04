@@ -1,0 +1,21 @@
+' definition of the Item gcp/Category/Marketplace
+
+sprite $MarketplaceXs [10x10/16z] Oq00HcOa9YCGi8AOJ0W2ACW6bcO1IaBKiOBKmJKpWvXWDInCI0O3
+
+sprite $MarketplaceSm [12x12/16z] JOo54S0W303ZTzr_u0BnZojiK7Qb_11-kJiWyYtt2eumaMIkUAbRQCY9XdduFEVvCnm
+
+sprite $MarketplaceMd [16x16/16z] PSk50O0m30J0ZqFttnVze5UDuKS4BnwEjmm_pMUhzSJ4DpZf7NUPfCpTia1UjWC96rkbdOHrqXvFzXdVSJmw0Y-2lnK
+
+sprite $MarketplaceLg [20x20/16z] ZSr90WHH10DGV95o_mFt77fPRsLcjnqW58lxgLXkNq0AgVKqkOuYAl0sINMhJ5nXkuqYtjYs6WaWuJQetHLpPf6eB_pztK3E5Th0VBtu3RBdSd3cqkvx0W
+
+!procedure Marketplace($id, $name="", $tech="", $desc="")
+  IconElement($id, 'IconElement', 'gcp/Category/Marketplace', $name, $tech, $desc)
+!endprocedure
+
+!procedure MarketplaceCard($id, $funcName="", $content="")
+  IconCardElement($id, 'IconCardElement', '<$MarketplaceLg>', '', $funcName, $content)
+!endprocedure
+
+!procedure MarketplaceGroup($id, $name='Marketplace', $tech='')
+  IconGroupElement($id, 'IconGroupElement', '<$MarketplaceLg>', $name, $tech)
+!endprocedure

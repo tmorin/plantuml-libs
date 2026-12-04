@@ -1,0 +1,24 @@
+' definition of the Item gcp/Core/Hyperdisk
+
+sprite $HyperdiskXs [10x10/16z] JSk52S0030J0Yq7tNxXkXqJVtqorGsQBWeNMAAr2Nrs6Ugxv98J3LAI_3G
+
+sprite $HyperdiskSm [12x12/16z] NOo30G113C1Ixp_nyvoQ7FX3Ioq3_Gi9Gbvzo8Jw51C2yKTdZiqTcxVQVpxRBSTLbOCR
+
+sprite $HyperdiskMd [16x16/16z] ZKw50O0m34kz_VzWt7M1UGoFe07O4UNcWHMg9e3fIWwWQ1mBEm4U1kN25WTSLqKC_y3CSLpEjlD7BlFcDsP0ptcwzr5PsOj2M0Gjw04
+
+sprite $HyperdiskLg [20x20/16z] {
+bO-53GH130CTk53__Jw_ZqJhnLYQ0DQKcLLvjhfK9UfWUQ8CG3ijQO6E0392yirilDwopEqDVccIhH-GT3XW7p0_vUwUnedjJrlt6gxiXQIVUYPvd8qawHI1
+EOuADtV3cfu
+}
+
+!procedure Hyperdisk($id, $name="", $tech="", $desc="")
+  IconElement($id, 'IconElement', 'gcp/Core/Hyperdisk', $name, $tech, $desc)
+!endprocedure
+
+!procedure HyperdiskCard($id, $funcName="", $content="")
+  IconCardElement($id, 'IconCardElement', '<$HyperdiskLg>', '', $funcName, $content)
+!endprocedure
+
+!procedure HyperdiskGroup($id, $name='Hyperdisk', $tech='')
+  IconGroupElement($id, 'IconGroupElement', '<$HyperdiskLg>', $name, $tech)
+!endprocedure

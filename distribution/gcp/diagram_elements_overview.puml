@@ -15,17 +15,16 @@ include('material/Hardware/Laptop')
 include('material/Hardware/PhoneAndroid')
 include('material/Device/Storage')
 
-include('gcp/Item/CloudDns')
-include('gcp/Item/CloudLoadBalancing')
-include('gcp/Item/ComputeEngine')
+include('gcp/Core/ComputeEngine')
+include('gcp/Category/Networking')
 include('gcp/Group/GroupProjectZone')
 include('gcp/Group/GroupInstances')
 
 Laptop('laptop', '')
 PhoneAndroid('phone', '')
-CloudDns('dns')
+Networking('dns', 'Cloud DNS')
 GroupProjectZone('project') {
-  CloudLoadBalancing('lb')
+  Networking('lb', 'Cloud Load Balancing')
   GroupInstances('grp_instances', 'Instance Group') {
     ComputeEngineCard('instances','Serving Instances', 'Multiple Instances')
   }

@@ -1,0 +1,27 @@
+' definition of the Item gcp/Core/AiHypercomputer
+
+sprite $AiHypercomputerXs [10x10/16z] PKo50G0X4A9-_v6_RBqE0CDqgPR0U2D06CdCj_eeeQLyto25KLL237i
+
+sprite $AiHypercomputerSm [12x12/16z] NOs50S1030BvWwJxJrptk88-aconjXZKKWyYhLQxRRMP87YjVGrzrRKNCO76_rz6RpMvkBRuaGK
+
+sprite $AiHypercomputerMd [16x16/16z] {
+PO-55GD024D_88JRV-A-kk4k_8FqfNso0Bl7W0waeGD7e84ok62kVj14iaLqzVlgbws--XZwoWKMoEz-Sw-tgpBN-gkFsj9Op7iVNJ1wtrC32-2p0KZMV__y
+mGK
+}
+
+sprite $AiHypercomputerLg [20x20/16z] {
+ZP170WCn309L8vp_FpY1xRVbXCVgzbunoCqL9ZQqCbRJDIANuAIPV-cMc-NGmVaKOnR4OWznd6mggz4bPIctoyrPskTlIjtgKS_hoI1sva8zpbpseDGewtFE
+eZZLcsi-kOibGnwxwGPuta2tqW0C6g6N-W4
+}
+
+!procedure AiHypercomputer($id, $name="", $tech="", $desc="")
+  IconElement($id, 'IconElement', 'gcp/Core/AiHypercomputer', $name, $tech, $desc)
+!endprocedure
+
+!procedure AiHypercomputerCard($id, $funcName="", $content="")
+  IconCardElement($id, 'IconCardElement', '<$AiHypercomputerLg>', '', $funcName, $content)
+!endprocedure
+
+!procedure AiHypercomputerGroup($id, $name='Ai Hypercomputer', $tech='')
+  IconGroupElement($id, 'IconGroupElement', '<$AiHypercomputerLg>', $name, $tech)
+!endprocedure

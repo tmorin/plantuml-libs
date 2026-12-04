@@ -1,0 +1,21 @@
+' definition of the Item gcp/Core/Mandiant
+
+sprite $MandiantXs [10x10/16z] LSor0G1030908BB_nkyQlGhSClPBDIKR74rmDh0BxltrwSMstg5n6iKL97nL0G
+
+sprite $MandiantSm [12x12/16z] NKk50S0m2CCd__-BJUg5ACm7wTbK_wQ6MWE57rWOb18Y9iw8oDFxkgM3FPXRq8Ruk8OVXAU_dG
+
+sprite $MandiantMd [16x16/16z] XOlN5K0X348rVV-5Nxb7lYKzmBfYKbibNOygHgyidToib77Zp69LoyH2sqjmMkWqOupkG-pPElNuZCPva1LuxtW1
+
+sprite $MandiantLg [20x20/16z] ZSu74eCm34JHTTj8zpzmYkJPqE5F4q-0ZUUzzW_53SgOPXGwCGrqaImmIHQOP4K6cX4RmnXvbpJ7ejZawwhF5Q5QHUPDT-YQV8vLz4F6Xq5gUAkzOLsHFEy3
+
+!procedure Mandiant($id, $name="", $tech="", $desc="")
+  IconElement($id, 'IconElement', 'gcp/Core/Mandiant', $name, $tech, $desc)
+!endprocedure
+
+!procedure MandiantCard($id, $funcName="", $content="")
+  IconCardElement($id, 'IconCardElement', '<$MandiantLg>', '', $funcName, $content)
+!endprocedure
+
+!procedure MandiantGroup($id, $name='Mandiant', $tech='')
+  IconGroupElement($id, 'IconGroupElement', '<$MandiantLg>', $name, $tech)
+!endprocedure

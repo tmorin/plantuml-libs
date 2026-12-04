@@ -1,0 +1,21 @@
+' definition of the Item gcp/Category/IntegrationServices
+
+sprite $IntegrationServicesXs [10x10/16z] ROO50S0m0CDIy6_vp5ynWDPi2dI7s5rHOjyXKSwXTjbbyz8C
+
+sprite $IntegrationServicesSm [12x12/16z] NOo50G0n20EJ8Fjl_58lXoiwnC00HqTEXbeQeaHbtsZuT2MFbhCzxQqWe5nFmp0XKNa1
+
+sprite $IntegrationServicesMd [16x16/16z] ZOw50S0W30H9Nih-2zVT3ur_kOF3vPEjnOeG8b0p9jD8ZDGORQvb9rk_x6rmdHxC2LeIfJ5j4vYMcomxSh7EzfaE
+
+sprite $IntegrationServicesLg [20x20/16z] hOw50G0X30EXadpt7_ZTtGwj9nqYrjmkMnzqnoSpZvXB3Q53fi9wt0lhV3PhOpQzV_e4auyoVFBWoZ7yT4oCIPPIsoSiJMGGYBxPTk8SrGlVbWe
+
+!procedure IntegrationServices($id, $name="", $tech="", $desc="")
+  IconElement($id, 'IconElement', 'gcp/Category/IntegrationServices', $name, $tech, $desc)
+!endprocedure
+
+!procedure IntegrationServicesCard($id, $funcName="", $content="")
+  IconCardElement($id, 'IconCardElement', '<$IntegrationServicesLg>', '', $funcName, $content)
+!endprocedure
+
+!procedure IntegrationServicesGroup($id, $name='Integration Services', $tech='')
+  IconGroupElement($id, 'IconGroupElement', '<$IntegrationServicesLg>', $name, $tech)
+!endprocedure

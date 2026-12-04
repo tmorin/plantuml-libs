@@ -1,0 +1,21 @@
+' definition of the Item gcp/Category/DevOps
+
+sprite $DevOpsXs [10x10/16z] Oq05JCpCK1QGXZ0P6P5Op8n0YXd8WgW6Yo5KGvZCJ6Y60W
+
+sprite $DevOpsSm [12x12/16z] PSo53G0n30J1FL3wx_ZH4MK4PdDgn5YYKyX0-5Wx5n8kG8s403BxE_V-KRGOIZdT
+
+sprite $DevOpsMd [16x16/16z] TS-54S0m30F06gJp_WkNmemVzdLCCYhWw1plig1I_Mkzscnd9gX-LaiKMhAcLTRzQTb7fqjTgo7VxxglmH5o3cLC3m
+
+sprite $DevOpsLg [20x20/16z] bO-55SKW54CR8JtiF_2NkWlEVPhc_K1Ii4Qi1kCLgvrFbfvAxrqMpEwJ7Z1vnz2E-IZy6UGHiVN8s9FHtQj4QdQiu83rIQALzEwiAw4EuSePz7eoI7ytlW
+
+!procedure DevOps($id, $name="", $tech="", $desc="")
+  IconElement($id, 'IconElement', 'gcp/Category/DevOps', $name, $tech, $desc)
+!endprocedure
+
+!procedure DevOpsCard($id, $funcName="", $content="")
+  IconCardElement($id, 'IconCardElement', '<$DevOpsLg>', '', $funcName, $content)
+!endprocedure
+
+!procedure DevOpsGroup($id, $name='Dev Ops', $tech='')
+  IconGroupElement($id, 'IconGroupElement', '<$DevOpsLg>', $name, $tech)
+!endprocedure

@@ -1,0 +1,24 @@
+' definition of the Item gcp/Core/DistributedCloud
+
+sprite $DistributedCloudXs [10x10/16z] HKg30G0m38l-VtbUtGXTiQMrW06jnur2PIDj9JpQpbt4BHyayYAU4hec
+
+sprite $DistributedCloudSm [12x12/16z] JSRB5SCm0CCmYhQUzv-upJ_12NpPUMYWuIHCI9lhMR2k5qZFpw5U9nlEEpOYb8iGB-7h3m
+
+sprite $DistributedCloudMd [16x16/16z] XOq50aGX448n6FJ-5zx5t_tCAS25j372peWWmxTZOYKx3W15Adxck0fGMUFIyQVFCT5WYZplMCLUIQiU1-lyojnFXHJY79_gBQzKVF83
+
+sprite $DistributedCloudLg [20x20/16z] {
+ZSxN0O0m24LH7ftz1xOh-9ThFseIMavo5ZWj3Nm4y9dePQ3PRNoUhShEAzeYWCYVMJvtRVR-pw-12k-oUexGstWOikwun-lQW5VQFE_AssQt2Q69BnCJ7O6M
+sm4
+}
+
+!procedure DistributedCloud($id, $name="", $tech="", $desc="")
+  IconElement($id, 'IconElement', 'gcp/Core/DistributedCloud', $name, $tech, $desc)
+!endprocedure
+
+!procedure DistributedCloudCard($id, $funcName="", $content="")
+  IconCardElement($id, 'IconCardElement', '<$DistributedCloudLg>', '', $funcName, $content)
+!endprocedure
+
+!procedure DistributedCloudGroup($id, $name='Distributed Cloud', $tech='')
+  IconGroupElement($id, 'IconGroupElement', '<$DistributedCloudLg>', $name, $tech)
+!endprocedure

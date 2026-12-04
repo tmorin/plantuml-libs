@@ -1,0 +1,24 @@
+' definition of the Item gcp/Core/BigQuery
+
+sprite $BigQueryXs [10x10/16z] 7SW70SG020J1MGZ-9Ny9NCVkWgwN73WM3uqnBLPgoZ3lkd0zSmSg3e2-
+
+sprite $BigQuerySm [12x12/16z] LOs30G0W44K_mluJPxuw2mrPc3YAIXnk69aHn1xte1c18svbDTqjJ933ZpDkRqQDCBpCUK1HOiB35x02
+
+sprite $BigQueryMd [16x16/16z] NOu50WD1308Xll__S1kgTxCQ1u8aVjHKTjlRuj6Fan07RpgKl57wDp9xMUsT3h201bFUlLrsWHSxqOJ7drt4KAq_jj81YrexOmo2QPxFYvilQ6PIJbpWuCu3
+
+sprite $BigQueryLg [20x20/16z] {
+TOs50SGm30FDYd__VTk6ywIWpaJ_n96FWW-4jCUolsAXWXKiyuEZecTojiUaFTbwXZKJtXxt6T77s55LEWy_c5NU64jFEPa-dXjJMGnp1jcPbzoOwiw3KPSf
+6XDu4HfIqzh8J2GN9B57rIwuz1_IBzq
+}
+
+!procedure BigQuery($id, $name="", $tech="", $desc="")
+  IconElement($id, 'IconElement', 'gcp/Core/BigQuery', $name, $tech, $desc)
+!endprocedure
+
+!procedure BigQueryCard($id, $funcName="", $content="")
+  IconCardElement($id, 'IconCardElement', '<$BigQueryLg>', '', $funcName, $content)
+!endprocedure
+
+!procedure BigQueryGroup($id, $name='Big Query', $tech='')
+  IconGroupElement($id, 'IconGroupElement', '<$BigQueryLg>', $name, $tech)
+!endprocedure

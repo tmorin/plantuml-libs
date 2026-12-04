@@ -1,0 +1,21 @@
+' definition of the Item gcp/Core/CloudSpanner
+
+sprite $CloudSpannerXs [10x10/16z] JOg50G112CCIRF-Dt-M2qxBYcHTnvRs-2tgF8fFojBJExIneJb8mMTW1
+
+sprite $CloudSpannerSm [12x12/16z] NSY70O0020F1XoJg_WlR-z7Xf_Oyz9u7xNaTpqhLzMnisa1AO_Ua3Xl3m466U5-hzqVniG
+
+sprite $CloudSpannerMd [16x16/16z] ZOx50S0m3CHaZlSVk8olLa7pyGSJ4BrjtQ_RDh33FXml4ynus_hk7W5YgoKZoYCpetB87Yq3hpC3VFKx5skUDWVMkxuslfa1
+
+sprite $CloudSpannerLg [20x20/16z] bOe54aGX3CLI0zhxttTzluurKCiyUjZMTdnhVQUkhyy5tr8jf-yMiQqWCzE8jGPMjGJGzBSE6Ba4B-MBh7TFUQ_StOP_NR0XQyasVuHl-Q314m
+
+!procedure CloudSpanner($id, $name="", $tech="", $desc="")
+  IconElement($id, 'IconElement', 'gcp/Core/CloudSpanner', $name, $tech, $desc)
+!endprocedure
+
+!procedure CloudSpannerCard($id, $funcName="", $content="")
+  IconCardElement($id, 'IconCardElement', '<$CloudSpannerLg>', '', $funcName, $content)
+!endprocedure
+
+!procedure CloudSpannerGroup($id, $name='Cloud Spanner', $tech='')
+  IconGroupElement($id, 'IconGroupElement', '<$CloudSpannerLg>', $name, $tech)
+!endprocedure

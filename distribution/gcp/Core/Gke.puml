@@ -1,0 +1,24 @@
+' definition of the Item gcp/Core/Gke
+
+sprite $GkeXs [10x10/16z] JS653S0m00InUrBtdxWaYir9c_ZKYGjOQb50h1a6INPaK75r1KZ0uTUAqmC
+
+sprite $GkeSm [12x12/16z] NKs30GC140jE-o_SldLcWgz4d9KhixoLQNYnNckXx8Avr4JR0-qrIN6hWtA6c_ilUFn2HPOk1kChVm
+
+sprite $GkeMd [16x16/16z] ZSUt0SD034Mnn_0PzX_OsL9xwC0HxUfURBvi_DeDcT1Z0E6WRa7eSzY1MUnx8rMblXz4KB-xUPgvRyRtQKIsYFsS4XzguyCd8IUuv4nov0a
+
+sprite $GkeLg [20x20/16z] {
+bP054WH120DnoFt_mPTrATtnwK8Z7uTMwGibW5_UYMCqKmT-kWsCbhGom7Q_u170TksC1jEgFJIwM2DeCtrdxesfg3kBDOVsWvcOIU1auM71epidPsUfp1mL
+F6TdshrNQdnTlJLDjU5F3P9BNgDAleu_
+}
+
+!procedure Gke($id, $name="", $tech="", $desc="")
+  IconElement($id, 'IconElement', 'gcp/Core/Gke', $name, $tech, $desc)
+!endprocedure
+
+!procedure GkeCard($id, $funcName="", $content="")
+  IconCardElement($id, 'IconCardElement', '<$GkeLg>', '', $funcName, $content)
+!endprocedure
+
+!procedure GkeGroup($id, $name='Gke', $tech='')
+  IconGroupElement($id, 'IconGroupElement', '<$GkeLg>', $name, $tech)
+!endprocedure
