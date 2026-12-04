@@ -2,6 +2,13 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+### [19.0.1](https://github.com/tmorin/plantuml-libs/compare/v19.0.0...v19.0.1) (2026-12-04)
+
+
+### Bug Fixes
+
+* **npm:** leave the wave documents out of the published package ([29b2639](https://github.com/tmorin/plantuml-libs/commit/29b263971a526955a637ced4f9901422982d93df))
+
 ## [19.0.0](https://github.com/tmorin/plantuml-libs/compare/v18.3.0...v19.0.0) (2026-12-04)
 
 
