@@ -1,0 +1,21 @@
+' definition of the Item gcp/Category/DataAnalytics
+
+sprite $DataAnalyticsXs [10x10/16z] LKe54G0n30jT_Jj-6AyOmbrC1WhWXTG6fV3Fg32r4VT2I8YxNW
+
+sprite $DataAnalyticsSm [12x12/16z] PSR70SGm30Cmg7d_ZQya-Xagf5jDMfqwl0P5Rezyp-aQcEg32Z8OICfsHCksSihj2m
+
+sprite $DataAnalyticsMd [16x16/16z] TK-50S0W3Ajt_pyyt1tgIU2v41VNtBufeX8hRFYU7i7LrzoOVOa1acGnfU7EghNTLDbJ9t6kfDWj9TE7-A0bgmyMMqM7Zv-v7KfUAm
+
+sprite $DataAnalyticsLg [20x20/16z] dL250KGX5F8bkF_0Tx-xiGchV803lg48LUQAocuPjh99sqkSSI4z5p5dDNlEw28-H5CxgPfbTFFE66bMTHcADaDRXYo64pg8p-SAoumTDsTpyr2gWaT_z05_
+
+!procedure DataAnalytics($id, $name="", $tech="", $desc="")
+  IconElement($id, 'IconElement', 'gcp/Category/DataAnalytics', $name, $tech, $desc)
+!endprocedure
+
+!procedure DataAnalyticsCard($id, $funcName="", $content="")
+  IconCardElement($id, 'IconCardElement', '<$DataAnalyticsLg>', '', $funcName, $content)
+!endprocedure
+
+!procedure DataAnalyticsGroup($id, $name='Data Analytics', $tech='')
+  IconGroupElement($id, 'IconGroupElement', '<$DataAnalyticsLg>', $name, $tech)
+!endprocedure

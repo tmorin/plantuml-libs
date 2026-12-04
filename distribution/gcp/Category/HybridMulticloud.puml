@@ -1,0 +1,24 @@
+' definition of the Item gcp/Category/HybridMulticloud
+
+sprite $HybridMulticloudXs [10x10/16z] LOk30G0130ElmVuZlratu1UMvpm0SOupfaWpWPpeURbEWRuMP4cyiG8
+
+sprite $HybridMulticloudSm [12x12/16z] NKs74G0n2980z_jFdARVuZNfSLuZKQ_cG-utkHGy7-Hx8TW0QfedtDxwRSbAZ-CMUV_trhrstm
+
+sprite $HybridMulticloudMd [16x16/16z] TScr0GGm40F1bG_xRzZmZ1C9-4VmPEaUnfqxcmLNm-4mmH6y6GtomzYy1AcD5j1ipX421Tp_UlnTkRK0QuFYSB4fTEicRjgFv447tnO
+
+sprite $HybridMulticloudLg [20x20/16z] {
+bSm50W9130F0LBFb__z5WZlCtLeD_uggSjnoffbtspKK3N6TOhnEm4a6dbp7N3i7GBKm5TiK06j8B3NgPGLnnUWlOg7OQkxreZAZs8HKGmCd7QQUcncinvZO
+c4JXgauSFzi1
+}
+
+!procedure HybridMulticloud($id, $name="", $tech="", $desc="")
+  IconElement($id, 'IconElement', 'gcp/Category/HybridMulticloud', $name, $tech, $desc)
+!endprocedure
+
+!procedure HybridMulticloudCard($id, $funcName="", $content="")
+  IconCardElement($id, 'IconCardElement', '<$HybridMulticloudLg>', '', $funcName, $content)
+!endprocedure
+
+!procedure HybridMulticloudGroup($id, $name='Hybrid Multicloud', $tech='')
+  IconGroupElement($id, 'IconGroupElement', '<$HybridMulticloudLg>', $name, $tech)
+!endprocedure

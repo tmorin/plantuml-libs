@@ -1,0 +1,24 @@
+' definition of the Item gcp/Category/AiMachineLearning
+
+sprite $AiMachineLearningXs [10x10/16z] NKo50G0m25BY_vVNQGSGlsarfTi08vrjG13jOhK_srWFQBSs4aVYjG8
+
+sprite $AiMachineLearningSm [12x12/16z] RSk53S1030J1DSlz5npc_0YCnu39tQhlWpGXPbiV4iJU9gXldVRsLdlCWIE96i59YvloCmC
+
+sprite $AiMachineLearningMd [16x16/16z] ZSh50GGn243HZqF_1Q-CvfWNGTac5Kk199PSeh62uQJfZbV9jJpGXbsbZW3fdAhEQ7dElSuOpgKDf9H7oVykCfIL9Pk-
+
+sprite $AiMachineLearningLg [20x20/16z] {
+dSf95WCX3CHGkS1bkF-1C_RSg-GlzSHVKhTa-nXRW3jnZAE84fItbAw6fhAsf4dCGFEO17q4iQN-IY_DZOM6-GexbciaYxHOU0OlgiwkL_1AugWPbhJBpCQL
+pKqJFti2
+}
+
+!procedure AiMachineLearning($id, $name="", $tech="", $desc="")
+  IconElement($id, 'IconElement', 'gcp/Category/AiMachineLearning', $name, $tech, $desc)
+!endprocedure
+
+!procedure AiMachineLearningCard($id, $funcName="", $content="")
+  IconCardElement($id, 'IconCardElement', '<$AiMachineLearningLg>', '', $funcName, $content)
+!endprocedure
+
+!procedure AiMachineLearningGroup($id, $name='Ai Machine Learning', $tech='')
+  IconGroupElement($id, 'IconGroupElement', '<$AiMachineLearningLg>', $name, $tech)
+!endprocedure

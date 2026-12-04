@@ -1,0 +1,24 @@
+' definition of the Item gcp/Category/BusinessIntelligence
+
+sprite $BusinessIntelligenceXs [10x10/16z] PKg50S0W38lj_vDdE5HZs8gvlYS2pWiYolZOaVoEwk5tyXs1vOnw
+
+sprite $BusinessIntelligenceSm [12x12/16z] PKg30G0m3Alp_yMpLqRq5vl99h3wr9NPk6BNejOjgj1VSboTrzhrZMk0nvoL0G
+
+sprite $BusinessIntelligenceMd [16x16/16z] XOo54S0m30FDKlSVkCoK3mhEyecEd7KckjNO7AoQQIeAoLdRMBF8qaKxvGBa4rzVMzzOv-TgRZh6epNfzPrBgywrl-OD1W
+
+sprite $BusinessIntelligenceLg [20x20/16z] {
+dOe54iGm4CEMxVl_Xw_Cx3Q9HYFvC2SAkP6c2MnBpQoHaw5j1zMn0zMpCih4AEsKw5zlMs_HVY7RbSlDD6QS84UoF73HtccZiycLZuuskQb3wtBTfJPaBNdR
+kJpU7m
+}
+
+!procedure BusinessIntelligence($id, $name="", $tech="", $desc="")
+  IconElement($id, 'IconElement', 'gcp/Category/BusinessIntelligence', $name, $tech, $desc)
+!endprocedure
+
+!procedure BusinessIntelligenceCard($id, $funcName="", $content="")
+  IconCardElement($id, 'IconCardElement', '<$BusinessIntelligenceLg>', '', $funcName, $content)
+!endprocedure
+
+!procedure BusinessIntelligenceGroup($id, $name='Business Intelligence', $tech='')
+  IconGroupElement($id, 'IconGroupElement', '<$BusinessIntelligenceLg>', $name, $tech)
+!endprocedure

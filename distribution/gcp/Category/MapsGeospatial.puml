@@ -1,0 +1,24 @@
+' definition of the Item gcp/Category/MapsGeospatial
+
+sprite $MapsGeospatialXs [10x10/16z] JKk30G1130lt7_bvgXlW3ChwBv7cVpJKJ_AfZosGNvOcB_jBNaki9npik04
+
+sprite $MapsGeospatialSm [12x12/16z] NSp50GD140F15goTVyJ7F5WlyIcbkWZrxj8m3cjKEIsTPa0FvfzbTfe41z2Hy1CuHvbdpG
+
+sprite $MapsGeospatialMd [16x16/16z] RSst0SCm4CLG_8lq_WCxAKjy7Iem9t5Y7JcCZGfWY5L25sfMHPcIOjLObnrjYKGOcnOeOUClQ6VJKHMPOyqIHB0DFLY50tJ6AWU0JdZu
+
+sprite $MapsGeospatialLg [20x20/16z] {
+bSr50aCn24NH-mWIzh_WUiaVjYSk0F-HPuMuid8fsZXKUYqjXZlMPKGo2jfKQ3EsQAbGCIBmheKxH_DIueXwpSxLNh2I2uzgAIlFnvLcljDjxGKdzRkcchTO
+3Azlf8QzepqYHuJpipi
+}
+
+!procedure MapsGeospatial($id, $name="", $tech="", $desc="")
+  IconElement($id, 'IconElement', 'gcp/Category/MapsGeospatial', $name, $tech, $desc)
+!endprocedure
+
+!procedure MapsGeospatialCard($id, $funcName="", $content="")
+  IconCardElement($id, 'IconCardElement', '<$MapsGeospatialLg>', '', $funcName, $content)
+!endprocedure
+
+!procedure MapsGeospatialGroup($id, $name='Maps Geospatial', $tech='')
+  IconGroupElement($id, 'IconGroupElement', '<$MapsGeospatialLg>', $name, $tech)
+!endprocedure

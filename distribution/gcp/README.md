@@ -43,9 +43,10 @@ Include locally the resources:
 
 # Modules
 
-The package provides 2 modules.
+The package provides 3 modules.
 
-- [gcp/Item](../gcp/Item/README.md) with 216 items
+- [gcp/Core](../gcp/Core/README.md) with 19 items
+- [gcp/Category](../gcp/Category/README.md) with 26 items
 - [gcp/Group](../gcp/Group/README.md) with 22 items
 
 

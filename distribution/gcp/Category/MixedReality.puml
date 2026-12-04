@@ -1,0 +1,24 @@
+' definition of the Item gcp/Category/MixedReality
+
+sprite $MixedRealityXs [10x10/16z] HOY70S0m2CDacVzVxcu2tkpBTzGts1B1U-gxtS5xCnQOMsmpeIW9SEk-4m
+
+sprite $MixedRealitySm [12x12/16z] TSQv0OLG3C0mEmvl_ut_IOigyS2pjsDoitI3Lfk9DBvp2cgS11hW_sg-z-mLj5tou0q
+
+sprite $MixedRealityMd [16x16/16z] XOu73iGm3CD4GtQl___m2Tt5AZCPPUaBNeYr7wpGUj34iHLiTX-g4nMpEKbdgyRn97R4rOfdlKhQ-oqF_4RXT5QqiFdsdwXOR8z4q0P1N_m1
+
+sprite $MixedRealityLg [20x20/16z] {
+fT1L0eLG24NHBN7G-G_OWfU_hjiTF67vns3B-97RsSUVwJC3ffm-PGgwd3vBy81mIEi-Tp21ZAjUlNPPhhPT9VHoIpc0AstwcfBswQlA_EkhzJrJyxQrxfOy
+F3H_4DmyJiOJ1m
+}
+
+!procedure MixedReality($id, $name="", $tech="", $desc="")
+  IconElement($id, 'IconElement', 'gcp/Category/MixedReality', $name, $tech, $desc)
+!endprocedure
+
+!procedure MixedRealityCard($id, $funcName="", $content="")
+  IconCardElement($id, 'IconCardElement', '<$MixedRealityLg>', '', $funcName, $content)
+!endprocedure
+
+!procedure MixedRealityGroup($id, $name='Mixed Reality', $tech='')
+  IconGroupElement($id, 'IconGroupElement', '<$MixedRealityLg>', $name, $tech)
+!endprocedure

@@ -1,0 +1,21 @@
+' definition of the Item gcp/Category/Observability
+
+sprite $ObservabilityXs [10x10/16z] Oq00PYW0iY02J60M8oEG1KACs5cCG0fP1nCOC2CP3
+
+sprite $ObservabilitySm [12x12/16z] JSR70G1G504mFFkl_7kHKv3eWu1nE5xxqht0F97N_XPVeMinaJe
+
+sprite $ObservabilityMd [16x16/16z] XS-r0G0n34DHoRp_miSCoUzUOy0hNffPVbIp7KV6FwjUpRjf3-k7P-osm_tzI3lAnqDuDm8
+
+sprite $ObservabilityLg [20x20/16z] fOw54S0m30D5v-m_SHaFYXyq2uznE-7Hry8HQNfIauyumDcda--Obzpv1DHVt_JegUzEyzaN7iZaKvqG7jC3
+
+!procedure Observability($id, $name="", $tech="", $desc="")
+  IconElement($id, 'IconElement', 'gcp/Category/Observability', $name, $tech, $desc)
+!endprocedure
+
+!procedure ObservabilityCard($id, $funcName="", $content="")
+  IconCardElement($id, 'IconCardElement', '<$ObservabilityLg>', '', $funcName, $content)
+!endprocedure
+
+!procedure ObservabilityGroup($id, $name='Observability', $tech='')
+  IconGroupElement($id, 'IconGroupElement', '<$ObservabilityLg>', $name, $tech)
+!endprocedure

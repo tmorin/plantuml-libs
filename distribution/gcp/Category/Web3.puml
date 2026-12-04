@@ -1,0 +1,21 @@
+' definition of the Item gcp/Category/Web3
+
+sprite $Web3Xs [10x10/16z] HKi50G0m33hi_IlFNP5t8HwVUSMOIqWYBYRQRBuC1uh0UX0ElWi3
+
+sprite $Web3Sm [12x12/16z] POk50S1020CX5_OVkTxNmoKnuPjyshVKspyv_nwGhAVNi-J_uN4LsFNqJSYMavkOE04
+
+sprite $Web3Md [16x16/16z] PO-50S1020Dns7_XIfhwlU8WVnHSOYSOepNvzYsJM_O0HZbSG5AcAAwG3sBRUkVrscLyAcj3A5_SSkfRrWgGlvb-h
+
+sprite $Web3Lg [20x20/16z] ZSu54iGm28LX7fRD_G-yLQ3U_cFC5wNlULlZ8WDFGJh2MasIKnu1xOt706QKcUcIInXxdhSmSDd-NUKqhh-4wS_NEiA8HPXb39HMxOpjREIC9TNDaRMYzmO
+
+!procedure Web3($id, $name="", $tech="", $desc="")
+  IconElement($id, 'IconElement', 'gcp/Category/Web3', $name, $tech, $desc)
+!endprocedure
+
+!procedure Web3Card($id, $funcName="", $content="")
+  IconCardElement($id, 'IconCardElement', '<$Web3Lg>', '', $funcName, $content)
+!endprocedure
+
+!procedure Web3Group($id, $name='Web3', $tech='')
+  IconGroupElement($id, 'IconGroupElement', '<$Web3Lg>', $name, $tech)
+!endprocedure

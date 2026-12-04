@@ -1,0 +1,21 @@
+' definition of the Item gcp/Category/Storage
+
+sprite $StorageXs [10x10/16z] HSQ50S1040B1WVl-MuuBkimbf5eD2VS6hilaqDoqrataltjJQD1Bx
+
+sprite $StorageSm [12x12/16z] ZOj50G1130CRyYzv-NSuPKWL95923GBOG6QlAc2LasxwS97T8m5_Qus5PmykXgG3
+
+sprite $StorageMd [16x16/16z] hO_L0G0X242bsN_Yizk_UoOD8GJeH26ABY9cyNB8CiMBybLaRZ8FEVAKAGiZtgXYGrOTCiKByRTwGOapf5K_Z_i1
+
+sprite $StorageLg [20x20/16z] dSx70G0X24HHXM7P_XisPptnpU-aUqV_4bLZv5qax-1cvGJgVJMHsxm_BMSngAI0l2jMqxhZzJ-3vIo6QMZcloNltaK
+
+!procedure Storage($id, $name="", $tech="", $desc="")
+  IconElement($id, 'IconElement', 'gcp/Category/Storage', $name, $tech, $desc)
+!endprocedure
+
+!procedure StorageCard($id, $funcName="", $content="")
+  IconCardElement($id, 'IconCardElement', '<$StorageLg>', '', $funcName, $content)
+!endprocedure
+
+!procedure StorageGroup($id, $name='Storage', $tech='')
+  IconGroupElement($id, 'IconGroupElement', '<$StorageLg>', $name, $tech)
+!endprocedure

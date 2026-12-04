@@ -1,0 +1,24 @@
+' definition of the Item gcp/Core/Looker
+
+sprite $LookerXs [10x10/16z] DKm70W0W447w_vFhzXv0sY7Q9C_ag-fazfh0dMHx5bUKI89NpYju07m
+
+sprite $LookerSm [12x12/16z] FOkr0GC100BHxBzntg723hTCVBAoa7cftyVWw-P7flxIZt0UIm7ewuDvnEnutkW1
+
+sprite $LookerMd [16x16/16z] LO-50G0n20D9yFq7VXTwLHpa1J9XfKqvHMhAOVnbGjFy4utmcKr5E6MxzWzCtHXBJ0VO_4JwfVpaspVmoLnbr5atvpmU8HFSpZi
+
+sprite $LookerLg [20x20/16z] {
+XK-50GD13EA9FDb_uBfnjRWBVi6csTUO4jrBRCwbQrrJzJgBABM58YDxyurvOGCIGE9l7PYPExSiMYcewP9i4ozkZPtCguhNs5LLsRlNsEl-lXQCBPa2ECkP
+BTa6XoC
+}
+
+!procedure Looker($id, $name="", $tech="", $desc="")
+  IconElement($id, 'IconElement', 'gcp/Core/Looker', $name, $tech, $desc)
+!endprocedure
+
+!procedure LookerCard($id, $funcName="", $content="")
+  IconCardElement($id, 'IconCardElement', '<$LookerLg>', '', $funcName, $content)
+!endprocedure
+
+!procedure LookerGroup($id, $name='Looker', $tech='')
+  IconGroupElement($id, 'IconGroupElement', '<$LookerLg>', $name, $tech)
+!endprocedure

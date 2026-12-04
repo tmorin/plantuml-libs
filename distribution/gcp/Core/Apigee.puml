@@ -1,0 +1,24 @@
+' definition of the Item gcp/Core/Apigee
+
+sprite $ApigeeXs [10x10/16z] JKo50G0m20Adyl_5wx83m6Vkf7iV39007vEvsvZO6ufufkJxFiPJ-Qm1
+
+sprite $ApigeeSm [12x12/16z] LOt50S0m30DFfZhx3roctCiWO48PaAbZ3AWIAJ1W323EkQJbdF40rCKy6-IZCQ2RSrQWAaWzNH5YOWC
+
+sprite $ApigeeMd [16x16/16z] RS-55GCn30DGAURz5-wJo-s5lyEuIEIhLUhA8QUgbtuK6mAdPDFQaP6KnOZXmmu45ICU1_ZPhfjNZf_rUvxxvtdWhdtuhB7lUR-tC-ltFnVf1W
+
+sprite $ApigeeLg [20x20/16z] {
+bL250SGW38pBxxzlMmxU7UAUq1zFieA9EAjacRnLl4LFBje14njeDm_UY3J8il8qBZRjgjOHd_38wAB3VX0Bce5iWlmMRbvDp0WFmxopiH-vV9yxQd5SUppF
+8ZdZxcREMG-q2fLAhZSui5sq_E5MaIdqnzi1
+}
+
+!procedure Apigee($id, $name="", $tech="", $desc="")
+  IconElement($id, 'IconElement', 'gcp/Core/Apigee', $name, $tech, $desc)
+!endprocedure
+
+!procedure ApigeeCard($id, $funcName="", $content="")
+  IconCardElement($id, 'IconCardElement', '<$ApigeeLg>', '', $funcName, $content)
+!endprocedure
+
+!procedure ApigeeGroup($id, $name='Apigee', $tech='')
+  IconGroupElement($id, 'IconGroupElement', '<$ApigeeLg>', $name, $tech)
+!endprocedure

@@ -1,0 +1,24 @@
+' definition of the Item gcp/Category/Agents
+
+sprite $AgentsXs [10x10/16z] HOk53G102CHeQDX_utV1EOaVE6UEjb2S9p9g4clwhhoMND-KKrv2uaS7
+
+sprite $AgentsSm [12x12/16z] NKs30G1043fK-u_yvfbbZ-H8qKhAW6gjKKGjd6ChCtghsa4xpR-suBbnp_HGcmBjGCpM7CfB2W
+
+sprite $AgentsMd [16x16/16z] XSgt0GD020F08tnW_uNjsl4gaEIlc2Q2EW4JfzmhbmDzjdxIgq39oqq9w0kxWBWDz8xt_tqlvMQd0hLQTPTz6ewLzbOd1k8K4VI4lnu
+
+sprite $AgentsLg [20x20/16z] {
+bOy5eWGW20K79PxtF_2FbUqUamQ-e0oQe5KbWmWW8rf5B92W9bjf2WtAlR2SkVFO6hX0WHKd_eD1pfdIVZDfucoVwKzrzx6RE2ZBhsRpX7J6Ce1kDETCXa87
+PGIpTguLLB6L2RY3gLKGHcF55_m2
+}
+
+!procedure Agents($id, $name="", $tech="", $desc="")
+  IconElement($id, 'IconElement', 'gcp/Category/Agents', $name, $tech, $desc)
+!endprocedure
+
+!procedure AgentsCard($id, $funcName="", $content="")
+  IconCardElement($id, 'IconCardElement', '<$AgentsLg>', '', $funcName, $content)
+!endprocedure
+
+!procedure AgentsGroup($id, $name='Agents', $tech='')
+  IconGroupElement($id, 'IconGroupElement', '<$AgentsLg>', $name, $tech)
+!endprocedure

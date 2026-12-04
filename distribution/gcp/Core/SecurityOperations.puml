@@ -1,0 +1,24 @@
+' definition of the Item gcp/Core/SecurityOperations
+
+sprite $SecurityOperationsXs [10x10/16z] JSQ50S105CBGaDBzLwwUl2_0OhrLE21vGqpEkzqRy6j2xtZ_lG4iLBYb3RiB
+
+sprite $SecurityOperationsSm [12x12/16z] NOs50O0m40EJrFRVc7iShdqtVUWdk6aeQC5tLOPy-EZcqtVfyX7qg9mq2Nl7G0Yi6HLPzifpJdys
+
+sprite $SecurityOperationsMd [16x16/16z] ZOs55GH124E3G_yDtylv-lwH92E0BV8593BUP38NNdni0feHwR_i8gBpoqOjJkegfy2f3KcgEzI02ZeoRD016Y8ZFtav1vpnGpJVt-41
+
+sprite $SecurityOperationsLg [20x20/16z] {
+bSk54GCn34JHlpvX_mrdv90pc7j64V_pF3X3jGwbdKiEhrm1vaDdxef9PPqvO-X-hi7sRnMq62sMxO-XPlE4oxGw81sslcPkRcjUrCRcBNXHfK3PuX1jri4l
+HOYR7W
+}
+
+!procedure SecurityOperations($id, $name="", $tech="", $desc="")
+  IconElement($id, 'IconElement', 'gcp/Core/SecurityOperations', $name, $tech, $desc)
+!endprocedure
+
+!procedure SecurityOperationsCard($id, $funcName="", $content="")
+  IconCardElement($id, 'IconCardElement', '<$SecurityOperationsLg>', '', $funcName, $content)
+!endprocedure
+
+!procedure SecurityOperationsGroup($id, $name='Security Operations', $tech='')
+  IconGroupElement($id, 'IconGroupElement', '<$SecurityOperationsLg>', $name, $tech)
+!endprocedure
