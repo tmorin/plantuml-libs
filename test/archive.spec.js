@@ -16,7 +16,7 @@ const TMP_DIR = P.resolve(".tmp/archive-spec")
 const context = { info() {}, debug() {}, warn() {}, error() {} }
 
 // builds a real zip (stored entries, no compression) without any dependency
-function buildZip(entries) {
+function buildZip(entries, modes = {}) {
   const locals = []
   const centrals = []
   let offset = 0
@@ -39,7 +39,7 @@ function buildZip(entries) {
     central.writeUInt32LE(data.length, 20)
     central.writeUInt32LE(data.length, 24)
     central.writeUInt16LE(nameBuf.length, 28)
-    central.writeUInt32LE((0o100644 << 16) >>> 0, 38)
+    central.writeUInt32LE(((modes[name] || 0o100644) << 16) >>> 0, 38)
     central.writeUInt32LE(offset, 42)
     locals.push(local, nameBuf, data)
     centrals.push(central, nameBuf)
@@ -195,6 +195,24 @@ describe("workdir/archive extractArchive", function () {
     A.equal(F.existsSync(`${destDir}.part`), false)
     A.equal(F.existsSync(P.join(destDir, "stale.txt")), false)
     A.equal(F.readFileSync(P.join(destDir, "a.txt"), "utf8"), "first")
+  })
+
+  it("should skip the symbolic links, so that nothing is written outside", async function () {
+    const outside = P.join(TMP_DIR, "outside")
+    F.mkdirSync(outside)
+    const entries = { link: outside, "link/c.txt": "third" }
+    F.writeFileSync(zipFile, buildZip(entries, { link: 0o120777 }))
+    await extractArchive(context, zipFile, destDir)
+    A.equal(F.lstatSync(P.join(destDir, "link")).isDirectory(), true)
+    A.equal(F.readFileSync(P.join(destDir, "link", "c.txt"), "utf8"), "third")
+    A.deepEqual(F.readdirSync(outside), [])
+  })
+
+  it("should reject an entry name which leaves the directory", async function () {
+    F.writeFileSync(zipFile, buildZip({ "../escape.txt": "out" }))
+    await A.rejects(extractArchive(context, zipFile, destDir), /relative path/)
+    A.equal(F.existsSync(P.join(TMP_DIR, "escape.txt")), false)
+    A.equal(F.existsSync(destDir), false)
   })
 
   it("should not extract again when the directory is complete", async function () {
