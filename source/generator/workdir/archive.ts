@@ -2,7 +2,7 @@ import P from "path"
 import F from "fs"
 import { pipeline } from "stream/promises"
 import fetch from "node-fetch"
-import extractZip from "extract-zip"
+import yauzl from "yauzl"
 import { PackageContext } from "./factories"
 
 // the signature of a zip local file header, which every non-empty archive starts with
@@ -60,6 +60,38 @@ export async function download(
   }
 }
 
+// the file type bits of the unix mode kept in the external attributes of an entry
+const S_IFMT = 0o170000
+const S_IFLNK = 0o120000
+
+// writes the files and directories of an archive in `dir`; symbolic links are
+// skipped, so that no entry can redirect a later write outside of `dir`, and
+// yauzl rejects the entry names which are absolute or contain ".."
+async function unzip(context: PackageContext, zipFile: string, dir: string) {
+  const zip = await yauzl.openPromise(zipFile)
+  try {
+    for await (const entry of zip.eachEntry()) {
+      if (entry.fileName.startsWith("__MACOSX/")) {
+        continue
+      }
+      if (((entry.externalFileAttributes >>> 16) & S_IFMT) === S_IFLNK) {
+        context.debug("skip the symbolic link (%s)", entry.fileName)
+        continue
+      }
+      const target = P.join(dir, entry.fileName)
+      if (entry.fileName.endsWith("/")) {
+        await F.promises.mkdir(target, { recursive: true })
+        continue
+      }
+      await F.promises.mkdir(P.dirname(target), { recursive: true })
+      const content = await zip.openReadStreamPromise(entry)
+      await pipeline(content, F.createWriteStream(target))
+    }
+  } finally {
+    zip.close()
+  }
+}
+
 export async function extractArchive(
   context: PackageContext,
   zipFile: string,
@@ -72,7 +104,7 @@ export async function extractArchive(
     F.rmSync(partDir, { recursive: true, force: true })
     F.mkdirSync(partDir, { recursive: true })
     try {
-      await extractZip(zipFile, { dir: P.resolve(partDir) })
+      await unzip(context, zipFile, partDir)
       F.renameSync(partDir, destDir)
     } catch (e) {
       F.rmSync(partDir, { recursive: true, force: true })
