@@ -1,7 +1,7 @@
 ---
 type: wave
 wave: 005
-status: proposed
+status: planned
 date: 2026-12-20
 related:
   - docs/wav/wav-005-azure-simpleicons-upgrade/wbc-005-azure-simpleicons-upgrade.md
@@ -62,7 +62,7 @@ minor release.
 wave_manifest:
   wave: 005
   slug: azure-simpleicons-upgrade
-  status: proposed
+  status: planned
   sources: []
   phases:
     - id: P1
