@@ -1,7 +1,7 @@
 ---
 type: wave
 wave: 005
-status: planned
+status: completed
 date: 2026-12-20
 related:
   - docs/wav/wav-005-azure-simpleicons-upgrade/wbc-005-azure-simpleicons-upgrade.md
@@ -62,7 +62,7 @@ minor release.
 wave_manifest:
   wave: 005
   slug: azure-simpleicons-upgrade
-  status: planned
+  status: completed
   sources: []
   phases:
     - id: P1
@@ -88,14 +88,14 @@ wave_manifest:
       slug: azure-icons-v25
       phase: P1
       depends_on: []
-      run: null
+      run: 0020
       delegation: standard
       focus: 'a diagram author gets the Azure icons of icon set V25'
     - id: W-2
       slug: simpleicons-16-41
       phase: P1
       depends_on: []
-      run: null
+      run: 0021
       profile: fix
       delegation: standard
       focus: 'a diagram author gets the brands of Simple Icons 16.41.0'
@@ -103,7 +103,7 @@ wave_manifest:
       slug: distribution-regen-azure-on-ci
       phase: P2
       depends_on: [W-1]
-      run: null
+      run: 0022
       profile: fix
       delegation: standard
       focus: 'the committed distribution/azure shows icon set V25'
@@ -111,7 +111,7 @@ wave_manifest:
       slug: distribution-regen-simpleicons-on-ci
       phase: P2
       depends_on: [W-2, W-3]
-      run: null
+      run: 0023
       profile: fix
       delegation: standard
       focus: 'the committed distribution/simpleicons shows Simple Icons 16.41.0'
