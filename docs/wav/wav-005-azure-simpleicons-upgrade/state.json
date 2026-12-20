@@ -97,14 +97,151 @@
      ],
      "digest": "e4fb655e10f6c8b6f177ed805f3e1d7f00bf9b1cf50aed47bb0b4eeeb4d2715c"
     }
+   },
+   "fetch": [
+    {
+     "at": "2026-12-20T03:04:15Z",
+     "detail": "",
+     "name": "plantuml-libs",
+     "ok": true,
+     "path": ".",
+     "skipped": false
+    }
+   ],
+   "replay": {
+    "1": [
+     {
+      "at": "2026-12-20T03:04:53Z",
+      "check": 0,
+      "exit": 0,
+      "flaky": false,
+      "held": true,
+      "stdout": "> @tmorin/plantuml-libs@19.0.1 lint\n> eslint .",
+      "tree": "e5a68f83a3dadb6843fcebb520260239f1a329c3"
+     }
+    ],
+    "2": [
+     {
+      "at": "2026-12-20T03:04:53Z",
+      "check": 0,
+      "exit": 0,
+      "flaky": false,
+      "held": true,
+      "stdout": "> @tmorin/plantuml-libs@19.0.1 test\n> mocha\n\n\n\n  workdir/archive download\n    ✔ should write the body of a 2xx response\n    ✔ should reject a 404 response and leave no file behind\n    ✔ should reject a 500 response and leave no file behind\n    ✔ should reject a 200 response with an empty body and leave no file behind\n    ✔ should reject a 200 response whose body is not a zip and leave no file behind\n    ✔ should reject a 200 response whose body is an empty zip and leave no file behind\n    ✔ should not fetch again when the archive is already cached\n    ✔ should discard a cached file that is not a zip and fetch it again\n    ✔ should leave no file when a cached non-zip file cannot be fetched again\n\n  workdir/archive extractArchive\n    ✔ should extract a complete archive\n    ✔ should leave no directory when the extraction fails, then extract a good archive\n    ✔ should clear a stale part directory left by a killed run\n    ✔ should skip the symbolic links, so that nothing is written outside\n    ✔ should reject an entry name which leaves the directory\n    ✔ should not extract again when the directory is complete\n\n  workdir generator exit code\n    ✔ should exit non-zero when the generation fails (3783ms)\n\n  aws families\n    findFamiliesWithoutColor\n      ✔ should list the families without a row, sorted and without duplicate\n      ✔ should ignore the items without family\n      ✔ should return nothing when every family has a row\n    assertFamiliesHaveColor, called by AwsFactory.create\n      ✔ should throw naming the package, the families and families.csv\n      ✔ should pass when every family has a row\n    families.csv\n      ✔ should have no duplicate name and be sorted by name\n      ✔ should only use colors defined by bootstrap.tera\n\n  gcp package\n    ✔ should return the Core, Category and Group modules, without Item\n    ✔ should take the names from the folders\n    ✔ should ignore the PNG, .ai and .DS_Store files\n    ✔ should reject when the archive of gcp/Core has no SVG\n  ",
+      "suite": "suite-gate-P1-1",
+      "tree": "e5a68f83a3dadb6843fcebb520260239f1a329c3"
+     }
+    ],
+    "3": [
+     {
+      "at": "2026-12-20T03:04:53Z",
+      "check": 0,
+      "exit": 0,
+      "flaky": false,
+      "held": true,
+      "stdout": "> @tmorin/plantuml-libs@19.0.1 generate:workdir\n> ts-node source/generator/workdir -p azure -w .tmp/gate-azure\n\nazure: process the package azure\nazure: download (https://arch-center.azureedge.net/icons/Azure_Public_Service_Icons_V25.zip) to (.tmp/gate-azure/.tmp/azure/icons.zip)\nazure: extract (.tmp/gate-azure/.tmp/azure/icons.zip) in (.tmp/gate-azure/.tmp/azure/icons)\nazure: discovered 721 pictures file from .tmp/gate-azure/.tmp/azure/icons\nazure: found (721) icons\nazure: found (7) groups\nazure: package processed: 821.423ms\nlibrary generated: 825.053ms\ngeneration done",
+      "tree": "e5a68f83a3dadb6843fcebb520260239f1a329c3"
+     }
+    ],
+    "4": [
+     {
+      "at": "2026-12-20T03:04:53Z",
+      "check": 0,
+      "exit": 0,
+      "flaky": false,
+      "held": true,
+      "stdout": "> @tmorin/plantuml-libs@19.0.1 generate:workdir\n> ts-node source/generator/workdir -p simpleicons -w .tmp/gate-simpleicons\n\nsimpleicons: process the package simpleicons\nsimpleicons: download (https://github.com/simple-icons/simple-icons/archive/16.41.0.zip) to (.tmp/gate-simpleicons/.tmp/simpleicons/icons.zip)\nsimpleicons: extract (.tmp/gate-simpleicons/.tmp/simpleicons/icons.zip) in (.tmp/gate-simpleicons/.tmp/simpleicons/icons)\nsimpleicons: skip the symbolic link (simple-icons-16.41.0/.nvmrc)\nsimpleicons: discovered 3478 pictures file from .tmp/gate-simpleicons/.tmp/simpleicons/icons\nsimpleicons: found (27) modules\nsimpleicons: package processed: 2.947s\nlibrary generated: 2.951s\ngeneration done",
+      "tree": "e5a68f83a3dadb6843fcebb520260239f1a329c3"
+     }
+    ],
+    "5": [
+     {
+      "at": "2026-12-20T03:04:53Z",
+      "check": 0,
+      "exit": 0,
+      "flaky": false,
+      "held": true,
+      "stdout": "1",
+      "tree": "e5a68f83a3dadb6843fcebb520260239f1a329c3"
+     }
+    ],
+    "6": [
+     {
+      "at": "2026-12-20T03:04:53Z",
+      "check": 0,
+      "exit": 0,
+      "flaky": false,
+      "held": true,
+      "stdout": "1",
+      "tree": "e5a68f83a3dadb6843fcebb520260239f1a329c3"
+     }
+    ]
    }
   }
  },
- "gates": {},
+ "gates": {
+  "P1": {
+   "by": "script",
+   "canonical_discharge": {
+    "held": true
+   },
+   "criteria": [
+    {
+     "evidence": "exit 0, held",
+     "held": true,
+     "index": 1,
+     "kind": "replayed"
+    },
+    {
+     "evidence": "exit 0, held",
+     "held": true,
+     "index": 2,
+     "kind": "replayed"
+    },
+    {
+     "evidence": "exit 0, held",
+     "held": true,
+     "index": 3,
+     "kind": "replayed"
+    },
+    {
+     "evidence": "exit 0, held",
+     "held": true,
+     "index": 4,
+     "kind": "replayed"
+    },
+    {
+     "evidence": "exit 0, held",
+     "held": true,
+     "index": 5,
+     "kind": "replayed"
+    },
+    {
+     "evidence": "exit 0, held",
+     "held": true,
+     "index": 6,
+     "kind": "replayed"
+    }
+   ],
+   "fetch": [
+    {
+     "at": "2026-12-20T03:04:15Z",
+     "detail": "",
+     "name": "plantuml-libs",
+     "ok": true,
+     "path": ".",
+     "skipped": false
+    }
+   ],
+   "unmet": [],
+   "verdict": "held"
+  }
+ },
  "generations": {
   "run:0020": 2,
   "run:0021": 1,
-  "wave": 1
+  "run:0022": 2,
+  "wave": 2
  },
  "resume": {
   "0020": [
@@ -122,6 +259,12 @@
    }
   ],
   "0021": [
+   {
+    "kind": "stage",
+    "n": 12
+   }
+  ],
+  "0022": [
    {
     "kind": "stage",
     "n": 12
@@ -238,8 +381,79 @@
      "source/library/packages/simpleicons/index.ts"
     ]
    }
+  },
+  "W-3": {
+   "begun_at": "2026-12-20",
+   "blocked": [],
+   "number": "0022",
+   "phase": "P2",
+   "review": {
+    "at": "2026-12-20",
+    "base": "HEAD",
+    "defects": [],
+    "files": 0,
+    "lines": 0,
+    "notes": [
+     {
+      "file": "docs/wav/wav-005-azure-simpleicons-upgrade/state.json",
+      "summary": "Outside-scope state.json is wave bookkeeping rewritten by the run-management script; it belongs to the wave, not to the run's content."
+     },
+     {
+      "file": "docs/wav/wav-005-azure-simpleicons-upgrade/run/run-0022-distribution-regen-azure-on-ci/run-0022-distribution-regen-azure-on-ci.md",
+      "summary": "The run diff is empty (0 files): the work is the CI commit 48a69f0f30, already on the branch. Its 2935 files are all under distribution/azure/ (checked with git show --name-only: 0 outside), matching the run document."
+     }
+    ],
+    "repaired": false,
+    "verdict": "clean"
+   },
+   "start_points": [
+    {
+     "ref": "refs/heads/wave-005",
+     "repo": ".",
+     "sha": "64ad7cd7ee726e3f62139e88ea6db8760c9ce5c3"
+    }
+   ],
+   "status": "verified",
+   "tiers": "cost profile low-cost; overrides of declared tiers: settings from .claude/run-management.yaml: repos=plantuml-libs:per-run; autonomy override: none; tiers: W-3 standard (sonnet, effort high); runs execute one after another in this worktree; each run through its own design workflow then implement workflow (one leaf agent per stage and per task)",
+   "verified": {
+    "at": "2026-12-20",
+    "check_items": [
+     "suite green on this tree: npm test",
+     "check_run: no miss",
+     "judgment met"
+    ],
+    "judged": "met",
+    "outside_scope": [],
+    "suite": {
+     "command": "npm test",
+     "duration_s": 100,
+     "exit_code": 0,
+     "tree": "72c652fba2620ca1cc0f2c97959c31798743b283"
+    },
+    "untracked": []
+   }
   }
  },
  "schema": 1,
+ "stops": [
+  {
+   "at": "2026-12-20",
+   "code": "stage-not-done",
+   "detail": "stage not done {\"stage\":12,\"summary\":\"I wrote the run 0022 document body but did not run the stage. It needs a push and a dispatched CI build, which are the operator's to carry out. I did not run the suite, and I appended no \\\"Stage 12\\\" Log line. Read-only checks show branch `wave-005` is not on origin, and `gh run list --workflow package-builder.yaml --branch wave-005` returns an empty list.\",\"blocker\":\"The operator must run these in order. (1) `git push -u origin wave-005`. (2) `gh workflow run package-builder.yaml --ref wave-005 -f pkgName=azure`. Everything after that depends on the run id from step 2: wait for the run to finish with `gh run list --workflow package-builder.yaml --branch wave-005` and `gh run watch <id>`, then run `git pull --ff-only` and look at one rendered PNG under `distribution/azure`. After that, re-run Stage 12 so the suite and the criteria are checked. The wave's standing authorisation covers this push and one azure dispatch, plus one more only if the rende",
+   "run": "0022",
+   "scope": "design",
+   "state": "blocked",
+   "version": "7.3.0"
+  },
+  {
+   "at": "2026-12-20",
+   "code": "run-not-verified-completed",
+   "detail": "run not verified completed {\"blocked\":[{\"id\":\"W-3\",\"reason\":\"W-3: design workflow returned blocked: stage not done {\\\"stage\\\":12,\\\"summary\\\":\\\"I wrote the run 0022 document body but did not run the stage. It needs a push and a dispatched CI build, which are the operator's to carry out. I did not run the suite, and I appended no \\\\\\\"Stage 12\\\\\\\" Log line. Read-only checks show branch `wave-005` is not on origin, and `gh run list --workflow package-builder.yaml --branch wave-005` returns an empty list.\\\",\\\"blocker\\\":\\\"The operator must run these in order. (1) `git push -u origin wave-005`. (2) `gh workflow run package-builder.yaml --ref wave-005 -f pkgName=azure`. Everything after that depends on the run id from step 2: wait for the run to finish with `gh run list --workflow package-builder.yaml --branch wave-005` and `gh run watch <id>`, then run `git pull --ff-only` and look at one rendered PNG under `distribution/azure`. After that, re-run Stage 12 so the suite and the criteria are ch",
+   "run": "",
+   "scope": "wave",
+   "state": "blocked",
+   "version": "7.3.0"
+  }
+ ],
  "wave": "005"
 }
