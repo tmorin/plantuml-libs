@@ -1,6 +1,6 @@
 # E
 
-The module contains 99 items.
+The module contains 100 items.
 
 
 
@@ -90,6 +90,7 @@ The module contains 99 items.
 | ![illustration of simpleicons/E/Etihadairways](../../simpleicons/E/Etihadairways.png) | [simpleicons/E/Etihadairways](../../simpleicons/E/Etihadairways.md) |
 | ![illustration of simpleicons/E/Etsy](../../simpleicons/E/Etsy.png) | [simpleicons/E/Etsy](../../simpleicons/E/Etsy.md) |
 | ![illustration of simpleicons/E/Europeanunion](../../simpleicons/E/Europeanunion.png) | [simpleicons/E/Europeanunion](../../simpleicons/E/Europeanunion.md) |
+| ![illustration of simpleicons/E/Eve](../../simpleicons/E/Eve.png) | [simpleicons/E/Eve](../../simpleicons/E/Eve.md) |
 | ![illustration of simpleicons/E/Eventstore](../../simpleicons/E/Eventstore.png) | [simpleicons/E/Eventstore](../../simpleicons/E/Eventstore.md) |
 | ![illustration of simpleicons/E/Evernote](../../simpleicons/E/Evernote.png) | [simpleicons/E/Evernote](../../simpleicons/E/Evernote.md) |
 | ![illustration of simpleicons/E/Everydotorg](../../simpleicons/E/Everydotorg.png) | [simpleicons/E/Everydotorg](../../simpleicons/E/Everydotorg.md) |

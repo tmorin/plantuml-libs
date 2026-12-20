@@ -1,6 +1,6 @@
 # K
 
-The module contains 95 items.
+The module contains 96 items.
 
 
 
@@ -59,6 +59,7 @@ The module contains 95 items.
 | ![illustration of simpleicons/K/Kirby](../../simpleicons/K/Kirby.png) | [simpleicons/K/Kirby](../../simpleicons/K/Kirby.md) |
 | ![illustration of simpleicons/K/Kit](../../simpleicons/K/Kit.png) | [simpleicons/K/Kit](../../simpleicons/K/Kit.md) |
 | ![illustration of simpleicons/K/Kitsu](../../simpleicons/K/Kitsu.png) | [simpleicons/K/Kitsu](../../simpleicons/K/Kitsu.md) |
+| ![illustration of simpleicons/K/Kitty](../../simpleicons/K/Kitty.png) | [simpleicons/K/Kitty](../../simpleicons/K/Kitty.md) |
 | ![illustration of simpleicons/K/Kiwix](../../simpleicons/K/Kiwix.png) | [simpleicons/K/Kiwix](../../simpleicons/K/Kiwix.md) |
 | ![illustration of simpleicons/K/Klarna](../../simpleicons/K/Klarna.png) | [simpleicons/K/Klarna](../../simpleicons/K/Klarna.md) |
 | ![illustration of simpleicons/K/Kleinanzeigen](../../simpleicons/K/Kleinanzeigen.png) | [simpleicons/K/Kleinanzeigen](../../simpleicons/K/Kleinanzeigen.md) |

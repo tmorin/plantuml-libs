@@ -1,0 +1,19 @@
+' definition of the Item simpleicons/K/Kitty
+
+sprite $KittyXs [10x10/16z] JOc55O00449FR8Ntzz_MZWkoVeFPRnVAl4zKClqmz5WrER4pxNLleAz3PNgKCw-NWkpPFSt-6m
+
+sprite $KittySm [12x12/16z] LSbL0aHH209GRjgw_zLEpulpem1knCYTJF2owsC3RMis8gJk1djLpA_HWEMMxc6-y19MB_WerVCNIqzyP1HJu2CoiW9tJm
+
+sprite $KittyMd [16x16/16z] {
+RSo50KCX30JGmudU_jFMlV_XHF1lTTGnAlh23LzmKJ19lyrrUPI-X1qYw9JLIncQd5Mj3gQEMpPDzrOZEG5Cqs0cNMtY9fKtUA2ixpUdVhrrCI8-yidPHxxp
+l_kj1nmu0m
+}
+
+sprite $KittyLg [20x20/16z] {
+XOw50GCm20H3Q8Fp-qzRTxqe_kCBamuNqUbxSJ5Wsa2h0Nnnue5BvL2WwdpqLCrB3Jv69Ws7wU91B5POH1P42sN2D3XnG3HJ1GU2BnFCOstTxJfbhj34YT1O
+LuN8lakv-fpVVOXDl_amyzNN7EYgVlIf0rlczUYxyiStRunlx04
+}
+
+!procedure Kitty($id, $name="", $tech="", $desc="")
+  IconElement($id, 'IconElement', 'simpleicons/K/Kitty', $name, $tech, $desc)
+!endprocedure

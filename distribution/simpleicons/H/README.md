@@ -1,6 +1,6 @@
 # H
 
-The module contains 113 items.
+The module contains 114 items.
 
 
 
@@ -24,6 +24,7 @@ The module contains 113 items.
 | ![illustration of simpleicons/H/Handshake](../../simpleicons/H/Handshake.png) | [simpleicons/H/Handshake](../../simpleicons/H/Handshake.md) |
 | ![illustration of simpleicons/H/HandshakeProtocol](../../simpleicons/H/HandshakeProtocol.png) | [simpleicons/H/HandshakeProtocol](../../simpleicons/H/HandshakeProtocol.md) |
 | ![illustration of simpleicons/H/Happycow](../../simpleicons/H/Happycow.png) | [simpleicons/H/Happycow](../../simpleicons/H/Happycow.md) |
+| ![illustration of simpleicons/H/Haproxy](../../simpleicons/H/Haproxy.png) | [simpleicons/H/Haproxy](../../simpleicons/H/Haproxy.md) |
 | ![illustration of simpleicons/H/Harbor](../../simpleicons/H/Harbor.png) | [simpleicons/H/Harbor](../../simpleicons/H/Harbor.md) |
 | ![illustration of simpleicons/H/Harmonyos](../../simpleicons/H/Harmonyos.png) | [simpleicons/H/Harmonyos](../../simpleicons/H/Harmonyos.md) |
 | ![illustration of simpleicons/H/Hashcat](../../simpleicons/H/Hashcat.png) | [simpleicons/H/Hashcat](../../simpleicons/H/Hashcat.md) |

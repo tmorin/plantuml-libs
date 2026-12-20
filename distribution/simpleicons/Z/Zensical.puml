@@ -1,0 +1,19 @@
+' definition of the Item simpleicons/Z/Zensical
+
+sprite $ZensicalXs [10x10/16z] 3SMt0GD1300WFkcKzf_NfW7Vz3uWBp9SbTidv3CtSSrd6sU2RY8IlTwvzdBFaoAhigx_2F1ixuSV
+
+sprite $ZensicalSm [12x12/16z] 9Ke54W1128Bj4E__lpsTDIb4RPS6NYbsvM4ftaWqeVa-qTkmXfY1a41b3ESxSHDZpu292M-mWDHOk6T_T--Gr42MKGepjlBWrP1y9_W1
+
+sprite $ZensicalMd [16x16/16z] {
+DKw74O1038BlDUo_hIQUw7SQ7CaaJUB7sMJPwlzv39-f4-IKkl8x0o-3afcTQwO5YdC7fm1Pm9ugdvJDxOh4Bq6MuZxEQNRXupc_gS7ldUz-VdUYp9uKiMGM
+iQvsPNfHer9OXxI787RQXTm7FpWbptSy
+}
+
+sprite $ZensicalLg [20x20/16z] {
+JSy74iCW30NHHG92vA1__zl6ZEkpQJjL73xQXVFYsbgFLBvg4ujDZIUg7kSuek-gfYyhElpqCc0chahPkPN249Wy4fRl1Ci4CXH7SxLG5Y2apY6bnjAlrjjG
+uMe1bAbXygE58e6P1haTBSDbe47XAwCKgfoSyD7B3rm3VAdLbzVOOFCuZpYDHUs9diheRPFpuY4z8_q1
+}
+
+!procedure Zensical($id, $name="", $tech="", $desc="")
+  IconElement($id, 'IconElement', 'simpleicons/Z/Zensical', $name, $tech, $desc)
+!endprocedure

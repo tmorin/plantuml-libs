@@ -1,0 +1,13 @@
+' definition of the Item simpleicons/E/Eve
+
+sprite $EveXs [10x10/16z] VS415S105CAm0jsRVyVdu2USsXbgkm7vs2RmW-j2eIkd1m
+
+sprite $EveSm [12x12/16z] bOf50G0m3CHI7FZtErJGV0ufukwHWlLZp1IGWPXzFq7DpWNEYN2do0O
+
+sprite $EveMd [16x16/16z] hOpL0O1G30ElWiF-wv8W6xpxQcCCPdhHbREFYCZCWhWgzNHtOguWzVp_eOX_HVnlA_hrQ68EQ8G76SmD
+
+sprite $EveLg [20x20/16z] pOs50S0W3C0ojyh_tmw74mZKZOdGW8Ze5_p5WnDWmFPih-kwj-pA3TiT4Zrt2oL7PRVnXcXeN7mXjAc411Fn0m
+
+!procedure Eve($id, $name="", $tech="", $desc="")
+  IconElement($id, 'IconElement', 'simpleicons/E/Eve', $name, $tech, $desc)
+!endprocedure

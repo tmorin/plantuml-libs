@@ -1,6 +1,6 @@
 # O
 
-The module contains 112 items.
+The module contains 114 items.
 
 
 
@@ -13,6 +13,7 @@ The module contains 112 items.
 | ![illustration of simpleicons/O/Obsstudio](../../simpleicons/O/Obsstudio.png) | [simpleicons/O/Obsstudio](../../simpleicons/O/Obsstudio.md) |
 | ![illustration of simpleicons/O/Obtainium](../../simpleicons/O/Obtainium.png) | [simpleicons/O/Obtainium](../../simpleicons/O/Obtainium.md) |
 | ![illustration of simpleicons/O/Ocaml](../../simpleicons/O/Ocaml.png) | [simpleicons/O/Ocaml](../../simpleicons/O/Ocaml.md) |
+| ![illustration of simpleicons/O/Oceanbase](../../simpleicons/O/Oceanbase.png) | [simpleicons/O/Oceanbase](../../simpleicons/O/Oceanbase.md) |
 | ![illustration of simpleicons/O/Oclc](../../simpleicons/O/Oclc.png) | [simpleicons/O/Oclc](../../simpleicons/O/Oclc.md) |
 | ![illustration of simpleicons/O/Oclif](../../simpleicons/O/Oclif.png) | [simpleicons/O/Oclif](../../simpleicons/O/Oclif.md) |
 | ![illustration of simpleicons/O/Octanerender](../../simpleicons/O/Octanerender.png) | [simpleicons/O/Octanerender](../../simpleicons/O/Octanerender.md) |
@@ -82,6 +83,7 @@ The module contains 112 items.
 | ![illustration of simpleicons/O/Opentui](../../simpleicons/O/Opentui.png) | [simpleicons/O/Opentui](../../simpleicons/O/Opentui.md) |
 | ![illustration of simpleicons/O/Openverse](../../simpleicons/O/Openverse.png) | [simpleicons/O/Openverse](../../simpleicons/O/Openverse.md) |
 | ![illustration of simpleicons/O/Openvpn](../../simpleicons/O/Openvpn.png) | [simpleicons/O/Openvpn](../../simpleicons/O/Openvpn.md) |
+| ![illustration of simpleicons/O/Openvsx](../../simpleicons/O/Openvsx.png) | [simpleicons/O/Openvsx](../../simpleicons/O/Openvsx.md) |
 | ![illustration of simpleicons/O/Openwrt](../../simpleicons/O/Openwrt.png) | [simpleicons/O/Openwrt](../../simpleicons/O/Openwrt.md) |
 | ![illustration of simpleicons/O/Openzeppelin](../../simpleicons/O/Openzeppelin.png) | [simpleicons/O/Openzeppelin](../../simpleicons/O/Openzeppelin.md) |
 | ![illustration of simpleicons/O/Openzfs](../../simpleicons/O/Openzfs.png) | [simpleicons/O/Openzfs](../../simpleicons/O/Openzfs.md) |

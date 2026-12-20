@@ -1,6 +1,6 @@
 # A
 
-The module contains 263 items.
+The module contains 265 items.
 
 
 
@@ -71,6 +71,7 @@ The module contains 263 items.
 | ![illustration of simpleicons/A/Airtable](../../simpleicons/A/Airtable.png) | [simpleicons/A/Airtable](../../simpleicons/A/Airtable.md) |
 | ![illustration of simpleicons/A/Airtel](../../simpleicons/A/Airtel.png) | [simpleicons/A/Airtel](../../simpleicons/A/Airtel.md) |
 | ![illustration of simpleicons/A/Airtransat](../../simpleicons/A/Airtransat.png) | [simpleicons/A/Airtransat](../../simpleicons/A/Airtransat.md) |
+| ![illustration of simpleicons/A/Aisdk](../../simpleicons/A/Aisdk.png) | [simpleicons/A/Aisdk](../../simpleicons/A/Aisdk.md) |
 | ![illustration of simpleicons/A/Ajv](../../simpleicons/A/Ajv.png) | [simpleicons/A/Ajv](../../simpleicons/A/Ajv.md) |
 | ![illustration of simpleicons/A/Akamai](../../simpleicons/A/Akamai.png) | [simpleicons/A/Akamai](../../simpleicons/A/Akamai.md) |
 | ![illustration of simpleicons/A/Akasaair](../../simpleicons/A/Akasaair.png) | [simpleicons/A/Akasaair](../../simpleicons/A/Akasaair.md) |
@@ -222,6 +223,7 @@ The module contains 263 items.
 | ![illustration of simpleicons/A/Asciinema](../../simpleicons/A/Asciinema.png) | [simpleicons/A/Asciinema](../../simpleicons/A/Asciinema.md) |
 | ![illustration of simpleicons/A/Asda](../../simpleicons/A/Asda.png) | [simpleicons/A/Asda](../../simpleicons/A/Asda.md) |
 | ![illustration of simpleicons/A/Aseprite](../../simpleicons/A/Aseprite.png) | [simpleicons/A/Aseprite](../../simpleicons/A/Aseprite.md) |
+| ![illustration of simpleicons/A/Aspire](../../simpleicons/A/Aspire.png) | [simpleicons/A/Aspire](../../simpleicons/A/Aspire.md) |
 | ![illustration of simpleicons/A/Assemblyscript](../../simpleicons/A/Assemblyscript.png) | [simpleicons/A/Assemblyscript](../../simpleicons/A/Assemblyscript.md) |
 | ![illustration of simpleicons/A/Asterisk](../../simpleicons/A/Asterisk.png) | [simpleicons/A/Asterisk](../../simpleicons/A/Asterisk.md) |
 | ![illustration of simpleicons/A/Astonmartin](../../simpleicons/A/Astonmartin.png) | [simpleicons/A/Astonmartin](../../simpleicons/A/Astonmartin.md) |

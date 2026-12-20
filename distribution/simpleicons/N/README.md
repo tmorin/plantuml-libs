@@ -1,6 +1,6 @@
 # N
 
-The module contains 116 items.
+The module contains 117 items.
 
 
 
@@ -48,6 +48,7 @@ The module contains 116 items.
 | ![illustration of simpleicons/N/Nette](../../simpleicons/N/Nette.png) | [simpleicons/N/Nette](../../simpleicons/N/Nette.md) |
 | ![illustration of simpleicons/N/Netto](../../simpleicons/N/Netto.png) | [simpleicons/N/Netto](../../simpleicons/N/Netto.md) |
 | ![illustration of simpleicons/N/Neutralinojs](../../simpleicons/N/Neutralinojs.png) | [simpleicons/N/Neutralinojs](../../simpleicons/N/Neutralinojs.md) |
+| ![illustration of simpleicons/N/Newapi](../../simpleicons/N/Newapi.png) | [simpleicons/N/Newapi](../../simpleicons/N/Newapi.md) |
 | ![illustration of simpleicons/N/Newbalance](../../simpleicons/N/Newbalance.png) | [simpleicons/N/Newbalance](../../simpleicons/N/Newbalance.md) |
 | ![illustration of simpleicons/N/Newegg](../../simpleicons/N/Newegg.png) | [simpleicons/N/Newegg](../../simpleicons/N/Newegg.md) |
 | ![illustration of simpleicons/N/Newgrounds](../../simpleicons/N/Newgrounds.png) | [simpleicons/N/Newgrounds](../../simpleicons/N/Newgrounds.md) |
