@@ -1,6 +1,6 @@
 # Z
 
-The module contains 47 items.
+The module contains 49 items.
 
 
 
@@ -29,6 +29,7 @@ The module contains 47 items.
 | ![illustration of simpleicons/Z/Zenn](../../simpleicons/Z/Zenn.png) | [simpleicons/Z/Zenn](../../simpleicons/Z/Zenn.md) |
 | ![illustration of simpleicons/Z/Zenodo](../../simpleicons/Z/Zenodo.png) | [simpleicons/Z/Zenodo](../../simpleicons/Z/Zenodo.md) |
 | ![illustration of simpleicons/Z/Zensar](../../simpleicons/Z/Zensar.png) | [simpleicons/Z/Zensar](../../simpleicons/Z/Zensar.md) |
+| ![illustration of simpleicons/Z/Zensical](../../simpleicons/Z/Zensical.png) | [simpleicons/Z/Zensical](../../simpleicons/Z/Zensical.md) |
 | ![illustration of simpleicons/Z/Zerodha](../../simpleicons/Z/Zerodha.png) | [simpleicons/Z/Zerodha](../../simpleicons/Z/Zerodha.md) |
 | ![illustration of simpleicons/Z/Zerotier](../../simpleicons/Z/Zerotier.png) | [simpleicons/Z/Zerotier](../../simpleicons/Z/Zerotier.md) |
 | ![illustration of simpleicons/Z/Zettlr](../../simpleicons/Z/Zettlr.png) | [simpleicons/Z/Zettlr](../../simpleicons/Z/Zettlr.md) |
@@ -38,6 +39,7 @@ The module contains 47 items.
 | ![illustration of simpleicons/Z/Zigbee2Mqtt](../../simpleicons/Z/Zigbee2Mqtt.png) | [simpleicons/Z/Zigbee2Mqtt](../../simpleicons/Z/Zigbee2Mqtt.md) |
 | ![illustration of simpleicons/Z/Ziggo](../../simpleicons/Z/Ziggo.png) | [simpleicons/Z/Ziggo](../../simpleicons/Z/Ziggo.md) |
 | ![illustration of simpleicons/Z/Zilch](../../simpleicons/Z/Zilch.png) | [simpleicons/Z/Zilch](../../simpleicons/Z/Zilch.md) |
+| ![illustration of simpleicons/Z/Zilliz](../../simpleicons/Z/Zilliz.png) | [simpleicons/Z/Zilliz](../../simpleicons/Z/Zilliz.md) |
 | ![illustration of simpleicons/Z/Zillow](../../simpleicons/Z/Zillow.png) | [simpleicons/Z/Zillow](../../simpleicons/Z/Zillow.md) |
 | ![illustration of simpleicons/Z/Zincsearch](../../simpleicons/Z/Zincsearch.png) | [simpleicons/Z/Zincsearch](../../simpleicons/Z/Zincsearch.md) |
 | ![illustration of simpleicons/Z/Zingat](../../simpleicons/Z/Zingat.png) | [simpleicons/Z/Zingat](../../simpleicons/Z/Zingat.md) |

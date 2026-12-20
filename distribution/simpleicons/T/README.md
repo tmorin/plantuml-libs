@@ -1,6 +1,6 @@
 # T
 
-The module contains 203 items.
+The module contains 205 items.
 
 
 
@@ -150,6 +150,7 @@ The module contains 203 items.
 | ![illustration of simpleicons/T/Trae](../../simpleicons/T/Trae.png) | [simpleicons/T/Trae](../../simpleicons/T/Trae.md) |
 | ![illustration of simpleicons/T/Traefikmesh](../../simpleicons/T/Traefikmesh.png) | [simpleicons/T/Traefikmesh](../../simpleicons/T/Traefikmesh.md) |
 | ![illustration of simpleicons/T/Traefikproxy](../../simpleicons/T/Traefikproxy.png) | [simpleicons/T/Traefikproxy](../../simpleicons/T/Traefikproxy.md) |
+| ![illustration of simpleicons/T/Trafficdotcv](../../simpleicons/T/Trafficdotcv.png) | [simpleicons/T/Trafficdotcv](../../simpleicons/T/Trafficdotcv.md) |
 | ![illustration of simpleicons/T/Trailforks](../../simpleicons/T/Trailforks.png) | [simpleicons/T/Trailforks](../../simpleicons/T/Trailforks.md) |
 | ![illustration of simpleicons/T/Trainerroad](../../simpleicons/T/Trainerroad.png) | [simpleicons/T/Trainerroad](../../simpleicons/T/Trainerroad.md) |
 | ![illustration of simpleicons/T/Trakt](../../simpleicons/T/Trakt.png) | [simpleicons/T/Trakt](../../simpleicons/T/Trakt.md) |
@@ -190,6 +191,7 @@ The module contains 203 items.
 | ![illustration of simpleicons/T/Tui](../../simpleicons/T/Tui.png) | [simpleicons/T/Tui](../../simpleicons/T/Tui.md) |
 | ![illustration of simpleicons/T/Tumblr](../../simpleicons/T/Tumblr.png) | [simpleicons/T/Tumblr](../../simpleicons/T/Tumblr.md) |
 | ![illustration of simpleicons/T/Turbo](../../simpleicons/T/Turbo.png) | [simpleicons/T/Turbo](../../simpleicons/T/Turbo.md) |
+| ![illustration of simpleicons/T/Turbopack](../../simpleicons/T/Turbopack.png) | [simpleicons/T/Turbopack](../../simpleicons/T/Turbopack.md) |
 | ![illustration of simpleicons/T/Turborepo](../../simpleicons/T/Turborepo.png) | [simpleicons/T/Turborepo](../../simpleicons/T/Turborepo.md) |
 | ![illustration of simpleicons/T/Turbosquid](../../simpleicons/T/Turbosquid.png) | [simpleicons/T/Turbosquid](../../simpleicons/T/Turbosquid.md) |
 | ![illustration of simpleicons/T/Turkishairlines](../../simpleicons/T/Turkishairlines.png) | [simpleicons/T/Turkishairlines](../../simpleicons/T/Turkishairlines.md) |

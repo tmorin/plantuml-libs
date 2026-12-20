@@ -1,0 +1,19 @@
+' definition of the Item simpleicons/A/Aspire
+
+sprite $AspireXs [10x10/16z] BSd50KCn30FG96RUVzhsqxlOajRbdFNQxllzk9kVvsXEFBkDpzZr89km2roLssYsBQw9kVPYZpHDyV03d_C7
+
+sprite $AspireSm [12x12/16z] DKk54O103AiSvDENx3yjJhqHkoF2_l0g_-_MH_lER5BbUnD3Wy-vTL7gssq42di1bntS-mGdOK7Dqk9LmI5ngcvxiH4WTh8i8pAViXC
+
+sprite $AspireMd [16x16/16z] {
+RKs50S0m2Ai76ZR-_tRkgmAnyBiocUyz0TxQ9kCeEDlOkxlsUFHQnTsXXvbQLtVgRiaPnKmGhcrjGg8P1NM5ImOaLw1oRW4dtOVL4Y4kLcsOQwwPAhw3wrN2
+I9PEgq83GSohxPUpGOfnl_C94m
+}
+
+sprite $AspireLg [20x20/16z] {
+VK-50GGX37kanSd-stuuzq3TVnzmjRgBotIHRiw-hALeFhbiLK2hFVggTg1BExWaMn0Xo-vhcXN48J6617uWXRZkqGI0dnFDEg2YCuUiI5qkCDOJnWqsNzEa
+JysAOjr7KwG6GZDPJ3hIgEL0HctU9ySoQNNA8Iinpq6qUUSviKNnVCuEOOOQcwabRoY3glazu0y
+}
+
+!procedure Aspire($id, $name="", $tech="", $desc="")
+  IconElement($id, 'IconElement', 'simpleicons/A/Aspire', $name, $tech, $desc)
+!endprocedure

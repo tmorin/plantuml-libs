@@ -1,0 +1,19 @@
+' definition of the Item simpleicons/N/Newapi
+
+sprite $NewapiXs [10x10/16z] 7Kp50S0m4EAiZHxxJnjxuG3M98e020ecQL06SAbqtW39niF-0cSc_J9XDkPDXLt8-HuKTgcy1oaXpO0D
+
+sprite $NewapiSm [12x12/16z] 9SV50GGn4C0mXpOyxh_Qmvy4j9NAo01S8NG2smJPRwe7_Yd72K3L7L-l3Q4QVqzZQmM-FaND0CVA_2UvuPi03m1vbBGQy0O
+
+sprite $NewapiMd [16x16/16z] {
+FOw54SGm40Db2Xcs_sx_HlvaZJfMaEwUr8h-d7HfmggMdIdf8JZj9KiEWAf4kCqWq0MNZ2FQt5cbnG76ih-iLNUFvVojhz03A8wtdWq76DSc65-3fCeRaRy1
+uR6xEwpk7ZsynjLJlvE27m
+}
+
+sprite $NewapiLg [20x20/16z] {
+LP055iH024CphZJtl-q-ijLKv-D0odi5n8H7oTY1GN840HqQ0ACh2tLo-xVmXebaXAjI2WeneSjpoQtZ0-CaMVqSFC5orknYVG68pkoWEWc3d17O90zd-s7D
+cIchOgz-hAcyQbniAYiB90t5XFM1XoO8bAfGb1kG-NXk3NL13Ts4fA1rUW7xh3eYh7sI7m
+}
+
+!procedure Newapi($id, $name="", $tech="", $desc="")
+  IconElement($id, 'IconElement', 'simpleicons/N/Newapi', $name, $tech, $desc)
+!endprocedure

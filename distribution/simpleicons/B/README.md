@@ -1,6 +1,6 @@
 # B
 
-The module contains 157 items.
+The module contains 159 items.
 
 
 
@@ -128,6 +128,7 @@ The module contains 157 items.
 | ![illustration of simpleicons/B/Brandfetch](../../simpleicons/B/Brandfetch.png) | [simpleicons/B/Brandfetch](../../simpleicons/B/Brandfetch.md) |
 | ![illustration of simpleicons/B/Brandfolder](../../simpleicons/B/Brandfolder.png) | [simpleicons/B/Brandfolder](../../simpleicons/B/Brandfolder.md) |
 | ![illustration of simpleicons/B/Brave](../../simpleicons/B/Brave.png) | [simpleicons/B/Brave](../../simpleicons/B/Brave.md) |
+| ![illustration of simpleicons/B/Braveorigin](../../simpleicons/B/Braveorigin.png) | [simpleicons/B/Braveorigin](../../simpleicons/B/Braveorigin.md) |
 | ![illustration of simpleicons/B/Breaker](../../simpleicons/B/Breaker.png) | [simpleicons/B/Breaker](../../simpleicons/B/Breaker.md) |
 | ![illustration of simpleicons/B/Brenntag](../../simpleicons/B/Brenntag.png) | [simpleicons/B/Brenntag](../../simpleicons/B/Brenntag.md) |
 | ![illustration of simpleicons/B/Brevo](../../simpleicons/B/Brevo.png) | [simpleicons/B/Brevo](../../simpleicons/B/Brevo.md) |
@@ -135,6 +136,7 @@ The module contains 157 items.
 | ![illustration of simpleicons/B/Bricks](../../simpleicons/B/Bricks.png) | [simpleicons/B/Bricks](../../simpleicons/B/Bricks.md) |
 | ![illustration of simpleicons/B/Britishairways](../../simpleicons/B/Britishairways.png) | [simpleicons/B/Britishairways](../../simpleicons/B/Britishairways.md) |
 | ![illustration of simpleicons/B/Broadcom](../../simpleicons/B/Broadcom.png) | [simpleicons/B/Broadcom](../../simpleicons/B/Broadcom.md) |
+| ![illustration of simpleicons/B/Browserslist](../../simpleicons/B/Browserslist.png) | [simpleicons/B/Browserslist](../../simpleicons/B/Browserslist.md) |
 | ![illustration of simpleicons/B/Bruno](../../simpleicons/B/Bruno.png) | [simpleicons/B/Bruno](../../simpleicons/B/Bruno.md) |
 | ![illustration of simpleicons/B/Bsd](../../simpleicons/B/Bsd.png) | [simpleicons/B/Bsd](../../simpleicons/B/Bsd.md) |
 | ![illustration of simpleicons/B/Bspwm](../../simpleicons/B/Bspwm.png) | [simpleicons/B/Bspwm](../../simpleicons/B/Bspwm.md) |
