@@ -235,6 +235,40 @@
    ],
    "unmet": [],
    "verdict": "held"
+  },
+  "P2": {
+   "by": "agent",
+   "canonical_discharge": {
+    "held": true
+   },
+   "criteria": [
+    {
+     "evidence": "Ran gh run list --workflow package-builder.yaml --branch wave-005 --json conclusion,displayTitle,createdAt: two runs (2026-12-20T03:07:15Z and 03:32:07Z), both conclusion success. Titles are both 'Package Builder' so pkgName is not visible in the listing; the azure run id 50573871649 success is recorded in run 0022's progress log, and the later run matches the simpleicons dispatch.",
+     "held": true,
+     "index": 1,
+     "kind": "replayed"
+    },
+    {
+     "evidence": "Ran the command; it printed 0.",
+     "held": true,
+     "index": 2,
+     "kind": "replayed"
+    },
+    {
+     "evidence": "Ran the command; exit code 1.",
+     "held": true,
+     "index": 3,
+     "kind": "replayed"
+    },
+    {
+     "evidence": "Ran the command; exit code 1.",
+     "held": true,
+     "index": 4,
+     "kind": "replayed"
+    }
+   ],
+   "unmet": [],
+   "verdict": "held"
   }
  },
  "generations": {

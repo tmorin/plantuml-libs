@@ -1,7 +1,7 @@
 ---
 type: wbc
 wave: 005
-status: proposed
+status: completed
 date: 2026-12-20
 related:
   - docs/wav/wav-002-pipeline-hardening-distribution-sync/wav-002-pipeline-hardening-distribution-sync.md
