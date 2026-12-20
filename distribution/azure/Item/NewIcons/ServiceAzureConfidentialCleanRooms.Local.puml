@@ -1,0 +1,17 @@
+@startuml
+' configures the library
+!global $INCLUSION_MODE="local"
+!global $LIB_BASE_LOCATION="../../.."
+
+' loads the library's bootstrap
+!include $LIB_BASE_LOCATION/bootstrap.puml
+
+' loads the package bootstrap
+include('azure/bootstrap')
+
+' loads the Item which embeds the element ServiceAzureConfidentialCleanRooms
+include('azure/Item/NewIcons/ServiceAzureConfidentialCleanRooms')
+
+' renders the element
+ServiceAzureConfidentialCleanRooms('ServiceAzureConfidentialCleanRooms', 'Service Azure Confidential Clean Rooms', 'an optional tech label', 'an optional description')
+@enduml

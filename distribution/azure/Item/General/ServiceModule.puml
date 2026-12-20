@@ -1,12 +1,15 @@
 ' definition of the Item azure/Item/General/ServiceModule
 
-sprite $ServiceModuleXs [10x10/16z] JSV50K0X3C3GGBtxx_jTUAU4dx_mQs6jq4FC6Kz1a2zotf9wgkZN3W
+sprite $ServiceModuleXs [10x10/16z] JSY50O0020J0Xmzq_uNjE1hq3MrQsjj-WDYp-_VRfsomExASKlVuD4sXTX2vP7PP2Twm0G
 
-sprite $ServiceModuleSm [12x12/16z] NSQ70KCX203HKphxxvlytfu2nvFVS30O4pwjkdorvH2wcH17szRfgp3L9ESfgQkBybFHb_e3
+sprite $ServiceModuleSm [12x12/16z] HOg50G0X30EJ-hF_m8zpI1i1Bs1wX8-NfA5V6FiTkvzz5CQrwBjQ9mZlkxsz8YEolw84PP5oT_QzVPica0j-
 
-sprite $ServiceModuleMd [16x16/16z] RSV50GCn402niRtSVx_9CUiddkocFTwn0Sq00_JxVRzDl-cuoig1ZuTjZzQQJx-PhlqqFQ_FmVDrCsZZYZy
+sprite $ServiceModuleMd [16x16/16z] NSc50GCX44JH3ID8_mLdalFxw8Dwvzwx-xuv1Y02L2vnPh5LDULoDtUJi03bmhXhomRPO-AVLFNPJ6Hwz-Z-rxka4LjxbkFPFcUOV-ylxUzbdNdbVzsQzUuB
 
-sprite $ServiceModuleLg [20x20/16z] bSs30K0X403GozX_tsptFZl22g8Z0Cf7FeQT-6BkHK8CdFYYxeK_OiiTWcOYx113pFT-n9WS-HZhy1337UPZQeWf0BwAQTNJFZQ25Gi
+sprite $ServiceModuleLg [20x20/16z] {
+VSi75iCm20JHfIta_XSE8jNrsshp99pns7601q1tWL4Q3GAFQO0IZGhSD17vlErf6dUwaVwHwrvmDVDXtG3ukxrDYsaUR-MY4WbaxQn6syXkHT4_adNHqZPg
+jSSUmDeXpZm1
+}
 
 !procedure ServiceModule($id, $name="", $tech="", $desc="")
   IconElement($id, 'IconElement', 'azure/Item/General/ServiceModule', $name, $tech, $desc)

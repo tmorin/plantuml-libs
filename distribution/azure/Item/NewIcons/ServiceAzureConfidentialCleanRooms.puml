@@ -1,0 +1,24 @@
+' definition of the Item azure/Item/NewIcons/ServiceAzureConfidentialCleanRooms
+
+sprite $ServiceAzureConfidentialCleanRoomsXs [10x10/16z] HKo30G1043fh_ttVEAE2PowxYo7jQJOaCyArfch0dbXoJrQb1oeyc_fNkzO1
+
+sprite $ServiceAzureConfidentialCleanRoomsSm [12x12/16z] JSQ90SGW20NHuL0-zj_lRkxaAJ1yvE0oCejB9GIO7MSJKvhE8PMfkBez-cflgUrCV2t7jf9niF8G5paVVm
+
+sprite $ServiceAzureConfidentialCleanRoomsMd [16x16/16z] NOs50S1020DnGlVVj_vwhrX26wnpf1nf8xGC2H-nXpnt3vi6MwOnTnNa3NfiWEXzHbpCKym53nJrE0gesSQFuxxrhSLd-VxzqQOEe6GoOZ7QkG
+
+sprite $ServiceAzureConfidentialCleanRoomsLg [20x20/16z] {
+RO-50O0m30IJoWlxxuixNFrgIVoHNr71V1YYukjw0ktk6h2SgVrIlSP6pRcH9I9djLEuStkwafJcTdUYClLoKeJacqlBjLcE6x996xTZ9GSlH3aLvgPXu1Bp
+5Zcs6sLxVqcrY3rkO8dARdVNbwWouq69NoO
+}
+
+!procedure ServiceAzureConfidentialCleanRooms($id, $name="", $tech="", $desc="")
+  IconElement($id, 'IconElement', 'azure/Item/NewIcons/ServiceAzureConfidentialCleanRooms', $name, $tech, $desc)
+!endprocedure
+
+!procedure ServiceAzureConfidentialCleanRoomsCard($id, $funcName="", $content="")
+  IconCardElement($id, 'IconCardElement', '<$ServiceAzureConfidentialCleanRoomsLg>', 'NewIcons', $funcName, $content)
+!endprocedure
+
+!procedure ServiceAzureConfidentialCleanRoomsGroup($id, $name='Service Azure Confidential Clean Rooms', $tech='')
+  IconGroupElement($id, 'IconGroupElement', '<$ServiceAzureConfidentialCleanRoomsLg>', $name, $tech)
+!endprocedure

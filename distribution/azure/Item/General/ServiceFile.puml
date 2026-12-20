@@ -1,12 +1,15 @@
 ' definition of the Item azure/Item/General/ServiceFile
 
-sprite $ServiceFileXs [10x10/16z] Os1b0m86402JN0WMYCaEOd40cK0M130pS32mWG0g2oxBYS5Y0G
+sprite $ServiceFileXs [10x10/16z] FOc50G0n20CXkTVz1ovL91h8kZDgLC-VHtNfKWbtgRIbNbdOo3CpsPMWL_twTBePSqS3
 
-sprite $ServiceFileSm [12x12/16z] NOg50S0m20JZmlxxLd2u2BoKkdvg-UduGtKx2jel2jhNtXjtPPI5JDm7qd3F7TcDQUiB
+sprite $ServiceFileSm [12x12/16z] JOW50e002CH66lz_i1xcg75ad9GZOjRkFz_zyqrF8jozv1c2aCT0JZvOthd3cmTGwc6awwOv
 
-sprite $ServiceFileMd [16x16/16z] ZSd50G0n3CH01GtzztlC6BqyQwXpXQNb4BdOvU9vsBqCgtMexfv7e1AMLjUbWaxUquQ_pFy4O9ENNgnvp-W1
+sprite $ServiceFileMd [16x16/16z] ROo50GGn20Hn-Ek_tnZxVXETJO34pG_KYFHn-RS_4BmSmSkl3k3a4P421w94Ako0szTSw1AuwS5U3XWk6rheHx_sNk3UAr-KqWG
 
-sprite $ServiceFileLg [20x20/16z] VSm54i0W30NHZylzxrllakgECOyaKifdekpTNcx3U7JG66WCBCD0B5KGKrpB0QDuM2I_MvKo9SpqEnV6lU_TTkwcpT9kz6dnoygb6ZG3
+sprite $ServiceFileLg [20x20/16z] {
+VSq54e0W54NH1_pU_tvjUiPh7mb0lbZHOhmbiyrWOViuRzWj6agtYit0TgUJ8LybcQrFKsHfPUXhYSeNfMf8BLGhsYhhk9no6vVA4vuUixflVipQhVLdQUWr
+Nm9E
+}
 
 !procedure ServiceFile($id, $name="", $tech="", $desc="")
   IconElement($id, 'IconElement', 'azure/Item/General/ServiceFile', $name, $tech, $desc)

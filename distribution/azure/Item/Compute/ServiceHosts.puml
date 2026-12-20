@@ -1,12 +1,15 @@
 ' definition of the Item azure/Item/Compute/ServiceHosts
 
-sprite $ServiceHostsXs [10x10/16z] HSa50G0W30J0n-bVU2u7SxHvpGBMCz9XZ74bf3kkhbUwRnxCHJhLVGW6
+sprite $ServiceHostsXs [10x10/16z] LOk30G0130ElpluBltarWiU1GyrErzRfQBTkm_qeMGS1hUsiQOZCgipWJnORhtO5
 
-sprite $ServiceHostsSm [12x12/16z] LOk50G0W2C1i_VzXwPf1ZLOumZwONmFpPvYdSHlXd-GVyZjowOjTOwPyF0u
+sprite $ServiceHostsSm [12x12/16z] PSj50S1040F0q95_mMNkV1O3MXiJSAix0-cx5e29It52R2HidlzkkwqVROjsOqDYSsTthVtsCm
 
-sprite $ServiceHostsMd [16x16/16z] VSp50G0n20117Ffl-3Hk-uaoC6KbLLcSlVJSFETeqggCwjBdmPFnFFXozcjYr9qVhJjpfCqD
+sprite $ServiceHostsMd [16x16/16z] RSm50e0m20106lp_WzLrdh6H0DWHmi-jKIknL-ef3ezA0rDz26Y8e65Y9X5Y8bxtotN_4utb_Ie_i_-dUjb_ZyrmYIFM65lu0G
 
-sprite $ServiceHostsLg [20x20/16z] XOxL0K0n20EB1VPV-BdKUt_e9NKXApbxZ0mJd3tn77ZJCxbxKN9BBWHqa_kH5yiiscP19mkqpU8UcGFnE8PPnZqrRjVGBXxEfaU_S0S
+sprite $ServiceHostsLg [20x20/16z] {
+ZOw50GGn20HnwR_W5yYvJXHV0C0Dy4TiXPeSVABwzwclC6jVb1N_9yIiV5b4z5k-WJ0SuBMFhL1jBVnIoy4NqZvRQucX1GlLUcYZXHxq3Snmxn9ttVima-30
+Kle5
+}
 
 !procedure ServiceHosts($id, $name="", $tech="", $desc="")
   IconElement($id, 'IconElement', 'azure/Item/Compute/ServiceHosts', $name, $tech, $desc)

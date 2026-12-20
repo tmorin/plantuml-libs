@@ -1,12 +1,15 @@
 ' definition of the Item azure/Item/Other/ServiceDedicatedHsm
 
-sprite $ServiceDedicatedHsmXs [10x10/16z] LSQ50G0W2011ElOVsCvJuE73p2l67uMxW5ilqfStB3w9zD9eKFhEem8
+sprite $ServiceDedicatedHsmXs [10x10/16z] DSc50G0W200mklx_ruGf3GSHV0JOBR__ZuJmJJETkmkpcRc7ax0VcHcYTGeVnDS6
 
-sprite $ServiceDedicatedHsmSm [12x12/16z] NSR50G0n30CmX-Fz1pw6jde92p6pzqTK_ukzjwClDVmSfyW3F4zr0BnCAlkWxdtY2S5JyRS3
+sprite $ServiceDedicatedHsmSm [12x12/16z] JSp50G1120D0IF3--psNdHSQEK7bHGMVKd6qRys_5f9O7fxYpyc3WN4ugZ8O_QohAcYeqqnFctVF31Ox
 
-sprite $ServiceDedicatedHsmMd [16x16/16z] RSk50G0W20H0uB7s7zXkFPEYBm5mXCnx0bAkBUP-TK2PeGL0Bw-E0xH_68tsZskWQbrP5ULGuSho1UNG-CLPc1w7HgJ_M4y9
+sprite $ServiceDedicatedHsmMd [16x16/16z] VO-50SD024KFX-u_SB6wlDYNd9q1u3m1b3nvolOvA0d_F07acEU0SELZngzU2aL2qfPMC30AQrvcRgx0wTNoyiAG63LQH-91r3vLN8fGNV5-tYi
 
-sprite $ServiceDedicatedHsmLg [20x20/16z] ZSZ50KGn549HU1Bfl-3HR_4SLbnCYAgYf3zL4e1b_B-TngP1VuZ2dOg8XjcqnOEQCPR8RvFFN8vaNup-MV2OVlujbSX7omTNPPu0Msy
+sprite $ServiceDedicatedHsmLg [20x20/16z] {
+VOw74S0W30EHHDr_uIY-zCBJ7x2T_g7CKn5uo3X2l3d4V7VySEj3UhfBmtSnI4yoqynH0P49RVksOISlrMr3M5rMPMDftRIEdBTtlLa5e0er-eNH2YvkR4Yi
+s_PytlgnJnyi
+}
 
 !procedure ServiceDedicatedHsm($id, $name="", $tech="", $desc="")
   IconElement($id, 'IconElement', 'azure/Item/Other/ServiceDedicatedHsm', $name, $tech, $desc)

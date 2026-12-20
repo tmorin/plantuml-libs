@@ -1,12 +1,15 @@
 ' definition of the Item azure/Item/Storage/ServiceStorageExplorer
 
-sprite $ServiceStorageExplorerXs [10x10/16z] LSY35S1040JGDVklDyxXFmn0HE3njC6CzbPLpyJHdXiHLQ_sT3C6oOjbCcXVefjF
+sprite $ServiceStorageExplorerXs [10x10/16z] JKg30G1134kj_UTzuye8PdXAXF3XYEiJMEG2CxJc21zrkt94OWRqH7TC0Pb-J2Ls
 
-sprite $ServiceStorageExplorerSm [12x12/16z] JSY53GGm34DHsmeKzf_teFmBUGhC3BlNal1a4V7O1rfhn8YlnwSHzo8Y298YQMQ4zHvzfBzp-Gi
+sprite $ServiceStorageExplorerSm [12x12/16z] HOo50S0m20G_WhF_l6tyS0NrZWFHp0-jlL94ocwsyZDpTyUXppzbwi-_KS-xlrEPwT_vEx_Et38qKoCLO1MINvNn0G
 
-sprite $ServiceStorageExplorerMd [16x16/16z] XOo55S0m24In-Fxxzg3kFtho83506xywk7ePl6YjjHO2x12btdiBZNFK4df6Lbmilc2c7RGkce7Wg9afQXra7FKNUe22O_xEUVFS8fy
+sprite $ServiceStorageExplorerMd [16x16/16z] NSx50G0X34HHaX6i_txNzQFlbW9HvHKbnSi9iFnAotWPjlcs99p_slk8iXRhNayRu_Hnr6fx-IWZ0clv7gowdexTjbSdiKQ2abPppbdxdBsk7_pCOrRfE4PP
 
-sprite $ServiceStorageExplorerLg [20x20/16z] fSZ50KC12C1GlBR_lYNKNVux8149oBLbRHJilnPGBkWMntl6LSEhPdG8TD26AJmpuz8O6jNkMjAS2ywm02qspHbLJ5hkMZ3MQ-Qh5gis8tDEsGC
+sprite $ServiceStorageExplorerLg [20x20/16z] {
+VSw50O0W441HBgdzzxsmyzjF1GeAis2vb4Ptyzok25vvgKPN0er-lmCcOe9iCndUyjjkF7f_DJdiU0CHOfnsmpo9YlBDr9CF0qBV23qYPgQmvkjhkKh9sx0-
+v-mwFStRtIHCTfE8zvD0CG
+}
 
 !procedure ServiceStorageExplorer($id, $name="", $tech="", $desc="")
   IconElement($id, 'IconElement', 'azure/Item/Storage/ServiceStorageExplorer', $name, $tech, $desc)

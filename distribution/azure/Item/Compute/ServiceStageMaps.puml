@@ -1,12 +1,15 @@
 ' definition of the Item azure/Item/Compute/ServiceStageMaps
 
-sprite $ServiceStageMapsXs [10x10/16z] NSd70G112090pDf_mHStpqS1_1YDcVsFHWJz7wg-XHKlV-2NYPCqnDhT
+sprite $ServiceStageMapsXs [10x10/16z] HOg50G1020AnTV-1l-Di0GjMEekxxqsYR3vmchaB5fvvt92xVEG0UtG
 
-sprite $ServiceStageMapsSm [12x12/16z] PSh50G0m20D07FPVkEwz5oI1YVQbgkD4AyOj717rO0GP-xB4SZTjEepbXwPoumIiMmO
+sprite $ServiceStageMapsSm [12x12/16z] RShL0O0040BGIy3z1xPRtyy5sCOhxT2DuoYIlJSy1ldoAtVVVWcWZgeeEu1XFpnslgqRnyq4
 
-sprite $ServiceStageMapsMd [16x16/16z] PSZ50G0W3C30Uc7_WN7dVWbiI73IuaYoQYMhLwi5Gi57bq5Ge8XmxK4htctLJl1GmC7ZaJ-a3KlpQUGcTii
+sprite $ServiceStageMapsMd [16x16/16z] VSp50GHH309G8FRJVy6hu_PEKR2W6pOO7vislxJq7bKrkAo9xavyIVps4AVB299hK6I6hy6LLOLLzMXXGquyqCQn9ynjmoro9zu
 
-sprite $ServiceStageMapsLg [20x20/16z] XSs53S1030D0FuJs7xXC0Qad3jXmUaVGvYPCwU16WmyDhpdbu6OGtGZS36fcRrq_Pg6kkndnOGoy-BIDNbqES4Gt21fr_6lTmsO43PK-2voj
+sprite $ServiceStageMapsLg [20x20/16z] {
+ZSxL0SCm40DG7SlxBzo6EV7xF1Jsr4nmv14Unw9c30wbo45X8surmaOLHRBfCZFLO9Np2tCF7MeRYu4SQf63SEna3UAOdlyI1GVHMbES2JheoL0pEvHik7K1
+ZmkFl8WV
+}
 
 !procedure ServiceStageMaps($id, $name="", $tech="", $desc="")
   IconElement($id, 'IconElement', 'azure/Item/Compute/ServiceStageMaps', $name, $tech, $desc)

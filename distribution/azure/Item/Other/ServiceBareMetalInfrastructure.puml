@@ -1,12 +1,18 @@
 ' definition of the Item azure/Item/Other/ServiceBareMetalInfrastructure
 
-sprite $ServiceBareMetalInfrastructureXs [10x10/16z] HSY53K0X54FH-nNestzUlE54AXo_aVulJSZGz-qMHholcz5bYKNpQ
+sprite $ServiceBareMetalInfrastructureXs [10x10/16z] BSS50S0m30J0CFktkvKk-4WFgWZx9hfMH7ZeEbwRMMNUppEZkwizLknb0X2HRIq01ApITJQIVNy
 
-sprite $ServiceBareMetalInfrastructureSm [12x12/16z] HSi50G0W30J0nwr_Nc1-w0n2z811IyWhiDjV0dly9N02JlrBu0ImBa_AEV-v-X-GAVK7
+sprite $ServiceBareMetalInfrastructureSm [12x12/16z] JSg50GCn20LG_7F9_liMgRq8Iln5vdKmx3_tvyiZaJWZufHlda_UU-f4PPKFQ0A1301ApI0JHSHhlm8DtlW2
 
-sprite $ServiceBareMetalInfrastructureMd [16x16/16z] NSV70GD020Cm7nsp_xpfZUWd_8iDOIUEVvykAPvlo0rai_W1Xj7ovnjckRryhEODmvpWppUy17uTaeqdlodU-8tWILJnS0K
+sprite $ServiceBareMetalInfrastructureMd [16x16/16z] {
+NSw50KCn20HG6k0EwVxhVlSNLv2FGG2E0uTIrCLvh5NfWF6acYzgXKXa7MnPC_svVZ7hhChULPktCItFjUDVwtZ2bXyTwNj-ijDhzXkBDHxNoRgnyAwoTI9V
+Cm
+}
 
-sprite $ServiceBareMetalInfrastructureLg [20x20/16z] VSY50GGX34JHGIA4_kl5JXTxQ3vsGfmvC1FtyqCG0Vh-wIsoKFnh35aGRA6j4VLzRmaswotF6Er8PlvhrbgCRKzjicq9N-mmKMlmGODrIXq-B3SEHnK
+sprite $ServiceBareMetalInfrastructureLg [20x20/16z] {
+TT350G8n443HSQN_UecWAo_-Zu4BQ7fWIAwaHc8VJkG2Oa3-DPghZVdNCdBDZoIkKMhCB-OAzcJxR-bP7l-jUiwlPkwkdlMBfKEYnFjBf5EpzDjgj4SVF0Hq
+4ysn9eCFSe9_M1F-VQ3Nv3e8l6bcAjnx0W
+}
 
 !procedure ServiceBareMetalInfrastructure($id, $name="", $tech="", $desc="")
   IconElement($id, 'IconElement', 'azure/Item/Other/ServiceBareMetalInfrastructure', $name, $tech, $desc)

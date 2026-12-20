@@ -1,0 +1,27 @@
+' definition of the Item azure/Item/NewIcons/ServiceAzureEncryptedTransport
+
+sprite $ServiceAzureEncryptedTransportXs [10x10/16z] DOO50S0m0CDA7_aN_64n04G9UE1D8I4Y4pAPYlZP7oQPQcsExA0rJ4Jzq3ffBFM1AnLC_G
+
+sprite $ServiceAzureEncryptedTransportSm [12x12/16z] DOY5WS1G24DVmiUw_xud5OW3iXtSPoCHleig3fPGqFTEa4vEPX9owZ3sO4KgwPac5CU9PaJ8L2MxiWwuqQuvuhxhCj-vRli5
+
+sprite $ServiceAzureEncryptedTransportMd [16x16/16z] {
+JSZ50GDG3CDGEPpV_USjq_D9va4UuU8ZNJo-Lwb04SAI5ssREua13HVnK2ZHiAAc2_AnO8YHEWZCqbHqtxjnoUlHDNT5tDkJ0pCzKBZTguAO2JmfgCn3x1I9
+1t0MScV0chVSRKW-xEpmJyNB3G
+}
+
+sprite $ServiceAzureEncryptedTransportLg [20x20/16z] {
+NSg7LGKn30NHKPRyj_zwaSbmD_gTuOEOkmdyq0WJiGZbIyHNxLz_Rc1zJeC5N-GS5t4qaU0Mo2kuxaOfZ349KHLWWSOszwOhTeKK2XioiKh8Cin8jQQSRLIh
+0jj_jU7-TlNUzh7f8HgwLaCOARn47a5w2JJKBQY1Nb21EyZBwe7f7kKsB7-6Zos0DYvbpGBA-N5sI_xIcHR--wdU
+}
+
+!procedure ServiceAzureEncryptedTransport($id, $name="", $tech="", $desc="")
+  IconElement($id, 'IconElement', 'azure/Item/NewIcons/ServiceAzureEncryptedTransport', $name, $tech, $desc)
+!endprocedure
+
+!procedure ServiceAzureEncryptedTransportCard($id, $funcName="", $content="")
+  IconCardElement($id, 'IconCardElement', '<$ServiceAzureEncryptedTransportLg>', 'NewIcons', $funcName, $content)
+!endprocedure
+
+!procedure ServiceAzureEncryptedTransportGroup($id, $name='Service Azure Encrypted Transport', $tech='')
+  IconGroupElement($id, 'IconGroupElement', '<$ServiceAzureEncryptedTransportLg>', $name, $tech)
+!endprocedure

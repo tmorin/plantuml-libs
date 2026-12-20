@@ -1,0 +1,27 @@
+' definition of the Item azure/Item/NewIcons/ServiceAppServiceBuilder
+
+sprite $ServiceAppServiceBuilderXs [10x10/16z] DKj50S00489pwPztFZuu03NyIF-LLl6JLIrGqYcLPK8OfIz54kWfWKTIfx_7ndDRqKVW1
+
+sprite $ServiceAppServiceBuilderSm [12x12/16z] FKs50G0X4EAwzf_tKxrEm2F6E2AXE1BXf-RCehDu6eOgp0YLaQO2VUjuwdNJaOpiRd3t-QsEDn4HT7wkd4B8lxu1
+
+sprite $ServiceAppServiceBuilderMd [16x16/16z] {
+LSv70aGn209GKW5p__kEcT_VpYwsIdpKEIlUvbJ3Io4ryJ942IzMghWrApKCLuYgO8RK66v7l4DotFqhGtMWf8mTiRlWjM9rJ7i9wQYNS10FEVhz65735GU6
+dJ4kFm
+}
+
+sprite $ServiceAppServiceBuilderLg [20x20/16z] {
+NSxL0SGm30DGXMn9sN_VovNRznCmOXSTNoLYu6j4iE0Z8zdmrZAJttec5xnK_dsQ9l_qQbh4vTyqv59CggBpBpCUVqF9N0AtgVmkb3PpMxoEl__5ifCLWAR_
+02qpyLTQNGgw9GTU_byDXx80ORlWGDiJi1ENBZ811Mu_
+}
+
+!procedure ServiceAppServiceBuilder($id, $name="", $tech="", $desc="")
+  IconElement($id, 'IconElement', 'azure/Item/NewIcons/ServiceAppServiceBuilder', $name, $tech, $desc)
+!endprocedure
+
+!procedure ServiceAppServiceBuilderCard($id, $funcName="", $content="")
+  IconCardElement($id, 'IconCardElement', '<$ServiceAppServiceBuilderLg>', 'NewIcons', $funcName, $content)
+!endprocedure
+
+!procedure ServiceAppServiceBuilderGroup($id, $name='Service App Service Builder', $tech='')
+  IconGroupElement($id, 'IconGroupElement', '<$ServiceAppServiceBuilderLg>', $name, $tech)
+!endprocedure

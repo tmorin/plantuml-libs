@@ -1,0 +1,27 @@
+' definition of the Item azure/Item/NewIcons/ServiceAcaSandboxes
+
+sprite $ServiceAcaSandboxesXs [10x10/16z] BSQ50S0m30F13nZaxhzlGsUGM7hdcX7sCZ9ZmifO2dmtbI0KNifSBPMoQJ1pCNSMYyzYi8t9yWC
+
+sprite $ServiceAcaSandboxesSm [12x12/16z] DKs50GD127kBqVttBUS6nAwndkSw2n9MzKcKzNL9oRPwZNfMZWTvb4cDUKAbd54xLX70vAVIvJSypPvJtyxwuUCEVjxv_G4
+
+sprite $ServiceAcaSandboxesMd [16x16/16z] {
+JOu54aCn20LZl0L-xt_UnYeRtHci76ej_mmOFwi2EJUamL87sjBrSGy7UI-bewdiasFwZSKZbZSKIsEIRVhZWOZCYDVqxf4kvZ7ZrFCCKcCCM_4kdo6Fp4nx
+018nNQATUK6P1bOkvW-bNTqXxNxU
+}
+
+sprite $ServiceAcaSandboxesLg [20x20/16z] {
+NT253GGn30J0e1Uk_tu_zlEjA1efflPEx-sU1Qn_wQZq7vc1E2JCjsva0YA0NSGYKgz7slERafEStp_VKkMqZWY-IBBIMY34-kyqLW-ZJ4wp3dNILvejnexw
+coryq5gPtLuzRDCyS5Br46J85ulYjPiO0ND5vdM3XJIlG7mlrWcSpmCiUcNnEh_w-C3jzWy
+}
+
+!procedure ServiceAcaSandboxes($id, $name="", $tech="", $desc="")
+  IconElement($id, 'IconElement', 'azure/Item/NewIcons/ServiceAcaSandboxes', $name, $tech, $desc)
+!endprocedure
+
+!procedure ServiceAcaSandboxesCard($id, $funcName="", $content="")
+  IconCardElement($id, 'IconCardElement', '<$ServiceAcaSandboxesLg>', 'NewIcons', $funcName, $content)
+!endprocedure
+
+!procedure ServiceAcaSandboxesGroup($id, $name='Service Aca Sandboxes', $tech='')
+  IconGroupElement($id, 'IconGroupElement', '<$ServiceAcaSandboxesLg>', $name, $tech)
+!endprocedure

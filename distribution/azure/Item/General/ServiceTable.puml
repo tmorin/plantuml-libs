@@ -1,12 +1,18 @@
 ' definition of the Item azure/Item/General/ServiceTable
 
-sprite $ServiceTableXs [10x10/16z] HSQ53S104C2mL7dUV-0A3YmohRr4Ry77WiLER1WktHmTRZtSHFa1
+sprite $ServiceTableXs [10x10/16z] FS670GCX54Cn-BOVPVzza-jI-uXm21hxCJousUgkSfVZYetZH2J3XE6PJ8F81RNF7m
 
-sprite $ServiceTableSm [12x12/16z] TSO54eHG30JHtkelIUv_tmLAS5vaXYzrkFHnO427dp2O1oOCjUiavbntRa7gr3OqoGCS5W
+sprite $ServiceTableSm [12x12/16z] JOq50i9030GZknF2__-BqtRkuXONiW-I-m7U0pSo4XOjHJdJ5P9S_SjBL8_r-iZp_Y-_CSiix73ZUYikF04
 
-sprite $ServiceTableMd [16x16/16z] XSg53G1120J03OjU__sUnTv_4XpyQIU5TdQRumpkPYjiXyC540Ummlps7mGaIAxmG9e8KrLNH2B3p6TlQNik8xL8heX2dU77
+sprite $ServiceTableMd [16x16/16z] {
+XOv70WCn309j3I1x___Vj4jwCXTrmVW3ntxWGCSJqdL-sxabef-WKbLMbNn9KcJEQSR0boJGbX8xRRkXvnWsA433YjsTz4goO4jqm0qij6sjjhDiRxtw7Nyu
+0m
+}
 
-sprite $ServiceTableLg [20x20/16z] fSg55GCn30HHcKJz5vnLZfc-UPxf2z_GJuqt6Xe1fzWQjZIrsDhGP2DQ0gcb59O2mcW4owOgyD_xQxG26l-akmgP5R2f6Th6NcEwwGS
+sprite $ServiceTableLg [20x20/16z] {
+ZP072aGn24HZrzp_m3kwlVy7F8PKTHr5tbYotn3PzKAllI6SaU1HpEvc1er7pA7zkHFiqZ5wZOYm1hoZzjfS20SGm5hEtH0G1bbYpOX9Kq4uD6iPuAx0MlbS
+490J2skXYg0W7VBYJxrzcjLHJW
+}
 
 !procedure ServiceTable($id, $name="", $tech="", $desc="")
   IconElement($id, 'IconElement', 'azure/Item/General/ServiceTable', $name, $tech, $desc)

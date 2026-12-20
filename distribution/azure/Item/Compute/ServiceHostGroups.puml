@@ -1,12 +1,15 @@
 ' definition of the Item azure/Item/Compute/ServiceHostGroups
 
-sprite $ServiceHostGroupsXs [10x10/16z] HSc70S0W2031fyF-0wT7J-biK_dGg_j0VvXBNHyc7vx_qPkRyGj-bS09
+sprite $ServiceHostGroupsXs [10x10/16z] DSY74G0W24FHZvVWiV_0TXyTV45K7WBtAmX9AQsbrftdLMkiFGDifosEnXETpomJ
 
-sprite $ServiceHostGroupsSm [12x12/16z] NSg54S0m30D0tHcr_y1jc3vWn8dChkRfdGWYeojvetE_YFAU_PpxMlT5nAL09zZSTfvH_ny
+sprite $ServiceHostGroupsSm [12x12/16z] HOg50S0W3C02gut__yKbK0-Y0z4C_BwmFXItGS-0-En6dwLZ8iClCUJd3xGxoMBYpa9uVA_DaLRpd0O
 
-sprite $ServiceHostGroupsMd [16x16/16z] NSk50S0m20J0ns7_WQlnYs8uIKq4GCjjUkFmpXoWpEWqyD2O0DgYT_xhz_SIVcCVnDyuZWdFpXAT43PdRBg5585D9Zut
+sprite $ServiceHostGroupsMd [16x16/16z] NSm70e0m20F0j8K4__zX0RVdQ9cOjcv8sk8sCcRG7rNNXHLZnaKaqYnS-UlvJOLI41tpPXFG4_S-KnGfFoUICqMN3HV7np-UN9_OWlYuoZi
 
-sprite $ServiceHostGroupsLg [20x20/16z] bOu50iGm20GZm6x-_-2xUYFKfff1WqjfqCt1Ad9QNAr4RCrhcHnP2z7PpRQXcYyoxW8ixyrPZUGlknHMYDBP1TKkEMy_3qvbJ3FJtWbWO-sHzWS
+sprite $ServiceHostGroupsLg [20x20/16z] {
+bSu56aGX20JWGLBlV-3z1hVx_NO2C1w0TCqxItflLjmn4-xbmrueOAloZgVoiTKTImDPIrSEBjpHBNe2iaikKUmlkVWMxCoFv28wwyRBGDhIHu-26xyilkz9
+69v5vCj5gyABWOiJ
+}
 
 !procedure ServiceHostGroups($id, $name="", $tech="", $desc="")
   IconElement($id, 'IconElement', 'azure/Item/Compute/ServiceHostGroups', $name, $tech, $desc)

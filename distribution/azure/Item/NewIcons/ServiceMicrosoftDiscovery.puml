@@ -1,0 +1,27 @@
+' definition of the Item azure/Item/NewIcons/ServiceMicrosoftDiscovery
+
+sprite $ServiceMicrosoftDiscoveryXs [10x10/16z] BSOr0GC0402nUwRwjrlE522SB_48aqygFRhjD-_A_wIlFej0xo5ynHsecVcUexjtEmFCnmgy
+
+sprite $ServiceMicrosoftDiscoverySm [12x12/16z] BOo54S002CH2ZqVtdxSUN853pe_9PRnaILubW4YvLuPzkJmhzVT5x0eofO3T1RFtsSxoKxDw_0_O6xld0B9V15m
+
+sprite $ServiceMicrosoftDiscoveryMd [16x16/16z] {
+JOo50KCn20L9SEZ-y_Rn_QA74LYgJ1zKHHzPB8g0C5z93wGbmkrqyt67xpFlPzvKNbVsZ93RP_wl-xTF1_XqTHAn8IrCjE55BrdLzgeKc7arT0qCpzCpiu8U
+hyHQuvn3uF3e7m
+}
+
+sprite $ServiceMicrosoftDiscoveryLg [20x20/16z] {
+RSw54KGn24LHI910-kzt7wnzksFCYL8deeFEYQeedOE8ClrYSuUe-7Bx-3oOsztCveFfsLRWhCw3YVBOcP7ZQ4IsgpQ3IVyFabjWZdqLrSRCRHXu4692YRRI
+CMixqMYIEXGzegpYVI2oDGAIVBHiSgeqVziGlVEr8c9rtF82
+}
+
+!procedure ServiceMicrosoftDiscovery($id, $name="", $tech="", $desc="")
+  IconElement($id, 'IconElement', 'azure/Item/NewIcons/ServiceMicrosoftDiscovery', $name, $tech, $desc)
+!endprocedure
+
+!procedure ServiceMicrosoftDiscoveryCard($id, $funcName="", $content="")
+  IconCardElement($id, 'IconCardElement', '<$ServiceMicrosoftDiscoveryLg>', 'NewIcons', $funcName, $content)
+!endprocedure
+
+!procedure ServiceMicrosoftDiscoveryGroup($id, $name='Service Microsoft Discovery', $tech='')
+  IconGroupElement($id, 'IconGroupElement', '<$ServiceMicrosoftDiscoveryLg>', $name, $tech)
+!endprocedure

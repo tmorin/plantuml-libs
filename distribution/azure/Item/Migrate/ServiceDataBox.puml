@@ -1,12 +1,15 @@
 ' definition of the Item azure/Item/Migrate/ServiceDataBox
 
-sprite $ServiceDataBoxXs [10x10/16z] JSR50G0X0C2mdYBx3qnnyWgdxnUwlo3pglLjebgu76r9C4QJqLu1
+sprite $ServiceDataBoxXs [10x10/16z] BSR70S1020CmcmxxxvjSqqi0Q2ROc16vAsQHcJjBhN97jAfoZyYknfhAp0WMEeb31myDomy
 
-sprite $ServiceDataBoxSm [12x12/16z] NSRN0O0m2431XwO0-m-iwUM-Zaigg49z12I44FCF24Kk95Il5grGJYYm0fb_g9mfU61o0VW
+sprite $ServiceDataBoxSm [12x12/16z] HOY70S0m2CECsVp_RtSJiMHm8MR42pCYxL7nk8DSQXUUcGwetMHbbJnAPbqyBl2kQdd-CjsZ05Mf4K4yI64HmntisIS
 
-sprite $ServiceDataBoxMd [16x16/16z] RSZ50G0m2CNGNvVzzwqhaDiBn7oFy0xdmsWEsvjZymmBlUpYoDiLmXoRM0Dxs3GY3e2UTfqEkspnHPnoLlzOh
+sprite $ServiceDataBoxMd [16x16/16z] LSd50KCn30DG6MMd--_RKE6_am2Rc2b-WZa9BcSkn2OQaIIJXabzIKwvNZ-ubCElh8bbjogYDjyC47PDyldPtTK9lRr6zoXCQajCXgyN_acEm3-En8FXU0C
 
-sprite $ServiceDataBoxLg [20x20/16z] TSg5aSL03C1GhV7M_VTxdnnEth16F9FuK7Oysk5gjYRpoCQNsjVQrhH50snh3TlyjLYB8ajS6p2wZKuY3C_vnJRA_4cuD00vD6UdaejhYrbLunohk8ZrUW4
+sprite $ServiceDataBoxLg [20x20/16z] {
+PSs50SCm30J05wlk_lE6pHUq41zYPap8uk8oXi9VscDUHUrdKRLusTkdbnx4JLyoL8fMaP4PrnlQI3uYUuZ0-UaXGFB5jPEXaRzR7yYmyeGA0T9Z3yQDRwAc
+5y60_eoL5C7YMb0S2os63QCw0G
+}
 
 !procedure ServiceDataBox($id, $name="", $tech="", $desc="")
   IconElement($id, 'IconElement', 'azure/Item/Migrate/ServiceDataBox', $name, $tech, $desc)

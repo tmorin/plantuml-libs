@@ -1,12 +1,15 @@
 ' definition of the Item azure/Item/General/ServiceMarketplace
 
-sprite $ServiceMarketplaceXs [10x10/16z] Oq06x0mS40QGPWBJR1300cOnmrX02GYB4GJGM120O34n
+sprite $ServiceMarketplaceXs [10x10/16z] 9SP50G1040EnTfRyApxCAv8Sw3Fs2mJSzfTtEBlEofAxxsGhxZg1hBkPFaAI3Nco0G
 
-sprite $ServiceMarketplaceSm [12x12/16z] NOo54S0m30DV1bttNxXCoPkHYMKNSPD1dOaKLMffJttH3M4N_UG1N7ac1sTUfOCwSrVidFt-_L7sbOiD
+sprite $ServiceMarketplaceSm [12x12/16z] JOs50GGm20E9bVqt_lJzAZYPGX7pWlZpf-xBSouMPd9UX3DUztlvKHjHN_Kn0FZoXKkU_edjd9T_ThVzBms0Kjq7
 
-sprite $ServiceMarketplaceMd [16x16/16z] RSs50S0W40F0v8Mo_yJ5FUYXU4M-BwfFHxY1qm4kw0ia0zr8OTqSSUDXgLQ0YtCFozPi8eVJBScMhOU3IOuc-_7VOHNKY5esW1y
+sprite $ServiceMarketplaceMd [16x16/16z] NOk73S0m20I1B-o_SUGkvLmF-9YmikAXD1DNAwCGVpy1GgH4iSP8jktsG1x3umCEfvRlnvpzHWnqN14vbexdekxyScotHHBmShGFT8wyjBILySZ2q0y
 
-sprite $ServiceMarketplaceLg [20x20/16z] VSx70S0m24DH2H39_WkdLxT_ytC3_NAQK_hHH6W6VhYjtTYqm1MtaenmYWInbTyKEJPNQOwjlndsx6lt07fDl5F3xBtRiWmxqskVsgRQZFX4yr1WQmK
+sprite $ServiceMarketplaceLg [20x20/16z] {
+PSu7RWGm449H662yzxzmYYCtvGkrfmR-OltkgLgVL1xx00heYnWK0_mpNoR9KHmhAl7NHbyb-hM-SxminSfh8G1UDbgOUHppUkHZ0cTWjfah3IVJMilSNjQs
+VdClwzCoZiSyZrL9JYQD46zaJVe6
+}
 
 !procedure ServiceMarketplace($id, $name="", $tech="", $desc="")
   IconElement($id, 'IconElement', 'azure/Item/General/ServiceMarketplace', $name, $tech, $desc)

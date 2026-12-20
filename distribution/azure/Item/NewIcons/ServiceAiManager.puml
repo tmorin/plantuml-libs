@@ -1,0 +1,24 @@
+' definition of the Item azure/Item/NewIcons/ServiceAiManager
+
+sprite $ServiceAiManagerXs [10x10/16z] PKg30GC13BnO--_RlXMUy2cJ0rJ-BubvbGEg_WTDPAQStOO_W7KNm5apymV_-iS4Z_e1
+
+sprite $ServiceAiManagerSm [12x12/16z] RSp50GH120J0nctoJ_TSrkg3Wol4zCkh4X_Q6Q-fHLIr0ghcLbq5s0D7Lml4JA3J7O1Qg4zFlX-iDUDuOs6St04
+
+sprite $ServiceAiManagerMd [16x16/16z] bSsr0GD134HHCMt__Nfa3kz-fBT8D_9A_tTNnHzjkl8rYaN4TBS3BBeiU7Ol3BISwS4sza3rMUDmk9kIB8yIcNaewHcqdwbxHYxFwo_5zCpfdTLC1zEb7W
+
+sprite $ServiceAiManagerLg [20x20/16z] {
+dSh7bG9040FHTjAOtlpZNGqURb37_yf-B2FyWyPQan-svlmqhDVF8wj42W_W65pxc1zALGJ7FZOEWLKaYrkjhSq5fQVgIjH50bLbDaLA52W0ONQLJfba35Zs
+bSfK4EIODuBau5gxdzSjx3_LFTnUyimC-xf_
+}
+
+!procedure ServiceAiManager($id, $name="", $tech="", $desc="")
+  IconElement($id, 'IconElement', 'azure/Item/NewIcons/ServiceAiManager', $name, $tech, $desc)
+!endprocedure
+
+!procedure ServiceAiManagerCard($id, $funcName="", $content="")
+  IconCardElement($id, 'IconCardElement', '<$ServiceAiManagerLg>', 'NewIcons', $funcName, $content)
+!endprocedure
+
+!procedure ServiceAiManagerGroup($id, $name='Service Ai Manager', $tech='')
+  IconGroupElement($id, 'IconGroupElement', '<$ServiceAiManagerLg>', $name, $tech)
+!endprocedure

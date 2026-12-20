@@ -1,12 +1,15 @@
 ' definition of the Item azure/Item/Intune/ServiceDevices
 
-sprite $ServiceDevicesXs [10x10/16z] Ou03BcOeuE9YX08eYmM8aLXC8C2AmcBc004G2s8M6r0SmkBWOE4
+sprite $ServiceDevicesXs [10x10/16z] FOk54S0m30CjlEw_S3bvCuW_clvTa050oovkn3iAykkoTqTk-dJpmDrDR-dNYUG5
 
-sprite $ServiceDevicesSm [12x12/16z] LOc50G0W20JjsdzVbOPJu2Cvzlhq0RkTh8WUeuqX6bRG1V5wWju4waHCA5alhzTSwm4
+sprite $ServiceDevicesSm [12x12/16z] JOi10i0m10C5rFzVFB2jrxQG19pCHw69r0joIf02d1q5cuZOzC84aeEAYTHYzzLhIA7To_GAXj9mz-7cPtiK3m
 
-sprite $ServiceDevicesMd [16x16/16z] dSU50KCn24LHd9Vils_xtVr4uD96r0vAFwdo4ixR8imZvkx7hcNmiRCCq3UDL3gdRK02e8bq_W
+sprite $ServiceDevicesMd [16x16/16z] NSU50S0m24JHEvpkls_TaXU1Zqdd8VmS5IZyC56ywSwIRxkRciNJOZXOoTCyx7sRstdmuktk9HvNooEuVtGyd8TVwo7mYAweBams
 
-sprite $ServiceDevicesLg [20x20/16z] bOo50O1G448l06F_VUrkd_uwmYvm7e7LoZsihORloTTPI0AwRJkRhdanm_KiPf9_PxoO5LoPPbckp3FRCDLmEzF5RAhMTjPNejliWXO
+sprite $ServiceDevicesLg [20x20/16z] {
+VSs50O0m44FHvBpilo_kzl571Iz5BMNayco2JcMEN9zf69bR08YOR2SnKzLmdip2tSmzpZOl0tZJmtHPUh9bf5njYQxyCxbR77iSrhNQsumyZvFPSAIsRFUq
+wpZBI8-CEfbKJfQ9bmO
+}
 
 !procedure ServiceDevices($id, $name="", $tech="", $desc="")
   IconElement($id, 'IconElement', 'azure/Item/Intune/ServiceDevices', $name, $tech, $desc)
