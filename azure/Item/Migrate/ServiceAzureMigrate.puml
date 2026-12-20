@@ -1,12 +1,15 @@
 ' definition of the Item azure/Item/Migrate/ServiceAzureMigrate
 
-sprite $ServiceAzureMigrateXs [10x10/16z] TOR50S103CDy82VPV-3IfsoK_jJTZWSSKng0Y90uY4nikcNNrYDLKj-bgrO
+sprite $ServiceAzureMigrateXs [10x10/16z] RKor0S0024CYyF_1bHqMud5VjLm_WD2QY2I9b9ty502SfPI_k1C2317ds0i
 
-sprite $ServiceAzureMigrateSm [12x12/16z] ZOS74W0n209rSWhy_y7fcNfjBIpsauZ8ZACUGBShEiKnIWp69oCpBSPIrjsdIrQ63iAUQ
+sprite $ServiceAzureMigrateSm [12x12/16z] VOVN0S10249LV7Yt_y2ftmcT-4LrlgEDPtHFWPAPY3Iu4wz9e5hYEikOu9Bthh4qajUkI6Mtkk8R9m
 
-sprite $ServiceAzureMigrateMd [16x16/16z] dOh50KGn24G7X_uB_l7alFiYC89_4NcxTTpTdbGrZ-2XI4SCjOYOuOHXaHb7ovoPQRiyNs-e3s3pHHM69EvItAi2MD9r1lYL1W
+sprite $ServiceAzureMigrateMd [16x16/16z] dOpP0G9H20F9Wmne__tklGNe_EMClv0AhrSb1hhhbilsIjDpoV91HTu5uLlNMHZvBYkDcMdRd6KhySmOw1KW7VhJqP11fs2-VVwN38QKucTs
 
-sprite $ServiceAzureMigrateLg [20x20/16z] jSh50SCm40NH4UnNr7_3MJ2T0yyM3t_J9JLkqvoSSRAYjTPyLWspvGZ32cJOp-WCzNBml79ncTbac7_TgZG5en-JzjvDgU4JhUvGW9egWxFIL1YatdffVEqD
+sprite $ServiceAzureMigrateLg [20x20/16z] {
+jOs55GCn34DDafpRV-3QnGLwFonuiNjm3qYCdn84TrBrbJ1aWQBYtSFYLf24dmBG36ezszptR6av5tNt58P8bkKw78qhZR3VU8ogqmtEvPKQPxNJoIMjNXlw
+N6NuIH3x6iaiDKPBf5GHzdyU
+}
 
 !procedure ServiceAzureMigrate($id, $name="", $tech="", $desc="")
   IconElement($id, 'IconElement', 'azure/Item/Migrate/ServiceAzureMigrate', $name, $tech, $desc)

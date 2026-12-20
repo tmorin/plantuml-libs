@@ -1,12 +1,15 @@
 ' definition of the Item azure/Item/General/ServiceAllResources
 
-sprite $ServiceAllResourcesXs [10x10/16z] Oq00DZPMDZ0Wm69dPsK70nmiDYYBWuED0mm
+sprite $ServiceAllResourcesXs [10x10/16z] LKc53S0032fG_V_WkIOu1bnWvGPbWHNC8q64jE7tRgbKvyiTxmjDgzjxODkxWR8L
 
-sprite $ServiceAllResourcesSm [12x12/16z] LKW50W0X3BfGuFyVjeDjzEC7e3C1sJ92zlETP6SYOxRRU-ukgJDBddC5
+sprite $ServiceAllResourcesSm [12x12/16z] LKg53KDH23p1kl_2XUZx99pZENRRNSxgHnUOAUqx4x39VTct2Uykkw7JqwxkxoP2zuw0PdOphXdejth_D2JkW_j_
 
-sprite $ServiceAllResourcesMd [16x16/16z] bSv56e10509WCD3xdrW-DjRalvXyXQzT4cIK0PgyR_POi5iMveJ3iZ2dxdsrnzADFoqBSqAEZ_lwdky2
+sprite $ServiceAllResourcesMd [16x16/16z] XOq50i1G249n0V_-9vwuxX_F5bmFHuw5I0o0Q7S1WSLTSAoBodhaEM3PvtfvaCJOy1jxon4GjUbvNrDJ69rHCSDOuvPrepDmFHC
 
-sprite $ServiceAllResourcesLg [20x20/16z] hSl50S1G20FGf1BOV-6wwxTtmC4ZZauHhGOjDS8KYy-UFF_QeAMDCCMisIDDTzNfRfefOEO3LJx25CypBZDmC4SkTGy
+sprite $ServiceAllResourcesLg [20x20/16z] {
+ROy5aaKX30Gdic_O-r_u1zSkAj8uNfYxETJDNAH4u0i8OqJL77sud5HpjBbkTIJ3EGEr27clPY0pokQaEsRslU-ta9TZaE0febcEuIpO_gOeo3wGWd_ndCno
+_DlEqtuUq-rI1dDlTj-vr_3Y1m
+}
 
 !procedure ServiceAllResources($id, $name="", $tech="", $desc="")
   IconElement($id, 'IconElement', 'azure/Item/General/ServiceAllResources', $name, $tech, $desc)

@@ -1,12 +1,15 @@
 ' definition of the Item azure/Item/Identity/ServiceUsers
 
-sprite $ServiceUsersXs [10x10/16z] HOk14G0m10C1zj-uIExw04IMdBWw6BeQhglVTJV_T8m2dS2NtcCFkUcwum4
+sprite $ServiceUsersXs [10x10/16z] BSe10W0W10F06Qp_lxZ2LG40BDFGAhCwOJt4Otfc759C4iRqb_XRUgilLIdpVQ0MUNGU7Lu
 
-sprite $ServiceUsersSm [12x12/16z] JOo50G0m2CDm_lzuWcQ2jl0WXK8VaV9BBTlsmDWsStS8_DBxU4-v84eOVU7xNZgv3pi_
+sprite $ServiceUsersSm [12x12/16z] FOk50G0W40A_0FTVsDRx3cmIGDWX2F0EioDnUcvEdvha5L2wQqUw5tPBm1rRCBCoHPQPrlSAMUZHtDl71m
 
-sprite $ServiceUsersMd [16x16/16z] LSq50i0m20D080tT_pyyIpEvQT4GiE9LlBndYeyW--8pMp9ah7FOlFdiG1XOnIJVRSnCByGzEk69VHcfJqIjtLuvfVNnsKPiFpW
+sprite $ServiceUsersMd [16x16/16z] NSt50G0X30J0o0hzDtokp0VYSMYouyN34_OPuodhTCUQObgopBZv48-MhUTWahMv3wQurtfxdktCvFviOMbNn-CwZyay7zotRf7Z6uwjFZuKAm
 
-sprite $ServiceUsersLg [20x20/16z] LSy73iH0349H61lltl_2wGZDI_zg1DOgcCjbh_gi9ChIMlD9qnXXFORu6MAIGazQY99OMfIsnRme0rjVp6f-orZFyudpAdfYsZ2xwRdARhz6VY68_flX1
+sprite $ServiceUsersLg [20x20/16z] {
+POw50S0W40FVak_-2zTmEFomI44329KPmuzDIb6W3XUen71WOpWETvx3S9RCd_dZ-CqLQxxN97I9vsgcFh8O0MX9pke-HLVrVp85WMgP-EUIFsPbp5TvSHbH
+9sz6P87Cmljtxd2uWKXS6o4F
+}
 
 !procedure ServiceUsers($id, $name="", $tech="", $desc="")
   IconElement($id, 'IconElement', 'azure/Item/Identity/ServiceUsers', $name, $tech, $desc)

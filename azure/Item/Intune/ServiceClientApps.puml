@@ -1,12 +1,15 @@
 ' definition of the Item azure/Item/Intune/ServiceClientApps
 
-sprite $ServiceClientAppsXs [10x10/16z] Oq00DXXWO8S1h2mE6C3AueG110i
+sprite $ServiceClientAppsXs [10x10/16z] BKk53G0m2ACou_z_vmbI3H9tWgtf3jcgwfv6I7_OdzjvKEy7mO8D6HpTVS-WCdr78TwYOW4
 
-sprite $ServiceClientAppsSm [12x12/16z] JOW93W0X309txTt_FzYelKWcm7mpp7nOqRL5vB1EpuI7qwfwWEZQ073uJvlP0Q9hk_i1tNK3
+sprite $ServiceClientAppsSm [12x12/16z] LKg30GH03Bi6rVxxlbb69o9k-tnLPXLT5N_O9cpGZYCYo01reZlLhUoENtmaGW9rorIAcLHMOAOqeve1TikxhbqS8EAvvme
 
-sprite $ServiceClientAppsMd [16x16/16z] ROp55S1G40BvijP_mu6upM4UgtXZxZwST0dmHzqHP3ZLbRxr8EtI__sfZYGZ9ALt_VsNPEOrBpAJ6ahlUcnrNNNJbtxymm8
+sprite $ServiceClientAppsMd [16x16/16z] ROe93eG02CI6NPNZ_m-sU5zDqj0mUZA17PBysavZczmdyxLXQv0CJht_uHxc4MvzqV3h_WLi-qFI3ovIzZuoe_T9mzeSNrrqLY5EFPa1
 
-sprite $ServiceClientAppsLg [20x20/16z] ZSl50O1G30FG16V_XI71-TPtg1TPWxnYluyceIEEc9_DGaSuncUWl6FyTro4Zd0CptBolwlG4OxvsHIxoza
+sprite $ServiceClientAppsLg [20x20/16z] {
+ROn70aDH208HNj7S_y0X-RtCOXOeu0sDtaVmPyRF0eQPrBJ5EGpGxrb_pwP9Acqnfm62Pd5WCIWJSPZkfg5-5dzsTzptXhEyPkaiJR6LtLXf03MfHHmMG2E4
+x81etAsgZzh7RhBBtLdNlPhh7vS_Bd-ltP6_hieMxUnuumi
+}
 
 !procedure ServiceClientApps($id, $name="", $tech="", $desc="")
   IconElement($id, 'IconElement', 'azure/Item/Intune/ServiceClientApps', $name, $tech, $desc)

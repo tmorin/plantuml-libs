@@ -1,0 +1,19 @@
+' definition of the Item simpleicons/T/Turbopack
+
+sprite $TurbopackXs [10x10/16z] 9Sp10G0G3C300g2L_QS5yhfNv3Q1zXHp6eWec9Lqn2mLVIeYxMX6grzaepMkKb4pBGaDAGT_BqwXrNlU
+
+sprite $TurbopackSm [12x12/16z] HOq53W9H34I_LfET-z-M2h0lLXaPnOE0UsOL0yPOT0EQ5ZEXk1hp1Q_5E3slCNRE3xypD3HxIy-l5pBl2Mva-XArlQsw7F4h7Ny
+
+sprite $TurbopackMd [16x16/16z] {
+RO-54G0X40EP1BVqN-sxFuikXvqvA5hfFBrfNpWT996bPUfpIYd6c8ZDimxYxaczBaZXzBhTEFJI49ykyUDBN6r1PppTxssEw7q8taUidWm1chLV_nltxtbx
+vXEruhWhPm
+}
+
+sprite $TurbopackLg [20x20/16z] {
+VT030e10443HoHZT_xHXxPzVNWYXsX1oA_6Mln-XQ796yiTVSe5O4mrHmp2nVVuwSfl_xJ8mn1iujo_fsR5ydRdPeXNVREqaH2IpEgmTa3PRElKVesLIFrRh
+HwPrZkzPjJ245m
+}
+
+!procedure Turbopack($id, $name="", $tech="", $desc="")
+  IconElement($id, 'IconElement', 'simpleicons/T/Turbopack', $name, $tech, $desc)
+!endprocedure

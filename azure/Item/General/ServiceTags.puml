@@ -1,12 +1,15 @@
 ' definition of the Item azure/Item/General/ServiceTags
 
-sprite $ServiceTagsXs [10x10/16z] LSg50S0W30J0Ru7e_lFYUaWKBpFvPw8a8-6K47f2H4vjXpf0k4FDEZGpQLJRNm
+sprite $ServiceTagsXs [10x10/16z] 7SZ95S0m4C9GiWtWzD-l3Jhz9wJXZUPVkegbRp9NC5FCYS1uoE4041DEhwcWB4ga3G
 
-sprite $ServiceTagsSm [12x12/16z] PSY50G0X30J12nRjlrtaNHORWbzcuHUDb4xMskeKRQovvctQPim9lBW5W8-McsnDdX_67gjkt1BPdW4
+sprite $ServiceTagsSm [12x12/16z] DOo50G0W40BD9_RVr_QCJqY7tdjwq4RSL1QRVeeMKLVgbVQEZfLAYCKMD3C01BOJ3jUd4UiyooOAwT5yqrlSC04
 
-sprite $ServiceTagsMd [16x16/16z] TSe72W0X34JHAAIjU__hMeFTH_tCmCENqP8_19hNu8FCPqJYMiuIqN7FGf7jp6JQt9FgdpiF6Qq992PdHJqDMtQiMhFhQm8
+sprite $ServiceTagsMd [16x16/16z] JSW73W8m30J1It4D_tylZdKehEeis5fxuMMPv-m_nZ5yncEwRM-JijMi6KqH7ogNKTJAp3VWUSdACulMgItK2FkrSNFA1PruLsGIfI0vI2RPV2smBm
 
-sprite $ServiceTagsLg [20x20/16z] VSe53e0m58FXpfunxdzS7ARXZpLVYj_ip0-qIlRzYo3MaMOoQObJIYI-foImS8ehH16MoekkR65wIQXqMA5YK1EkmjM4N4zdKi8N5IeDTCQgAkWw34DKvWu
+sprite $ServiceTagsLg [20x20/16z] {
+LS-50O0m34JH4h_G_TV5WkNZ3sl76n7nCbgQcNDI9s0rBNmfCNbCQvJXRYwDe28Qe28lEW8HbejmagcPGWJqKOMmmoIBtWuRGCBjNexr-bx0Vt5DD3w9eY7X
+KN1HPN5Nr10NlOYJv8F2eevPrABlT0S
+}
 
 !procedure ServiceTags($id, $name="", $tech="", $desc="")
   IconElement($id, 'IconElement', 'azure/Item/General/ServiceTags', $name, $tech, $desc)

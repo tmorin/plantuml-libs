@@ -1,0 +1,27 @@
+' definition of the Item azure/Item/NewIcons/ServiceAzureHorizonDb
+
+sprite $ServiceAzureHorizonDbXs [10x10/16z] 5Oa50G0W40E772xzqyBhL6BiFP1KhysvLMAjlTV2rEmmfgk5ZIigrSvKQWrQIr8UfCJ8tcR8tYgu2j87
+
+sprite $ServiceAzureHorizonDbSm [12x12/16z] BOo7WKH1140nlkok_sxNX2T70DJe3a40eFy70Qo_JLUlwKVargJ9CupPRbx6tyTMUpzO1exPHr4JCTrFqLs8n1tt7rdCI_OjxjDzZ33G_aEJ_
+
+sprite $ServiceAzureHorizonDbMd [16x16/16z] {
+DSW1WWGH44FH7WagOEz_swsOdW-yUZBqiTReU6xy-tLel_zpzjcsJihSMtQCCLSsnuYlDKJAZwqnXLgX-TfipOFhCPZqO0mxs7gFwBqnR2Q2oAlJxWgX54Zg
+NmiW0Ibi3Q1cm91To7OZotFx5DRAyl7_7m
+}
+
+sprite $ServiceAzureHorizonDbLg [20x20/16z] {
+FSW1WaKH241HgaBnt_vtEvN61JejwYHgfaAzLRY_b-6b1p_lmxI2w9nV6jXvShP1cYwrdPb_hzbINypvM9bwI8JnFWiIINncJio9PJieSznfk967o8Z3FeG1
+ynoZDXEqQCmvbm38yiz80frJfIDsYH-K1H4XY3vJ0MBoxNYjsm2kGAotH62v3OQaOcAcV_W3
+}
+
+!procedure ServiceAzureHorizonDb($id, $name="", $tech="", $desc="")
+  IconElement($id, 'IconElement', 'azure/Item/NewIcons/ServiceAzureHorizonDb', $name, $tech, $desc)
+!endprocedure
+
+!procedure ServiceAzureHorizonDbCard($id, $funcName="", $content="")
+  IconCardElement($id, 'IconCardElement', '<$ServiceAzureHorizonDbLg>', 'NewIcons', $funcName, $content)
+!endprocedure
+
+!procedure ServiceAzureHorizonDbGroup($id, $name='Service Azure Horizon Db', $tech='')
+  IconGroupElement($id, 'IconGroupElement', '<$ServiceAzureHorizonDbLg>', $name, $tech)
+!endprocedure

@@ -1,12 +1,15 @@
 ' definition of the Item azure/Item/General/ServiceLearn
 
-sprite $ServiceLearnXs [10x10/16z] TSP10W0G20311S3_tulgMdCQI4Tie9jW0wZ3bfDjAc-8rX4F
+sprite $ServiceLearnXs [10x10/16z] 9Og50G0m2CE2m_y7JrESGlf5GJAEtbHv5Fzs4T0qStzJPrRzwN9zEcUO5i1I-8ZzlW4
 
-sprite $ServiceLearnSm [12x12/16z] TSQ35G11442nlnprN-_Po5E0M07qLQxdo_CYhVKk-nFdIR9UL_NddLbhbTdwjcO4
+sprite $ServiceLearnSm [12x12/16z] FSQ15S0m14LHy67_XHiuVGak4QnJfvUZCnjFG3kQuMl5U-iqKzZP7U7dASRLhFIsPphWIXsS_aGE7m
 
-sprite $ServiceLearnMd [16x16/16z] ZSU53S0m402n2pof-yzRPhRGz9g5Cl0q8yRheloxBPPdh51ORuXY-rjAstrnVlsuslYagcd4H4JO4vH51m
+sprite $ServiceLearnMd [16x16/16z] TSV70S9G50Cmyzm--mzCxoIw2K3r4E9YmdivZpzn-stJjA_BOUJNHwB8FhukfVmybnCsVlrXxyVdTViylugRGsnyyiy7nDCP
 
-sprite $ServiceLearnLg [20x20/16z] fT2r0G1130D17Hdxh_UP6LQE9ZIQWiyPke9YZj6LQ2xHVyj7nWND9OgPPoDmCyfbOOnkMuiXR6niDfdB5rPkZCPVoIACbIQCpKOxGrXQ3G
+sprite $ServiceLearnLg [20x20/16z] {
+bSX50i0W34JHw6JQ-z-tBi2EZ-R94VCB9LUPzYMluK_dhTxzsZrcdSzlfiUEaDRIpbNM6WmMJWKRSxg1_biLlpxZl1bluyBbRJMvSm2XL_ALcIP3SFX0wkV-
+sm4
+}
 
 !procedure ServiceLearn($id, $name="", $tech="", $desc="")
   IconElement($id, 'IconElement', 'azure/Item/General/ServiceLearn', $name, $tech, $desc)

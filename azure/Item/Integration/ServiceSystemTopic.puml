@@ -1,12 +1,15 @@
 ' definition of the Item azure/Item/Integration/ServiceSystemTopic
 
-sprite $ServiceSystemTopicXs [10x10/16z] Ou03DZXWPOOAiK948HnsHWQOE3i7280OxCpi426e02D2By8y
+sprite $ServiceSystemTopicXs [10x10/16z] HSp50O0020LG-8NkFx0TxqA3JyIBmdgeiC2-yYP5fCzC5kV8i39pBpxqVy5d1m
 
-sprite $ServiceSystemTopicSm [12x12/16z] JOo30G1024LpxR_m6Vzb4X20-sixvdFBXkuoazVXhcgHgq_iIhcxKRK-u9_nuX981m
+sprite $ServiceSystemTopicSm [12x12/16z] JSp50S0020H1DcZwBpWkDnySH2dimP6w4t4LPbDaFZCd8pphofUEY9epNvjgEs4HppxwKo5s
 
-sprite $ServiceSystemTopicMd [16x16/16z] VSw50G0X20NGJyF-0r_tgSzEm8Vvc1aUsDvhMbVBhQsT8WmUovgFjKdGAXYxF1tteLZLTRgqmEfSdtSnpeVDFo3y93C
+sprite $ServiceSystemTopicMd [16x16/16z] NO-50GCn24NH3-d-0pV26I-A0pKG7m3N5mxOsziWpAhxB9c5I2Dq7g52qwTUjx5y43v1of4vSqg8dnn_d7oi5PzgOno1PZqpbdbERE-dzzldeSOV
 
-sprite $ServiceSystemTopicLg [20x20/16z] ZS-53K8134NHMts4_VV5-MudNYyRl7AXiZTLpBqY5SnLRSM0zqph5mRRCSaW8e0UwjAb_93uqsrWl9KQ_PhkmIyc4Vgq_KBKk-FTnf-HyvZPrT_w8ZOy0G
+sprite $ServiceSystemTopicLg [20x20/16z] {
+RT37OGH024FH3ooIxFxxtUZiURS9H0vM-uTMyX_IggaFGD7Q5NzePwZffkzucW5igooBRv8lhBrySovqtK6BboesrhEhwEEkqNji9tapJydMH-o45plB9eBY
+G-ugYVamGyyqC_FLyscsmmwEkphjb8CR
+}
 
 !procedure ServiceSystemTopic($id, $name="", $tech="", $desc="")
   IconElement($id, 'IconElement', 'azure/Item/Integration/ServiceSystemTopic', $name, $tech, $desc)

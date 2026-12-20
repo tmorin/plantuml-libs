@@ -1,12 +1,15 @@
 ' definition of the Item azure/Item/Intune/ServiceSoftwareUpdates
 
-sprite $ServiceSoftwareUpdatesXs [10x10/16z] TSQr0S0m40ImUuRzzmsOEgiIZewjQRlFtQdvusJmERWwVchmEOWRNW
+sprite $ServiceSoftwareUpdatesXs [10x10/16z] FSP70O1040ImdNhuDqo7l8BVqcjrS9iKhpwZhX5mxPQav6YBxKHXviB4yyBC0G
 
-sprite $ServiceSoftwareUpdatesSm [12x12/16z] bSR50S0m34DHcNvX_tsBWNEUGPAcuvFVFsrQw0LffxyIHFmTWQZzXRrTFmBKPKet
+sprite $ServiceSoftwareUpdatesSm [12x12/16z] RSZ70O0m30D0DqbX_u4X_SMvsxoprLi1gDcQhEk_Zl9BFtjaZZqYl0JK-aSb0kr1nt9bF3ungyfjSe9xtJu
 
-sprite $ServiceSoftwareUpdatesMd [16x16/16z] jSUr0S0m44MnV_G2--yRHlTM9pLo_9ljfz-TpNQ_G0gUem1z7jkznXfFb8DirCK90Ne4L_zM
+sprite $ServiceSoftwareUpdatesMd [16x16/16z] ZScr0GC130D0ay2__xvXhdAL87vODu1klFbb_TszzLbh_-xLq_TU5raKYFBM7S1EmCwRcXWXkOTu9IOqWIFhJbr0JiP3gPkwrRi4xk-tCm
 
-sprite $ServiceSoftwareUpdatesLg [20x20/16z] lSYr0SKm54MnwmV7iF--7y9KHwNqnEv6hrTZPBdghv-vNSxui__P2WW7EnmKqWJ7anBSVbUtIm5HwDbMy3yfcZP1Ilpx824l9JcGUlO5
+sprite $ServiceSoftwareUpdatesLg [20x20/16z] {
+jSXLGWGm34NHv5bezxzVODm_vrHpwmt71x5q_MxhXDI9zqPr7VJvAQpDViBzpKP9E3KSPdGhoOIdTjIQ1EreNHiCnAXaBVO9NULCQzR-cGjmea8sU16LaePH
+LneLu-cweqaog0TDeZxu0m
+}
 
 !procedure ServiceSoftwareUpdates($id, $name="", $tech="", $desc="")
   IconElement($id, 'IconElement', 'azure/Item/Intune/ServiceSoftwareUpdates', $name, $tech, $desc)

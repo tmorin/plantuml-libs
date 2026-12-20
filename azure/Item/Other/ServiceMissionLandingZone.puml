@@ -1,12 +1,15 @@
 ' definition of the Item azure/Item/Other/ServiceMissionLandingZone
 
-sprite $ServiceMissionLandingZoneXs [10x10/16z] JSQ50S10349HQZzq_u7FxKL0fnVuL4Kria2F9ppfdvXLTb25vO4C
+sprite $ServiceMissionLandingZoneXs [10x10/16z] DSc50G0W20J0fsF_WKrEQMoYX2istfNZ0ZJZSkI8gBmgDQkwgyfSJJSptzVOCWCaUw52M
 
-sprite $ServiceMissionLandingZoneSm [12x12/16z] NSP50G0n00EmZWh-1H_ZyWecWvkpNRknLvUp5mo_-3dogkEfp8fJe_m2T8rO0G
+sprite $ServiceMissionLandingZoneSm [12x12/16z] HSq50e0W30LGOZ_q_lTLcaV7jjJLcjEKrSJTKls5re2KOBdfS_Ob-QhFzWAX1J0ZQXEWmy_YQBLADANL-W4
 
-sprite $ServiceMissionLandingZoneMd [16x16/16z] ROw50G0W3CEAJVu_67S8EY--KE4obuEuqHo19psui80S19AJsuQUG0vJWgFDP1Bo5WFRsbTjvIhzvA18DDJ_FXi9
+sprite $ServiceMissionLandingZoneMd [16x16/16z] NSU70KD1209GXJl1x3zmVc_FIko0Z1krg3WDrK8w8dJWbgnJBJ6jcndb5_XD_c0_k2VqUsWMHkaqMUiYa0bmp9BR2osyQCUGBngnId21ZCKV
 
-sprite $ServiceMissionLandingZoneLg [20x20/16z] TSg54KC1309GOeJkFt3TkVzE4U3Oa9p0b-R3u2ts9T_TVhnF_rtk3mQ0DIYPMJdAnSb1LWcqhjdW_qja1JwoILqjttObZHn2VuYxo1cIqn6ukW
+sprite $ServiceMissionLandingZoneLg [20x20/16z] {
+RT3L0K8n343H-4tPVr_WkPwlQamsgYfN0L0c9r0JGdP5CIcs_nhiKcRPS5Z_NPIBUDE7QLD2tz3HJ_IB63rka77tiKW-5uF0DOf3kWCLPghBk6pwHy-0Ac3F
+UpD2n9FZWFHZyFQtJVy7
+}
 
 !procedure ServiceMissionLandingZone($id, $name="", $tech="", $desc="")
   IconElement($id, 'IconElement', 'azure/Item/Other/ServiceMissionLandingZone', $name, $tech, $desc)

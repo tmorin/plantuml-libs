@@ -1,12 +1,15 @@
 ' definition of the Item azure/Item/General/ServiceWorkflow
 
-sprite $ServiceWorkflowXs [10x10/16z] POc50G0W40A_ZVttjTlx1A0GOuJ9zvsfjCtIAL_t44YrVQfaLhP2EGLh9mC
+sprite $ServiceWorkflowXs [10x10/16z] 9SU70G0m20B1Lu7zDquzAu0IyUZsOzbyCrpLrQSBvePxHWL5gPr1OcAvIMWBkD-n0G
 
-sprite $ServiceWorkflowSm [12x12/16z] RSY54S0m30J15qF__OOvFeDsX2NhRXm5m4EhEguKV-lPOZds2ZQppSlSV3nszythN3lc3
+sprite $ServiceWorkflowSm [12x12/16z] ROlH0G0n14CZshB_n0VytGCW2DpCCLZuRnzW4KvLPRa0p63THBFch7Blw_sxqJx4Gl3U3H7u7X5w1DK77m
 
-sprite $ServiceWorkflowMd [16x16/16z] VOe74i0m2CC0srt__s_skbMrIQG3Qto5rnR-kljtThb-c-JH9jsIdN0P6cotrya1rYRxghaaZcOXL1XTjJUhzRuAtQmfW36f2ckeJA9P1W
+sprite $ServiceWorkflowMd [16x16/16z] VSfH5i0G34JHJ9iPsFz-2y1NNmltXBMOKyfkEzOxUVaryp_d4FBbCRt3SqPNpNrxthOVOzb9OXXqUhKmtaDS5gbXIW76cY58jDQONqcQBW
 
-sprite $ServiceWorkflowLg [20x20/16z] dSk54S0W341HB47s7xZ5NJ_-xY0-PMoKb1a400ErsUtLn5zZsjW4gQCPniP4dJK-jF8ldHW3MpAmhQmy6DgIeMran9SVELhQ1m
+sprite $ServiceWorkflowLg [20x20/16z] {
+VSu74e0m44BHtGLizp-msBj_AcyqISpbC1VdQa0LXZnRzk6kLeVzVpUqxcf1jYqPjmhn2BoCIvWDUVeEYzKywh0iiWxpogIafZQhnfER9PWsdGnoMBzJuofg
+CwUYFyr0uyyHgVM5pkQsyMOZ
+}
 
 !procedure ServiceWorkflow($id, $name="", $tech="", $desc="")
   IconElement($id, 'IconElement', 'azure/Item/General/ServiceWorkflow', $name, $tech, $desc)

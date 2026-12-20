@@ -1,0 +1,19 @@
+' definition of the Item simpleicons/B/Browserslist
+
+sprite $BrowserslistXs [10x10/16z] BOd50S0m58NuMc_sdpREvGc0f9uCl7J-sENshjxvz4l7zNHrwZUgYC1ilpBqvEhL_lwzJDmDQ
+
+sprite $BrowserslistSm [12x12/16z] BOm50W0W20C7Tl__jr9da1kKXfPWZFNkEvqadVSfLIPiMMS8rhsvPoRQJr635db28d5vXddcO_cTKpsVSQ6KArwjmYcSDNm
+
+sprite $BrowserslistMd [16x16/16z] {
+FSc53GH130J1DXmiElziNzRvjuGz0qblv1RAOtstY3FCA2kNT-qg4mMyJZDI7ryskz_ik-xCkvcS1fWkKLx4BW7sVr3I6sKRvEyxZWPmQdkcY4VXezEYZuLo
+l8AJVW
+}
+
+sprite $BrowserslistLg [20x20/16z] {
+JSs74G0X24JHnPot_svlv4nlybS0YtE0EC5X3PXDOtzQ6PbgD0_bqNarcOrzl45RuoPXJRhAnS4MRP5RDImkYxoZ1Tv04fs4CrencGxmcYNgcNHQzj41joaF
+ACz7iIBkrClEPj-I1LE8yJPDYcmpb33IQGN2QFJkAmkCG7q
+}
+
+!procedure Browserslist($id, $name="", $tech="", $desc="")
+  IconElement($id, 'IconElement', 'simpleicons/B/Browserslist', $name, $tech, $desc)
+!endprocedure
