@@ -1,0 +1,180 @@
+{
+ "approval": {
+  "at": "2026-12-20",
+  "scope": "7275172ff6b3bb055fcf81d7efeea8824794f26e52daefb895ffcce3901ae7c3"
+ },
+ "gate_checks": {
+  "P1": {
+   "confirmed_at": "2026-12-20",
+   "criteria": {
+    "1": {
+     "checks": [
+      {
+       "command": "npm run lint",
+       "cwd": ".",
+       "expect": {
+        "exit": 0,
+        "stdout": "any"
+       },
+       "how": "run",
+       "kind": "command"
+      }
+     ],
+     "digest": "e31af85425a1557d369a0f94a29c42417c4261e4063814510b51a94c6b8c22ff"
+    },
+    "2": {
+     "checks": [
+      {
+       "command": "npm test",
+       "cwd": ".",
+       "expect": {
+        "exit": 0,
+        "stdout": "any"
+       },
+       "how": "suite",
+       "kind": "command"
+      }
+     ],
+     "digest": "f719a44adeffd1767b7ae0cdcc3dd57ae0eab212c13e8f46ff78ed6db59a1fda"
+    },
+    "3": {
+     "checks": [
+      {
+       "command": "rm -rf .tmp/gate-azure && npm run generate:workdir -- -p azure -w .tmp/gate-azure",
+       "cwd": ".",
+       "expect": {
+        "exit": 0,
+        "stdout": "any"
+       },
+       "how": "run",
+       "kind": "command"
+      }
+     ],
+     "digest": "588ff27c557c6b38a64656f1094871c262a5d820e2adccb9da7c736b2157b30c"
+    },
+    "4": {
+     "checks": [
+      {
+       "command": "rm -rf .tmp/gate-simpleicons && npm run generate:workdir -- -p simpleicons -w .tmp/gate-simpleicons",
+       "cwd": ".",
+       "expect": {
+        "exit": 0,
+        "stdout": "any"
+       },
+       "how": "run",
+       "kind": "command"
+      }
+     ],
+     "digest": "1fed8a3834b81c8b2ea7b0e30ecb74e9cc1a16782268e9f319e10c15d9260c0f"
+    },
+    "5": {
+     "checks": [
+      {
+       "command": "grep -c 'ICONS_VERSION = \"25\"' source/library/packages/azure/index.ts",
+       "cwd": ".",
+       "expect": {
+        "exit": 0,
+        "stdout": "equals:1"
+       },
+       "how": "run",
+       "kind": "command"
+      }
+     ],
+     "digest": "9624810455d37a7db622026d06cff4d4faaa79148329671b4a5871679fc37d40"
+    },
+    "6": {
+     "checks": [
+      {
+       "command": "grep -c 'ICONS_VERSION = \"16.41.0\"' source/library/packages/simpleicons/index.ts",
+       "cwd": ".",
+       "expect": {
+        "exit": 0,
+        "stdout": "equals:1"
+       },
+       "how": "run",
+       "kind": "command"
+      }
+     ],
+     "digest": "e4fb655e10f6c8b6f177ed805f3e1d7f00bf9b1cf50aed47bb0b4eeeb4d2715c"
+    }
+   }
+  }
+ },
+ "gates": {},
+ "generations": {
+  "run:0020": 2,
+  "wave": 1
+ },
+ "resume": {
+  "0020": [
+   {
+    "kind": "stage",
+    "n": 4
+   },
+   {
+    "kind": "stage",
+    "n": 5
+   },
+   {
+    "kind": "stage",
+    "n": 11
+   }
+  ]
+ },
+ "runs": {
+  "W-1": {
+   "begun_at": "2026-12-20",
+   "blocked": [],
+   "number": "0020",
+   "phase": "P1",
+   "review": {
+    "at": "2026-12-20",
+    "base": "HEAD",
+    "defects": [],
+    "files": 3,
+    "lines": 46,
+    "notes": [
+     {
+      "file": "docs/wav/wav-005-azure-simpleicons-upgrade/run/run-0020-azure-icons-v25/prg-0020-azure-icons-v25.md",
+      "summary": "DEC-2 asks for the renamed URN (azure/Item/Other/ServiceMicrosoftDiscovery to azure/Item/NewIcons/ServiceMicrosoftDiscovery) to be named in the commit body too; the committer must add it. Also the prg measures 708 item URNs for V24, not the 710 of ASM-3; the prg explains the gap."
+     },
+     {
+      "file": "docs/wav/wav-005-azure-simpleicons-upgrade/state.json",
+      "summary": "outside_scope files (wave .gitignore and state.json) are wave-level run-management bookkeeping, not run changes; they belong to the wave, not to this run."
+     }
+    ],
+    "repaired": false,
+    "verdict": "clean"
+   },
+   "start_points": [
+    {
+     "ref": "refs/heads/wave-005",
+     "repo": ".",
+     "sha": "6a90741ad94d55f54edf359b30fb47fc353f1df1"
+    }
+   ],
+   "status": "verified",
+   "tiers": "cost profile low-cost; overrides of declared tiers: settings from .claude/run-management.yaml: repos=plantuml-libs:per-run; autonomy override: none; tiers: W-1 standard (sonnet, effort high); runs execute one after another in this worktree; each run through its own design workflow then implement workflow (one leaf agent per stage and per task)",
+   "verified": {
+    "at": "2026-12-20",
+    "check_items": [
+     "suite green on this tree: npm test",
+     "tasks: 4 of 4 done",
+     "check_run: no miss",
+     "judgment met"
+    ],
+    "judged": "met",
+    "outside_scope": [],
+    "suite": {
+     "command": "npm test",
+     "duration_s": 10,
+     "exit_code": 0,
+     "tree": "ae62058f9ca659bdf211f5f3db788235d35901c0"
+    },
+    "untracked": []
+   }
+  }
+ },
+ "schema": 1,
+ "wave": "005"
+}

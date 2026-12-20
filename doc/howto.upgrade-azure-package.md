@@ -7,7 +7,7 @@ This guide provides concrete, step-by-step instructions to upgrade the Azure pac
 This guide assumes an AI agent has access to:
 - **Primary**: GitHub MCP server (via `github-mcp-server-*` tools) - **Use this when available**
 - **Fallback**: GitHub CLI `gh` command (when MCP is unavailable)
-- **Required**: [Node.js 22+](https://nodejs.org/) is installed
+- **Required**: [Node.js 24](https://nodejs.org/) is installed
 
 ## Notes
 
@@ -55,12 +55,12 @@ git checkout -b feat/upgrade-azure-icons
 
 Edit `source/library/packages/azure/index.ts`:
 
-1. Update line 16 with the new version number:
+1. Update the `ICONS_VERSION` constant with the new version number:
    ```typescript
    const ICONS_VERSION = "<new-version>"
    ```
 
-2. Update line 17 to use the new version in the URL:
+2. Update the `ICONS_URL` constant to use the new version in the URL:
    ```typescript
    const ICONS_URL = `https://arch-center.azureedge.net/icons/Azure_Public_Service_Icons_V${ICONS_VERSION}.zip`
    ```
@@ -198,6 +198,15 @@ gh pr create \
 - Verify the change on the [Microsoft Azure Icons page](https://learn.microsoft.com/en-us/azure/architecture/icons/)
 - If the glob pattern in `source/library/packages/azure/index.ts` `discover()` method needs updating, do so to match the new structure
 - Check that `getItemUrn()` path parsing still matches the new icon organization
+
+### An icon moves to another category folder and its URN changes
+
+**Cause**: An icon's URN is built from its category folder, so moving the icon to another folder renames it.
+
+**Solution**:
+- Generate the workdir for the previous and the new version into two scratch directories (`-w`)
+- Diff the `urn` lines of the two `library.yaml` manifests to list the renamed URNs
+- Report each rename in the run's progress log and check that `source/library/packages/azure/groups.csv` and the templates in `source/templates/azure/` do not reference the old URN
 
 ### Pipeline creates a commit but you want to override it
 
