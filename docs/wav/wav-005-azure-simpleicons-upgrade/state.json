@@ -241,6 +241,7 @@
   "run:0020": 2,
   "run:0021": 1,
   "run:0022": 2,
+  "run:0023": 1,
   "wave": 2
  },
  "resume": {
@@ -265,6 +266,12 @@
    }
   ],
   "0022": [
+   {
+    "kind": "stage",
+    "n": 12
+   }
+  ],
+  "0023": [
    {
     "kind": "stage",
     "n": 12
@@ -427,6 +434,57 @@
     "suite": {
      "command": "npm test",
      "duration_s": 100,
+     "exit_code": 0,
+     "tree": "72c652fba2620ca1cc0f2c97959c31798743b283"
+    },
+    "untracked": []
+   }
+  },
+  "W-4": {
+   "begun_at": "2026-12-20",
+   "blocked": [],
+   "number": "0023",
+   "phase": "P2",
+   "review": {
+    "at": "2026-12-20",
+    "base": "HEAD",
+    "defects": [],
+    "files": 0,
+    "lines": 0,
+    "notes": [
+     {
+      "file": "docs/wav/wav-005-azure-simpleicons-upgrade/state.json",
+      "summary": "Outside scope but belongs to the run: workflow bookkeeping (wave state), not product code. The run diff is empty because the CI commit 171a709712 predates the run start; re-checked that it touches only distribution/simpleicons and that distribution/azure equals 48a69f0f30."
+     },
+     {
+      "file": "docs/wav/wav-005-azure-simpleicons-upgrade/run/run-0023-distribution-regen-simpleicons-on-ci/run-0023-distribution-regen-simpleicons-on-ci.md",
+      "summary": "The run document is front-matter status proposed and states the local branch is one commit ahead of origin (6c00cb9ed0); pushing is explicitly out of scope."
+     }
+    ],
+    "repaired": false,
+    "verdict": "clean"
+   },
+   "start_points": [
+    {
+     "ref": "refs/heads/wave-005",
+     "repo": ".",
+     "sha": "6c00cb9ed0827303c91cc7e6dcefb889e5fb0b38"
+    }
+   ],
+   "status": "verified",
+   "tiers": "cost profile low-cost; overrides of declared tiers: settings from .claude/run-management.yaml: repos=plantuml-libs:per-run; autonomy override: none; tiers: W-4 standard (sonnet, effort high); runs execute one after another in this worktree; each run through its own design workflow then implement workflow (one leaf agent per stage and per task)",
+   "verified": {
+    "at": "2026-12-20",
+    "check_items": [
+     "suite green on this tree: npm test",
+     "check_run: no miss",
+     "judgment met"
+    ],
+    "judged": "met",
+    "outside_scope": [],
+    "suite": {
+     "command": "npm test",
+     "duration_s": 44,
      "exit_code": 0,
      "tree": "72c652fba2620ca1cc0f2c97959c31798743b283"
     },
