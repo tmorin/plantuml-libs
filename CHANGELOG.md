@@ -2,6 +2,22 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+## [19.1.0](https://github.com/tmorin/plantuml-libs/compare/v19.0.1...v19.1.0) (2026-12-20)
+
+
+### Features
+
+* **azure:** refresh the package ([3fc3f38](https://github.com/tmorin/plantuml-libs/commit/3fc3f38be8ce58aafd55ff4ca9dce43ad06a158b))
+* **azure:** update icons to V25 ([1276d4c](https://github.com/tmorin/plantuml-libs/commit/1276d4c8037cb75467e9814fe73cbecb3270dd73))
+* **simpleicons:** refresh the package ([e1a9789](https://github.com/tmorin/plantuml-libs/commit/e1a97891c8e57b96b89df8cc2ebd84f8653c8057))
+* **simpleicons:** update icons to 16.41.0 ([d610b29](https://github.com/tmorin/plantuml-libs/commit/d610b29e3d4c7ace964be7457476f511b89419b0))
+
+
+### Bug Fixes
+
+* **deps:** clear the css-what advisory and update dependencies ([a897d65](https://github.com/tmorin/plantuml-libs/commit/a897d6570bfd88a431a0a1f170bc78b4a6541256))
+* **workdir:** extract archives without creating symbolic links ([cc1fe76](https://github.com/tmorin/plantuml-libs/commit/cc1fe76b8a3624ee7833a42496233c6b483eb8af))
+
 ### [19.0.1](https://github.com/tmorin/plantuml-libs/compare/v19.0.0...v19.0.1) (2026-12-04)
 
 
