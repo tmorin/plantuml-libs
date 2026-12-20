@@ -103,6 +103,7 @@
  "gates": {},
  "generations": {
   "run:0020": 2,
+  "run:0021": 1,
   "wave": 1
  },
  "resume": {
@@ -118,6 +119,12 @@
    {
     "kind": "stage",
     "n": 11
+   }
+  ],
+  "0021": [
+   {
+    "kind": "stage",
+    "n": 12
    }
   ]
  },
@@ -172,6 +179,64 @@
      "tree": "ae62058f9ca659bdf211f5f3db788235d35901c0"
     },
     "untracked": []
+   }
+  },
+  "W-2": {
+   "begun_at": "2026-12-20",
+   "blocked": [],
+   "number": "0021",
+   "phase": "P1",
+   "review": {
+    "at": "2026-12-20",
+    "base": "HEAD",
+    "defects": [],
+    "files": 0,
+    "lines": 0,
+    "notes": [
+     {
+      "file": "docs/wav/wav-005-azure-simpleicons-upgrade/run/run-0021-simpleicons-16-41/workflows/run-diff.patch",
+      "summary": "run-diff reported 0 files (plan files only); the real change, ICONS_VERSION 16.34.0 -> 16.41.0 in source/library/packages/simpleicons/index.ts, was reviewed with git diff and matches the run scope exactly."
+     },
+     {
+      "file": "docs/wav/wav-005-azure-simpleicons-upgrade/state.json",
+      "summary": "state.json, prg and wave manifest changes are run-management bookkeeping (W-1 run 0020, W-2 run 0021), not run content; they belong to the workflow."
+     }
+    ],
+    "repaired": false,
+    "verdict": "clean"
+   },
+   "start_points": [
+    {
+     "ref": "refs/heads/wave-005",
+     "repo": ".",
+     "sha": "1de998e94b27cc86f7305da7752d66c2099dae8d"
+    }
+   ],
+   "status": "verified",
+   "tiers": "cost profile low-cost; overrides of declared tiers: settings from .claude/run-management.yaml: repos=plantuml-libs:per-run; autonomy override: none; tiers: W-2 standard (sonnet, effort high); runs execute one after another in this worktree; each run through its own design workflow then implement workflow (one leaf agent per stage and per task)",
+   "verified": {
+    "at": "2026-12-20",
+    "check_items": [
+     "suite green on this tree: npm test",
+     "check_run: no miss",
+     "judgment met"
+    ],
+    "judged": "met",
+    "outside_scope": [
+     {
+      "mark": "M",
+      "path": "source/library/packages/simpleicons/index.ts"
+     }
+    ],
+    "suite": {
+     "command": "npm test",
+     "duration_s": 22,
+     "exit_code": 0,
+     "tree": "e5a68f83a3dadb6843fcebb520260239f1a329c3"
+    },
+    "untracked": [
+     "source/library/packages/simpleicons/index.ts"
+    ]
    }
   }
  },
