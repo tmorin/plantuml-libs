@@ -1,12 +1,15 @@
 ' definition of the Item azure/Item/General/ServiceProcessExplorer
 
-sprite $ServiceProcessExplorerXs [10x10/16z] DOa50W0W20Fj_FzxoUqKM9HAJY6X5bGprNitDKsYzUkAp4FS_UzzgczR0G
+sprite $ServiceProcessExplorerXs [10x10/16z] DSc50S0m20H0uAMs_xwDSGbk7MOSd5rMeiOkMMAc363KliR02oH6y1gB_BxS-_Y-MEePAk87
 
-sprite $ServiceProcessExplorerSm [12x12/16z] Os1400u61C1aip4m0m47XCN2315d1K8sk1esB7eH02BCpSq5ej3OZ5pStDmW1G
+sprite $ServiceProcessExplorerSm [12x12/16z] FOs50S0W30JZNs3_VVleGToA9F-oyZY-Nb_LKiCTz8EMHX8UvY7w-kcHB7rKP4Qrjkng6KDf5Zd6FOb6GES7
 
-sprite $ServiceProcessExplorerMd [16x16/16z] PSp50S0m30D01GoDzz-tORoNKN0dZGTL76Jq_keP25dhAVSKVOwhlICYCBNxN3EOppn7Pp-ylUW9bJSpRCBLfzmJXi-g57Fz0m
+sprite $ServiceProcessExplorerMd [16x16/16z] NSo30S0m40NGVzR--zPyHNBqds1wuGnyn1aJlsC6EyHKRUzV0pMrhIs205t1UU_FjI1m0RttoHezyKkaVgGSHtVfHh3pcSzWpjGhrEaUmucgSbL5Qx
 
-sprite $ServiceProcessExplorerLg [20x20/16z] XSxL0S0m20JGmowqsN_Ukklxmu7SPU5Lfk7g9yUdd41ijEJKeIHup948YV33h8Kh8SIIAnmCSG1wkK6z_o9_FnU_oiWxBEeWi3Za-91hSTBKwt1RLmM37W
+sprite $ServiceProcessExplorerLg [20x20/16z] {
+XOw50SCm40EV9EF-yxPXJixuBF02SlW9vAnoGjzzwYVV_xAa4lZ3sKUNO3ZKJ7to6Q7_HPrhNSseWH2FfH_--B-RNUT2hZxzq5noEf6B-KZKF_0HavbUQpyt
+QRMsKsiCFkmznbRRVzCsLytpo3ewVm
+}
 
 !procedure ServiceProcessExplorer($id, $name="", $tech="", $desc="")
   IconElement($id, 'IconElement', 'azure/Item/General/ServiceProcessExplorer', $name, $tech, $desc)

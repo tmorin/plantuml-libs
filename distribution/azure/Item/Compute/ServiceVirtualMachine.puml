@@ -1,12 +1,15 @@
 ' definition of the Item azure/Item/Compute/ServiceVirtualMachine
 
-sprite $ServiceVirtualMachineXs [10x10/16z] LSQ30G1030F06liF_EOL2T9cXpU48qQJzgD1ulQpe_n04m6BAix27K05
+sprite $ServiceVirtualMachineXs [10x10/16z] JOk50S10308_3km_S5qkBlH3dUdCCvDcjHSCmgEmTq2Pzrv8Qg2zr2uY3zdQcJsVMAQjFni
 
-sprite $ServiceVirtualMachineSm [12x12/16z] PSdL0S0m40BG8B7z5ovrUpzt07XhFsYh7WAmtX6YlDuLGQvthZhd5nrPrbDMhQcSZYwuoRC
+sprite $ServiceVirtualMachineSm [12x12/16z] NSQ50O0m44FHSzj_O893N-N77-41kT-zu2AE75jOR6zLfOZQtW9ZyRszozp_SyyS8U0gUaJGXLLDQR41
 
-sprite $ServiceVirtualMachineMd [16x16/16z] ZSx50KCn30FGIERz1su_CxrBm0Zk-OiOEA2nCdHayoQfOqBsZA1eBW8WPRZMI5ZVj06wohQ1RhFjMyni-nomNVW3
+sprite $ServiceVirtualMachineMd [16x16/16z] ROtL0GCn3CNkcTFz1svYA9u2bhwituZTuIxgeniZW5Eh6G1fTeHx216BXk-80uE8T4kt4KXALw5MS_gncbgm9TBqIYI2ohhDldlpBcBQCAuRdW
 
-sprite $ServiceVirtualMachineLg [20x20/16z] bSl50K0X30DGAjZ-0t_1NTwjJGBOKxSagqW7203XA5-0ilvzJ-9GD1uY4hCo9GJullMFtI-iR8IexILZUo8m7z5Gd_OdFr2_Y7_b1oaICoy
+sprite $ServiceVirtualMachineLg [20x20/16z] {
+ZSdL0SDG34FH6ALq_tq33rnkSxxawtXdUKra0uHQOaGqQN9mDAE57aaj7nf3LSqTR8rDjHD64pbhjOgMRB0EzAYvlkDjE8yvhVFpFxOk0u5ONcJcQvFmU6dg
+TfA792gDLdop0m
+}
 
 !procedure ServiceVirtualMachine($id, $name="", $tech="", $desc="")
   IconElement($id, 'IconElement', 'azure/Item/Compute/ServiceVirtualMachine', $name, $tech, $desc)

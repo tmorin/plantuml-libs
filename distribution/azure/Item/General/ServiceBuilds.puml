@@ -1,12 +1,15 @@
 ' definition of the Item azure/Item/General/ServiceBuilds
 
-sprite $ServiceBuildsXs [10x10/16z] NOQ50G1H045TOl-1VxTysFKFOWT97OrJNt7wBf1yaadOLh8T0G
+sprite $ServiceBuildsXs [10x10/16z] NSJ50SC030D0MLJllt23hvm0fo5UD5xfuF5RV9334Kvp0W7LjoYxINs-sbog0m
 
-sprite $ServiceBuildsSm [12x12/16z] RSQ50O00449H3FZd_WFRhUy2z97VtXltsbMXK-c7BI_lAOczR2AWx-WCQBXC
+sprite $ServiceBuildsSm [12x12/16z] ROo50O002C1evly7swsZKnRKvSJhDm-uYaH-I3MVtROkPhERNzk9HdT7PjGI1fYJ0DBon2O
 
-sprite $ServiceBuildsMd [16x16/16z] ZSg50SD030D0jGRfzryu3ZFSWn7NBF-FjNDR_uBCmCeasMw_6JwBW8VrOUHUr_fm8NiH_Us19SrOjmVrpFhRGzlh
+sprite $ServiceBuildsMd [16x16/16z] bSc50GCm20H0u0Mo_y1rzrw2nr4XxgZ_cMkwXt65jHItu7WF5K0aypYc5NAKAuvoz_Tnw8aRJFIEQ5Fx3fXTPicrlmouTgPdjzvtJDx9BG
 
-sprite $ServiceBuildsLg [20x20/16z] dSW54aKX34FH86bW_mj6ClRrsPc1jXT76BpKubVJPoCbyRscjk5Twjtf8-8HilfLyh2bvETluvUCC99-tY4hfQvNl1FDLbklU0zqMwlV9kXBdG
+sprite $ServiceBuildsLg [20x20/16z] {
+ZSY50KKn24DHI8hkl-ztVTfRvSWxXQoAq9Nvf4LW8HcHaV-gbLb3P85zeoMkQ1tvFlecDLDv7lwOB6oLsYf5k7lu67uxzXY0kEUatSzZ0FBURVQusMC0knOr
+XLX4kG8
+}
 
 !procedure ServiceBuilds($id, $name="", $tech="", $desc="")
   IconElement($id, 'IconElement', 'azure/Item/General/ServiceBuilds', $name, $tech, $desc)

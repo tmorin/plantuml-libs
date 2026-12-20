@@ -1,0 +1,27 @@
+' definition of the Item azure/Item/NewIcons/ServiceAzureDeviceRegistry
+
+sprite $ServiceAzureDeviceRegistryXs [10x10/16z] HKo30G1H54hV-yzxnZCg74RYDak-X-jyNOwaYJDwwQ43rIuGaLqgmPp8ZA5RXskTmw-y0m
+
+sprite $ServiceAzureDeviceRegistrySm [12x12/16z] NOo50SD03CHakCVzvst393Fo8IFoJ2z7-1PiMm1NPXYBKgjgmqEWsXCBqjEameASCA-jMPRzXVf83cAU-SqV
+
+sprite $ServiceAzureDeviceRegistryMd [16x16/16z] {
+RSd50GD140F1re0Myi_NpBvw2JYKLScBd5AQ9-k-SXV5ftO0cSefuDR2tSDGP07Ubpw7gAo0zbmZgOKgJVJbvCR1ADnsWkG15F9SoxABkrXhBZxijJOVvWM7
+pW
+}
+
+sprite $ServiceAzureDeviceRegistryLg [20x20/16z] {
+VSq7ei0W20FG40X2lVzzVx5_htJw5C0_CTA-IQQKQL_8v-EVCGay-4vy_tq_vnbdRGRpevOwpNGdkZHdymXhh7tEW6ieTj-KjUX8dlxIkdg9g2t8MO3FcIQU
+5542DVXAAi0wC9JBfg3QpW0WLz-XhGoyvrZYIs9CtsnVr_vsZeeGyNTU
+}
+
+!procedure ServiceAzureDeviceRegistry($id, $name="", $tech="", $desc="")
+  IconElement($id, 'IconElement', 'azure/Item/NewIcons/ServiceAzureDeviceRegistry', $name, $tech, $desc)
+!endprocedure
+
+!procedure ServiceAzureDeviceRegistryCard($id, $funcName="", $content="")
+  IconCardElement($id, 'IconCardElement', '<$ServiceAzureDeviceRegistryLg>', 'NewIcons', $funcName, $content)
+!endprocedure
+
+!procedure ServiceAzureDeviceRegistryGroup($id, $name='Service Azure Device Registry', $tech='')
+  IconGroupElement($id, 'IconGroupElement', '<$ServiceAzureDeviceRegistryLg>', $name, $tech)
+!endprocedure

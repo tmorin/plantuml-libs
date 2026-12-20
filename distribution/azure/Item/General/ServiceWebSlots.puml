@@ -1,12 +1,15 @@
 ' definition of the Item azure/Item/General/ServiceWebSlots
 
-sprite $ServiceWebSlotsXs [10x10/16z] Oq03B52Q5GWW34Qe62i70mS3M8oTYu6BWGs5nG5bSI2ns6
+sprite $ServiceWebSlotsXs [10x10/16z] LKZ70GCn20ErEFiFxFewKA_FDTmtn7o9Mzyq6CCd_JF2tCs_S6_jbzHjxEjMbtXFjG
 
-sprite $ServiceWebSlotsSm [12x12/16z] RSX50G1140F1OVBlznYM-bK9BE8NeghtG3sxNuE_J4-m-wcAcgslYI1UCnz-EcnVj0C
+sprite $ServiceWebSlotsSm [12x12/16z] PKg50S0m38e1xVx_T-wDOZPMnGL8y80ej_8TUZxHdB8tLvouQSIeCmCpPW_IwIjMXA_ZpZLUPwKj
 
-sprite $ServiceWebSlotsMd [16x16/16z] dSY55GD124NHZtFelzzatVsEFd1Arycs65Xd793rCF3kPnWHLgWALI7kNvfpqNdKo7ORctNjF7E0V0b_
+sprite $ServiceWebSlotsMd [16x16/16z] TKi55WKm2492ztR_-_xkOA4K_g7yoYZdAIWNr8schMBNU_DEOHSa56zAzkBUbV6TzvcxzSxdcnUmx3id5p3EdZFFY0EqKK2T7yuyumSwGEa5XIC
 
-sprite $ServiceWebSlotsLg [20x20/16z] fOo53SC030JFgdd_VSiSJaxqUcA14qDK_qjsGxuSU_5sP6Zn7EcN9K-jtsUPIgRpDOvkfxjmz-EU_7eYGEgFbxd9uuk7v_y0zeTo0G
+sprite $ServiceWebSlotsLg [20x20/16z] {
+XS_50O1034JHsCnA_mKJtE4Vtshafz0RQU24wfWwu2Hd2n1X2kwad6y_dWoJMonLlJKJ8bQhlIjwTot4QYKjqcIsVT-VQKZPBQOFULFEzzbapIVBipQ_Mx2Q
+0QA0YhjEPlKqXLPBAvTC4azfqW
+}
 
 !procedure ServiceWebSlots($id, $name="", $tech="", $desc="")
   IconElement($id, 'IconElement', 'azure/Item/General/ServiceWebSlots', $name, $tech, $desc)

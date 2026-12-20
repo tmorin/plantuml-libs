@@ -1,12 +1,15 @@
 ' definition of the Item azure/Item/Devops/ServiceLabAccounts
 
-sprite $ServiceLabAccountsXs [10x10/16z] PSV50S1G381GVZpx3rptlXFmb9d_ej2Zt32W0FDZK5NeZGuEfXoMc04
+sprite $ServiceLabAccountsXs [10x10/16z] DS450S0m00InUnZuDpme9A3MJDSjfeOb60CSaBfWWzgYsqaQG3-NhMo25m
 
-sprite $ServiceLabAccountsSm [12x12/16z] PSR50S0m40IniOys_HSSPkiblYmpkLGL5-DzORPNqCoR0zO1Zt070TWAfjYPSUl3JmOB
+sprite $ServiceLabAccountsSm [12x12/16z] ROn50S1030GN0luTz_ZL2IC03t1mzyjLnPUJBm_Gb5Ox08Sy0dhLWv5gv5nlsLc3iF3uoHyV
 
-sprite $ServiceLabAccountsMd [16x16/16z] XSc55OH0303HYG7RVyCNEJV-whpmnTPus1F_klV3qTkSeNksck3tSKqzTwUIt2F21Mndvic0nR1KURDdll3J5bueS04
+sprite $ServiceLabAccountsMd [16x16/16z] XSk5OGHH24NHYxxqNt4OrlrynHW-WfkKrDoPsEz2KtRSnudxNUmJ5nO1ImPr97F3ofqv1E1Y-3N-Wsi2a7p5O7IhfJaRtyiVSJYl_W4
 
-sprite $ServiceLabAccountsLg [20x20/16z] dOw70KCX20KHdWRtNpXIaj_hsKy5w8WMBEN7e9VEnexJCKGcfpOA2VDVDdjN0H0XfMWiC58g-mBK0H25v7FvlqEdH1pRzLeIvbIjJmnNQ0rsdUmutZXxjiyN
+sprite $ServiceLabAccountsLg [20x20/16z] {
+dSe54W8m30NHZPPo_mDJnVsDPJQVJWPkPEcS6oNpFZ5czyqzxrk2Fkp00iIDpHAajeJkA5K1DpTqBmy-FkQ3qaIXqvdC-bs5JbQagSQYPZPI7ZCMRuqkSYlH
+sptr_nkcl702
+}
 
 !procedure ServiceLabAccounts($id, $name="", $tech="", $desc="")
   IconElement($id, 'IconElement', 'azure/Item/Devops/ServiceLabAccounts', $name, $tech, $desc)

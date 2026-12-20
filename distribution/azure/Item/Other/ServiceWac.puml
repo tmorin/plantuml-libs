@@ -1,12 +1,18 @@
 ' definition of the Item azure/Item/Other/ServiceWac
 
-sprite $ServiceWacXs [10x10/16z] HOk50S1020DJBxR_kA_8uH8KzyGxCyFa8Q9dTu-PUZTWYWuOwtVmJJ2R_yTmbnDr
+sprite $ServiceWacXs [10x10/16z] NOk52S1G34IZ9_3tNxU6zo79MVHBlD3duFiWU_yUhU_BtHdLky4kE8j80hizoAWicNA-tIN1l04
 
-sprite $ServiceWacSm [12x12/16z] JOs50G0X200j6lOVzyC-fIlTjC7mHI9Y-0282DCtYx3fwzT2q--eoFPFdZgGyAFMcZ_fjxX3lO_bXru
+sprite $ServiceWacSm [12x12/16z] DSpL0O0m34NHQWpe_kDoQ-Sh-b8jg6aHzN2vzVEzkkkkwBjMUyTtvy9SygxHh9LsQh5QX5oXtFWL0NDgP9-22kVc1m
 
-sprite $ServiceWacMd [16x16/16z] TSe55W0X20JGBVfv_-kktNuJc6ls5QK6SnxL6ZznNfjZ051hDOzWoiCndwY8z3NvFzGQCrzZG9dFnFfzt_lsLvapCu2_haoofVu1
+sprite $ServiceWacMd [16x16/16z] {
+NOq50a0X349HnyAu_t5_fyzS0V95mebGDyXonSMjZp4ittMtrdj_OzhUBz_w-DQd-LbVUE1EsYSE0RZF797QYMwnxl45WUj38f7RK2xROhYRHHXESeses_4h
+JZnj12i
+}
 
-sprite $ServiceWacLg [20x20/16z] XSo30G0X043HxFOVDvl_s0lW52IjZscYREnZbB8KfQF9c9XC4sbZeobg8fdHMWSJAXoxc89XQ1O3Yp7U2iPI9oCOOmGX3ZNZ8WH0UjUeQ7MJhQDv
+sprite $ServiceWacLg [20x20/16z] {
+RS_50S0W44HHM1sq_sxZ7lwDXuT0aVPYE2EL8tsO8wsftEP9Qc-jfuTfGgbB_ZGnNNgV1vGrUvWd_f-7z5t7UYG3ymmWlIrX6srccvYvCxEQnCly3BAPlUBL
+jbH4OuWgIjSw92GJItWytHAGKiBJF9yzlYsy9nHc
+}
 
 !procedure ServiceWac($id, $name="", $tech="", $desc="")
   IconElement($id, 'IconElement', 'azure/Item/Other/ServiceWac', $name, $tech, $desc)

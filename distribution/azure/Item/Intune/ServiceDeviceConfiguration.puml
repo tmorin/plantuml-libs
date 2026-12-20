@@ -1,12 +1,15 @@
 ' definition of the Item azure/Item/Intune/ServiceDeviceConfiguration
 
-sprite $ServiceDeviceConfigurationXs [10x10/16z] RSY53S103C30eDFz5oxJWqKdonU-nodTErM7QYPk6UnSp8mGE7M_inqR
+sprite $ServiceDeviceConfigurationXs [10x10/16z] HKY50G1120A9st_Yxr0QjcGSHv47ppGWXj_sfN_pCgyqLN8bzIXWRNTLGEF407O
 
-sprite $ServiceDeviceConfigurationSm [12x12/16z] ZSP10W0X141H0FS_yLG5o_c51pExNUFksl_RocAhQr83MGvQcG6drLRB4RXc2Ju
+sprite $ServiceDeviceConfigurationSm [12x12/16z] RKg50OG028Ghzf_uqrRogYYIwlgMyIdoXt-tySEgxiO3xY_cZZNk3_ON9vx-OdnabFFN4U53Qs9d9lfcBDfVL6y
 
-sprite $ServiceDeviceConfigurationMd [16x16/16z] dSq50a8X44LHcRYu_mqR4xQ_7dd8qsSK406qF2fjEMPPinEsD96d1RnyJymLRjQxDMtXMgZxvyYSu8mqyzRbVrS
+sprite $ServiceDeviceConfigurationMd [16x16/16z] ZSjP6iGW30BW10BH-rzukhU-3Qw_V0P8ODiOPxIbIlBboeZStnyVUQp_d8znzRcOQaM-LhlRZo4Jrca0RaLKw-bjvD6RH-JhVyyvDUOONO7DA1BSic7B3m
 
-sprite $ServiceDeviceConfigurationLg [20x20/16z] lSt50O0m343HUDb_OXh3uSZ3FnLuP9E8-6Dlt0uDstSRsCOVJUtIr2PLEJQoS6fYXbXjeP13_B4tZgzvPm3q5YmWU9Da9Pg3k7kWsDUftumPt0e
+sprite $ServiceDeviceConfigurationLg [20x20/16z] {
+hOo53SDG4CKE_PJklsyRPd6TVBAiCuiTjvMKH3UIQdVbQrM7Ux_vpD-ShzpTlTipL5SN26Z5v7hjIZJ85XTJbgZCcrnTXAV0pGhbvcBlfdarkj6wDx3D4z3D
+GYkdRXY6JzTdFAIm6S_OS5_K3m
+}
 
 !procedure ServiceDeviceConfiguration($id, $name="", $tech="", $desc="")
   IconElement($id, 'IconElement', 'azure/Item/Intune/ServiceDeviceConfiguration', $name, $tech, $desc)

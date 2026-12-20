@@ -1,12 +1,18 @@
 ' definition of the Item azure/Item/Storage/ServiceStorSimpleDeviceManagers
 
-sprite $ServiceStorSimpleDeviceManagersXs [10x10/16z] LSQ50S0020F1ns7_WUjwIC9FPYgxskrvChHlrJVcnbxRVOITH71nXnK
+sprite $ServiceStorSimpleDeviceManagersXs [10x10/16z] FSU50S1020F0uA7x3zptGuD15LiDCgva3GaOQmcGvLuaapq-DjdoTOpOdmDcfcg2HHJ3-tu
 
-sprite $ServiceStorSimpleDeviceManagersSm [12x12/16z] NSk30G0n50FGLC7-0v_PLtvXqaZsyrkrQ_kNEcrVFT1ja_9EVY4lCEbT-tUVBYTSoXYuLNkxLm
+sprite $ServiceStorSimpleDeviceManagersSm [12x12/16z] NSQ70S0m20D1H9ES_VTDxsS3Rniux02kucYoruUrKjpbanHDKcLIgsrrbZR3fz6P6giobyYkMlC0m2vm__K2
 
-sprite $ServiceStorSimpleDeviceManagersMd [16x16/16z] VSw55S0m20HG_8xz5-whUtvSGJv5LUMvhDM-JApM3SLXFzpDN_36YYHKDRa2xxIxgQhLAvaxTyU-5guJ0FDofZivwPplW9ASnma
+sprite $ServiceStorSimpleDeviceManagersMd [16x16/16z] {
+XOk50KGn24EB9lpz1pxAkRygaVK9JG1-6mtP82-ZO4ZeJ8ahiKVsX-Gv8Yi9OhSv29imiykydqftvmKl5YA2rVHtuQZi_Cnro5e-t-v4eSSh8dkuZwhwPvxy
+2G
+}
 
-sprite $ServiceStorSimpleDeviceManagersLg [20x20/16z] VSk50S0m20J0ns7_XHkfsqKn_11pLrpun3Z4Xewks66oY7ikBkIPQXIS3nhP11hDJUJJd4LZkK4zWTgLrDYMOc3hJ6soYZ3G0HTa3MuUROqskE46tG8
+sprite $ServiceStorSimpleDeviceManagersLg [20x20/16z] {
+XSq73iH024DHCc1ZSly3BsplUUeVIzXl2oInFISaHowxYsIsZlVbohku5CzdDg1yDd_M99rTejoenW1mksXfqDkvNUf8DDsXf68qbMf8Lksogqkgi6tlvk6p
+cxpJsdN1GA3aTi0H4NOiIC9-EG4
+}
 
 !procedure ServiceStorSimpleDeviceManagers($id, $name="", $tech="", $desc="")
   IconElement($id, 'IconElement', 'azure/Item/Storage/ServiceStorSimpleDeviceManagers', $name, $tech, $desc)

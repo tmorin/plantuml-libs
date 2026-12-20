@@ -1,12 +1,15 @@
 ' definition of the Item azure/Item/General/ServiceImage
 
-sprite $ServiceImageXs [10x10/16z] RSY53S103CNGVnJOV-66HRNeoVZhTNW7AtNjamTAsMFhd6SIaMEPL1r6J1y
+sprite $ServiceImageXs [10x10/16z] RSdN5SCW50DGSTII_HUs-BOll8uFYfXB940FTNR8IF4iKMr5hSl_9zvME7Xv
 
-sprite $ServiceImageSm [12x12/16z] TSh90G0n2090NBpwRtXp9o_dfG0gV616iGKclTkte_C9_ktR736GFZRh9CUTcPpwNMW
+sprite $ServiceImageSm [12x12/16z] TSct0G0W30D1O_a5-ozChBbA8JuIwY5bHUEIz4xmo-53wXJ61bNVIiN9O-ouxQmNDp8-5W
 
-sprite $ServiceImageMd [16x16/16z] bSwr0G1120J0nUc_uNUNaybmqClkvbX8hp5Vk-1O-EOTBmbU0ZD7h5J2RRB5Ch4bpad8ueXbi_zpK4752
+sprite $ServiceImageMd [16x16/16z] bSg73SGW44JHsGZqt_1jab0ysv_u1FWOkxd5zCoSsKm1jOdP1T4mtv6HLs6dQmilrwXfnh8g4mscXr5xhxs3cQRFEV5PGs5d4E56UEe7
 
-sprite $ServiceImageLg [20x20/16z] hSb50e0W54NHnozr_mkccw5S-e3RwP5aOqUxCG2t6d8ocGbArefckodIIac5sFGjbHHFJPavqp3XLBKt5saW1kKasHVZs431Zm8
+sprite $ServiceImageLg [20x20/16z] {
+fSg54SD034HHCVJVSFOYApZiRxmtItUIluZ3VUujcF4ohFqTOwU4D3vsSMXnZMdok6996-81x4GoN94jZUMp0AUVO4lO-cLrf0wDZbKDBOfsTGyj2Xb-v3Eb
+Epq
+}
 
 !procedure ServiceImage($id, $name="", $tech="", $desc="")
   IconElement($id, 'IconElement', 'azure/Item/General/ServiceImage', $name, $tech, $desc)

@@ -1,12 +1,15 @@
 ' definition of the Item azure/Item/General/ServiceCostAlerts
 
-sprite $ServiceCostAlertsXs [10x10/16z] JSY50G0m20F1huRz5wuBXyENBkeGPcFMtYI5sOJkEglkdrqiXjS1
+sprite $ServiceCostAlertsXs [10x10/16z] JOk50G112CFGbFqNVfSBBhMFxBheB202g49bTNMIqf7EZhYwdfdcJ75gPwh3Bj9MTW
 
-sprite $ServiceCostAlertsSm [12x12/16z] TSk70O0W40F00D_sdrXZxCfHls4co8AsVqC__sZAvwh3-I2fGNzzzQVGFoWhEIl3yRG
+sprite $ServiceCostAlertsSm [12x12/16z] NSc50O1030F0rCl-2vC-phrKWXUncrYI-_mslOl4wYlBu9KiNcG8_ZwzA_pgcVRqqKln1GJacx8vANvs
 
-sprite $ServiceCostAlertsMd [16x16/16z] ZSVL0SH0203HmUc_uRDaxUloLc3u9qxaHUvvTO3iBIQ-jo9veNwSU-7A4d9h1QcxBt9F-aHUglit6RnvuWq
+sprite $ServiceCostAlertsMd [16x16/16z] XOa73aCn2CKOvJro_mjNZ8wl5ITWMSW5mmCpHDjBKTqfudidm11zTTAS86bY9T2THRfOUHjkgjlPKaKvjpEGsoS7rZekEaIo95-ShHjl
 
-sprite $ServiceCostAlertsLg [20x20/16z] bOY50S102CGEP_-5wzJjyq88_Y8N27P1uGjAPLQD0Qoj9XFVD5zRp10WYwujjEBQF8oeV9q3khP5PB2rhN5hUS7XHGph98eDoyG5IJJH0m
+sprite $ServiceCostAlertsLg [20x20/16z] {
+bSY50SGm34DHMURz1oubnzWVzCEVYRqaZ9bxp2WN4bvGE0bRqyZSdwHGRL1UJ26MDpiA0fgZYsMfm1xDZBnPxKyP00wgtKRKUhQAk5dNfHnF4xmKLS4zu9Qs
+uIKgJhK2
+}
 
 !procedure ServiceCostAlerts($id, $name="", $tech="", $desc="")
   IconElement($id, 'IconElement', 'azure/Item/General/ServiceCostAlerts', $name, $tech, $desc)

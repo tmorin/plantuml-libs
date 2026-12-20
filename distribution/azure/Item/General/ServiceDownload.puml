@@ -1,12 +1,18 @@
 ' definition of the Item azure/Item/General/ServiceDownload
 
-sprite $ServiceDownloadXs [10x10/16z] HSQ50G0W24JHisl_VQLv2doaJUOcO9D6QgrbXGKhqgKw6LJRWTm7ynxd1m
+sprite $ServiceDownloadXs [10x10/16z] 9Kc54G1020BR-_td_R98t17vQAhkglOitVaAGgiKV0ggUEgooDNtrVufI7PVm9krC1EPSUa
 
-sprite $ServiceDownloadSm [12x12/16z] JOg30G0m30I_2lUVjzOLoGC_kLFA-1C8G1mVPEmXSGXdP-RZ8yZfp3BosYTZbtmG3Cm51tSzg_aI3G
+sprite $ServiceDownloadSm [12x12/16z] DOo50G0n20DnUDb_tGfoLI09N8ZoGHKHitjXjbHpUFwePehr1uxWxgSt_uXwEuhPv-JqCzFzt8fm-NuOvFjalcRcjzW
 
-sprite $ServiceDownloadMd [16x16/16z] ROa10W0G2CGw0Ft_lG20WItqHslHpPaDQyZLgJ7jlpLWhCJMjh2w3cXhGdjQc-PGepkwzQBsWQ46CpVvjysDMPeheNW2
+sprite $ServiceDownloadMd [16x16/16z] {
+HSt50S0m34DHcGFxxzkev1Vy9-EXYfUHP_hzWPJopUIj9HAWJ50yxL4LtcsZQbWtT0n5zpFlQmq8pWvzMi8zU8ITegfoy4b1KCrPGNZutkVRSkz4ytruP_WH
+ply5
+}
 
-sprite $ServiceDownloadLg [20x20/16z] VSe73aCn28DXEs6ftF-yRmMwsqyB_HZ_g0gQnMBM5-6idzNkRFZHIBeh-RBpYxqqTkhMIxotuNXfXYBoQBFeKvEYSpNYrTdY7L5kcOdoh-N1y2Bo97ZGQ3Zj
+sprite $ServiceDownloadLg [20x20/16z] {
+NSm54i0W44FHh8GixVtFMrVUMEOZk9bXvAqvRbNQb4YTgm2Dz_GsQMWHb1ZnRQw3F-s9FlvNzV_FzkZ7k9iJ5_hJHB8radeQx84Zz3p4vXZiGFBGDpmaRdsU
+9WosD0_9z-Q_KlD1dnePXmpiLW
+}
 
 !procedure ServiceDownload($id, $name="", $tech="", $desc="")
   IconElement($id, 'IconElement', 'azure/Item/General/ServiceDownload', $name, $tech, $desc)

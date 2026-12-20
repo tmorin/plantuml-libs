@@ -1,12 +1,15 @@
 ' definition of the Item azure/Item/Other/ServiceDefenderPlc
 
-sprite $ServiceDefenderPlcXs [10x10/16z] TSR10K103011i0lwh_SkoGkOrumg9NAc1UUbDkDkRVkRXDl2Yb3Z97G
+sprite $ServiceDefenderPlcXs [10x10/16z] 7Sd10SGW44BHtMJuZ6h_zGPz9m1m1rKKUwtThx1NjEJPDmrvz7cJ6BHjaYOwxeRXfB0L2RgfFW
 
-sprite $ServiceDefenderPlcSm [12x12/16z] VSY53S0m40J1qDqR-g_NZy8aNj5eJrh8J38zki7q0qhFBp2FyjoPXFVXQN1xoD8JdW8
+sprite $ServiceDefenderPlcSm [12x12/16z] 9Kg50GGn27k9KDb_tYDSMY0coLMsIOZOzpG0Dbzd-9_Qtg5RHlCrl5Pu-lTukAlXbpF0yA8Qz8RAj6NanokdnU4E9nu
 
-sprite $ServiceDefenderPlcMd [16x16/16z] dSwr5G0n30HHex3_Uetxb1vCzetATEeTRR3VwBZM3lVQbbi9jssFyzoFEMpwop7FQujrfslKSGHaxp0oU08
+sprite $ServiceDefenderPlcMd [16x16/16z] RSc5SGD04C30m4dtr7-xYVrWrk2EKCtq6X0AjSyQ0H9n7B-1UDodI_UOGZousVEZsxXozEDIP-MOLR2jhBhRASByMPMQDg0Qpb1MswsnMqwNuXy
 
-sprite $ServiceDefenderPlcLg [20x20/16z] jSy52iH038LXblY--vztN88LQt_y6yrFPtBZAR4RQuCCEsNkHYB9X8Of9wDX0RbcnDCqcUCRoxEzPN09R5kPojfyJTIN9Fj3vM5V1G
+sprite $ServiceDefenderPlcLg [20x20/16z] {
+TSe7YaL1449HeDLAR__hdQBfC3zTeWUf4rUOotCtKG8GJwqmmBR1uRLAOBHrYBg_QPMyHXdQyiLwVLYq_Vuzd-OPgsCIJzUwJtlxrVoPQBg_KEyIoziYqBOY
+nTMX2BwRClcEbBZ27m
+}
 
 !procedure ServiceDefenderPlc($id, $name="", $tech="", $desc="")
   IconElement($id, 'IconElement', 'azure/Item/Other/ServiceDefenderPlc', $name, $tech, $desc)

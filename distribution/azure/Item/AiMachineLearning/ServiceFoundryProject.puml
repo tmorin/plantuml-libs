@@ -1,12 +1,15 @@
 ' definition of the Item azure/Item/AiMachineLearning/ServiceFoundryProject
 
-sprite $ServiceFoundryProjectXs [10x10/16z] NSR50G0X40ImMPV--pqN8A_WOzqTrw8FTd8x_SEv0npmXnoB28q5-BK3
+sprite $ServiceFoundryProjectXs [10x10/16z] FSQ50S0W40F0IdJ_WQl0lIJRKh7yMfAQ4yxtIthQIRr0p6RW2LiWFUZxst83
 
-sprite $ServiceFoundryProjectSm [12x12/16z] NSY30G1H203GhFttFNw_7ApeqLOFeYhzztoOVluXSwV_i9SOMVCyu9t-G7VpXfdy18iR
+sprite $ServiceFoundryProjectSm [12x12/16z] JSU50S0m44BH2F0h-yzRbxnJoW3BjFjV9gPrLZy5Y0TgEdCErXbkIk_VZvgF2zWet6BVh_Dn6Um
 
-sprite $ServiceFoundryProjectMd [16x16/16z] XSU30G0n343HMFllUpRQLoGVEhmY8iiUNRhnNEZETF5iOjXwnGPe9p43uRDnQblQbzQfYPQUqVJGJyXC_iqU3GyZ
+sprite $ServiceFoundryProjectMd [16x16/16z] NSU50S0m20J01buY-yzRzqD_-edSb3kFca0RkdBhhRNUpPDtuWyItEbOYRA_EYGP0LsOGc5UqO2lx6rIPk3uLuGD-gO4u4FzYOoNZEbd0G
 
-sprite $ServiceFoundryProjectLg [20x20/16z] bSZ50KDH30CmX-o-xBzlcJ_hAEnK_I1yg77JFUphdaxrfl7mLSNwc5owv_zvELxt54NFI7u3QI3u9Olq-3tZr-aX97cclYGbcNuW8hnq47mACou
+sprite $ServiceFoundryProjectLg [20x20/16z] {
+ZSY50KD120FGQo3XPFzz-ztjuQIFSisTqfHMfQ0JjHQilzewtOiBnOINd2V0pyN1FCm5ICC-8KG3N1lkuiy8RK1IeaoBe4Nt0nZgH4TXx3geM0bTSy-nPRru
+b4yYVVG7
+}
 
 !procedure ServiceFoundryProject($id, $name="", $tech="", $desc="")
   IconElement($id, 'IconElement', 'azure/Item/AiMachineLearning/ServiceFoundryProject', $name, $tech, $desc)

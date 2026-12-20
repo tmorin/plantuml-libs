@@ -1,12 +1,15 @@
 ' definition of the Item azure/Item/General/ServiceJourneyHub
 
-sprite $ServiceJourneyHubXs [10x10/16z] NOk30G1024LpxR_mcRsC3nSTcDdJCNChRUYTkxSXTGCGaTj5HE-QAWOL
+sprite $ServiceJourneyHubXs [10x10/16z] HKm50e10308MpFy_sDPR1m3o2WceqXasaC5kLGCX-fs2jdfDDqxVbDTatoepcksJFUC
 
-sprite $ServiceJourneyHubSm [12x12/16z] TSY54S0030B0AB3_mdMNw1zshUwUDu2uEJCDW7UVtdEIloR3gkhfs2qffh7gdZsjZm
+sprite $ServiceJourneyHubSm [12x12/16z] PKw50G112CAM_GV-pZkx1I9uDC8rGgCASBSzzap0JBHABMAFTO-l-XpN7liLNtUwvpZ2ZBJe1l1YM04
 
-sprite $ServiceJourneyHubMd [16x16/16z] XOg50G0X30EJ-luBlxl08Mq4J-ZkjEb3JAnQMbfLuVFg4orzxMVcHREbpMpLER5gYPwkgfUk-GD80Y82pjy8
+sprite $ServiceJourneyHubMd [16x16/16z] ZSg52GG144FHuIRMVyFdw_gnF4YjQv854YKPI-jZ07C_klipMIGN5ZNPNFnjtR3vDe2VxOzxryd2JlnsFYRvS_BngXS
 
-sprite $ServiceJourneyHubLg [20x20/16z] hSk54S0W44JHZzD_nM5dH-B-q3DsfI6IX3mae0Y-gpp89S5HaUlSQhR9xpdVaELJhijkpZSKMUJsJ
+sprite $ServiceJourneyHubLg [20x20/16z] {
+XOw50O1030ER-luJ4zpXqB-gF05t3q7m3MH4GaI30FCxYLvSPPREjJvNRNam8bF658dDwURoviYF8_hajbse_Ehyv6hVMRkgwUhk-jdrcmlte2Dqn9OyGMSs
+fATTdXW
+}
 
 !procedure ServiceJourneyHub($id, $name="", $tech="", $desc="")
   IconElement($id, 'IconElement', 'azure/Item/General/ServiceJourneyHub', $name, $tech, $desc)

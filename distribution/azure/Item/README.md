@@ -1,6 +1,6 @@
 # Item
 
-The module contains 708 items.
+The module contains 715 items.
 
 - [AiMachineLearning](#family-aimachinelearning)
 - [Analytics](#family-analytics)
@@ -664,14 +664,22 @@ The module contains 708 items.
 ## NewIcons
 | |Name|
 |:---:|---|
+| ![illustration of azure/Item/NewIcons/ServiceAcaSandboxes](../../azure/Item/NewIcons/ServiceAcaSandboxes.png) | [azure/Item/NewIcons/ServiceAcaSandboxes](../../azure/Item/NewIcons/ServiceAcaSandboxes.md) |
 | ![illustration of azure/Item/NewIcons/ServiceAgenticWebApps](../../azure/Item/NewIcons/ServiceAgenticWebApps.png) | [azure/Item/NewIcons/ServiceAgenticWebApps](../../azure/Item/NewIcons/ServiceAgenticWebApps.md) |
 | ![illustration of azure/Item/NewIcons/ServiceAiGateway](../../azure/Item/NewIcons/ServiceAiGateway.png) | [azure/Item/NewIcons/ServiceAiGateway](../../azure/Item/NewIcons/ServiceAiGateway.md) |
+| ![illustration of azure/Item/NewIcons/ServiceAiManager](../../azure/Item/NewIcons/ServiceAiManager.png) | [azure/Item/NewIcons/ServiceAiManager](../../azure/Item/NewIcons/ServiceAiManager.md) |
+| ![illustration of azure/Item/NewIcons/ServiceAppServiceBuilder](../../azure/Item/NewIcons/ServiceAppServiceBuilder.png) | [azure/Item/NewIcons/ServiceAppServiceBuilder](../../azure/Item/NewIcons/ServiceAppServiceBuilder.md) |
 | ![illustration of azure/Item/NewIcons/ServiceAzureAccessPoint](../../azure/Item/NewIcons/ServiceAzureAccessPoint.png) | [azure/Item/NewIcons/ServiceAzureAccessPoint](../../azure/Item/NewIcons/ServiceAzureAccessPoint.md) |
+| ![illustration of azure/Item/NewIcons/ServiceAzureConfidentialCleanRooms](../../azure/Item/NewIcons/ServiceAzureConfidentialCleanRooms.png) | [azure/Item/NewIcons/ServiceAzureConfidentialCleanRooms](../../azure/Item/NewIcons/ServiceAzureConfidentialCleanRooms.md) |
 | ![illustration of azure/Item/NewIcons/ServiceAzureDataSharing](../../azure/Item/NewIcons/ServiceAzureDataSharing.png) | [azure/Item/NewIcons/ServiceAzureDataSharing](../../azure/Item/NewIcons/ServiceAzureDataSharing.md) |
 | ![illustration of azure/Item/NewIcons/ServiceAzureDataTransfer](../../azure/Item/NewIcons/ServiceAzureDataTransfer.png) | [azure/Item/NewIcons/ServiceAzureDataTransfer](../../azure/Item/NewIcons/ServiceAzureDataTransfer.md) |
+| ![illustration of azure/Item/NewIcons/ServiceAzureDeviceRegistry](../../azure/Item/NewIcons/ServiceAzureDeviceRegistry.png) | [azure/Item/NewIcons/ServiceAzureDeviceRegistry](../../azure/Item/NewIcons/ServiceAzureDeviceRegistry.md) |
+| ![illustration of azure/Item/NewIcons/ServiceAzureEncryptedTransport](../../azure/Item/NewIcons/ServiceAzureEncryptedTransport.png) | [azure/Item/NewIcons/ServiceAzureEncryptedTransport](../../azure/Item/NewIcons/ServiceAzureEncryptedTransport.md) |
+| ![illustration of azure/Item/NewIcons/ServiceAzureHorizonDb](../../azure/Item/NewIcons/ServiceAzureHorizonDb.png) | [azure/Item/NewIcons/ServiceAzureHorizonDb](../../azure/Item/NewIcons/ServiceAzureHorizonDb.md) |
 | ![illustration of azure/Item/NewIcons/ServiceDDoSCustomPolicy](../../azure/Item/NewIcons/ServiceDDoSCustomPolicy.png) | [azure/Item/NewIcons/ServiceDDoSCustomPolicy](../../azure/Item/NewIcons/ServiceDDoSCustomPolicy.md) |
 | ![illustration of azure/Item/NewIcons/ServiceDisconnectedOperations](../../azure/Item/NewIcons/ServiceDisconnectedOperations.png) | [azure/Item/NewIcons/ServiceDisconnectedOperations](../../azure/Item/NewIcons/ServiceDisconnectedOperations.md) |
 | ![illustration of azure/Item/NewIcons/ServiceLandingZone](../../azure/Item/NewIcons/ServiceLandingZone.png) | [azure/Item/NewIcons/ServiceLandingZone](../../azure/Item/NewIcons/ServiceLandingZone.md) |
+| ![illustration of azure/Item/NewIcons/ServiceMicrosoftDiscovery](../../azure/Item/NewIcons/ServiceMicrosoftDiscovery.png) | [azure/Item/NewIcons/ServiceMicrosoftDiscovery](../../azure/Item/NewIcons/ServiceMicrosoftDiscovery.md) |
 | ![illustration of azure/Item/NewIcons/ServiceResiliency](../../azure/Item/NewIcons/ServiceResiliency.png) | [azure/Item/NewIcons/ServiceResiliency](../../azure/Item/NewIcons/ServiceResiliency.md) |
 | ![illustration of azure/Item/NewIcons/ServiceServiceGroupRelationships](../../azure/Item/NewIcons/ServiceServiceGroupRelationships.png) | [azure/Item/NewIcons/ServiceServiceGroupRelationships](../../azure/Item/NewIcons/ServiceServiceGroupRelationships.md) |
 | ![illustration of azure/Item/NewIcons/ServiceToolchainOrchestrator](../../azure/Item/NewIcons/ServiceToolchainOrchestrator.png) | [azure/Item/NewIcons/ServiceToolchainOrchestrator](../../azure/Item/NewIcons/ServiceToolchainOrchestrator.md) |
@@ -779,7 +787,6 @@ The module contains 708 items.
 | ![illustration of azure/Item/Other/ServiceManagedInstanceApacheCassandra](../../azure/Item/Other/ServiceManagedInstanceApacheCassandra.png) | [azure/Item/Other/ServiceManagedInstanceApacheCassandra](../../azure/Item/Other/ServiceManagedInstanceApacheCassandra.md) |
 | ![illustration of azure/Item/Other/ServiceMedTechService](../../azure/Item/Other/ServiceMedTechService.png) | [azure/Item/Other/ServiceMedTechService](../../azure/Item/Other/ServiceMedTechService.md) |
 | ![illustration of azure/Item/Other/ServiceMicrosoftDevBox](../../azure/Item/Other/ServiceMicrosoftDevBox.png) | [azure/Item/Other/ServiceMicrosoftDevBox](../../azure/Item/Other/ServiceMicrosoftDevBox.md) |
-| ![illustration of azure/Item/Other/ServiceMicrosoftDiscovery](../../azure/Item/Other/ServiceMicrosoftDiscovery.png) | [azure/Item/Other/ServiceMicrosoftDiscovery](../../azure/Item/Other/ServiceMicrosoftDiscovery.md) |
 | ![illustration of azure/Item/Other/ServiceMissionLandingZone](../../azure/Item/Other/ServiceMissionLandingZone.png) | [azure/Item/Other/ServiceMissionLandingZone](../../azure/Item/Other/ServiceMissionLandingZone.md) |
 | ![illustration of azure/Item/Other/ServiceMobileNetworks](../../azure/Item/Other/ServiceMobileNetworks.png) | [azure/Item/Other/ServiceMobileNetworks](../../azure/Item/Other/ServiceMobileNetworks.md) |
 | ![illustration of azure/Item/Other/ServiceModularDataCenter](../../azure/Item/Other/ServiceModularDataCenter.png) | [azure/Item/Other/ServiceModularDataCenter](../../azure/Item/Other/ServiceModularDataCenter.md) |

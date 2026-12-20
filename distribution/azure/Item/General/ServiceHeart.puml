@@ -1,12 +1,15 @@
 ' definition of the Item azure/Item/General/ServiceHeart
 
-sprite $ServiceHeartXs [10x10/16z] Oq02N5mi39nSN4064700CIUG1GLOMCmCC2P8CpS8GCm1CQ200qG
+sprite $ServiceHeartXs [10x10/16z] LSZ50G0n44BH7yz0__MkwxiWl9gKizH8ri6fw5Boyp5zb07OMp6RvArpYidF2W
 
-sprite $ServiceHeartSm [12x12/16z] NSg50S0W40J1ZG97__NYFiWhExd-FKee7neicfRSOMORvdhY2r7Cj1I6GmG
+sprite $ServiceHeartSm [12x12/16z] NOS50a0X5C9cAzp_lB_JlM3m9VJHONi1XgJUjpS8sikk2b4F4TzggBwq09UA7VjH6FRWfbLcLW
 
-sprite $ServiceHeartMd [16x16/16z] XSg50G0n20J1ZIFzr_lkEb7W-5Lia10RCB19dX_c_WRi9DrglUIvrd8gJu7CtF1PWsEZiD6XJ1mKvraF
+sprite $ServiceHeartMd [16x16/16z] RSU50KGX30JHmSak_RTxBjyUaWndjRK4gRKAa2p9wJEWAoBqkg4EeOq0xPnxRdD0zZ-TWU5VTfv-6Rp9ily9qv87VtsjnbR9NBi3
 
-sprite $ServiceHeartLg [20x20/16z] ZSs30S0m443H7sl_USkuV6ME_AVZHWCXRW0myQ2FK0x6pETl01bdOAunt2Kci9SOY6iCvf3YKXY0UGl0r2t9OYeqLSWXGSSV8KOcfS25vyqA
+sprite $ServiceHeartLg [20x20/16z] {
+bSk50GCW34JHZvCxzb-txjw7ndWZfVJu2KckK2qf3bafTboAOqS2Ya8xeVDROEZ1WD23-I8NBsOxLEkE2s3TOwVS9PtPwxv9DOv2ye4yEGlhCGLZdpmFdhLb
+hygzl9puqnO
+}
 
 !procedure ServiceHeart($id, $name="", $tech="", $desc="")
   IconElement($id, 'IconElement', 'azure/Item/General/ServiceHeart', $name, $tech, $desc)

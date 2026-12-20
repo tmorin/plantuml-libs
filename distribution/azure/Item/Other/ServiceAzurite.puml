@@ -1,12 +1,15 @@
 ' definition of the Item azure/Item/Other/ServiceAzurite
 
-sprite $ServiceAzuriteXs [10x10/16z] HSR50G11202nMHpwx_TSyWhoO9hB42_oHRtkXHtwP2TE_nnNlNVQ0G
+sprite $ServiceAzuriteXs [10x10/16z] JSR70S0W30GmT_ls7pYXWrwgyCOo265ZIRdui-h6q9HrrPcsKMTovgQ-rlm
 
-sprite $ServiceAzuriteSm [12x12/16z] LSP50S1040ImMGR_Viizo2lW0TruIQCcnBGzf--kjthe8x_BTJpCoCo-Yn7fTx-T
+sprite $ServiceAzuriteSm [12x12/16z] DSU15G0n10DG1qZt7_WU-2sI31yGUixIO1HvX2AyddjKBfcHGjcgwsPjhq2byjTKn4ofgLIZPcQgczMg_G
 
-sprite $ServiceAzuriteMd [16x16/16z] PSUr0G0W4C30TsJ_VN7dgWJe112ZB1QvF2rQtbyOt8MUv-_zPRz95mRvdjiJTxNgmw3AhCNnYeZxk_LYNGO
+sprite $ServiceAzuriteMd [16x16/16z] LSg53G0n40F1O-g_tuTmHhYM_G9GYOiNGAOj-VLtYg7ztMrhVGY0kEpk1rmjGtOXtBkwLEe33F8DghfRI3wwMvM8LwkfcjbgrdRd5m
 
-sprite $ServiceAzuriteLg [20x20/16z] ZSl50K0X30FGGBtxx_lTbNUCe5uK83Fjm3F7B710SvPnD6Pw0zXDU-OtVvdoAZRSd1MQCsnu2A-PY1IMqJ432msEsOW7r-pohRhg0G
+sprite $ServiceAzuriteLg [20x20/16z] {
+ZSg74KGX30DHsKW6t7-_b-_dm9kyir4t2j0poaBB0389cw2-MzyI41kLGDqORWBQrgeTVIpywN-DapvX-Ozj8jelOaBHg6rprmSceejcncLx8xdwGeeFJ9m_
+_WG
+}
 
 !procedure ServiceAzurite($id, $name="", $tech="", $desc="")
   IconElement($id, 'IconElement', 'azure/Item/Other/ServiceAzurite', $name, $tech, $desc)

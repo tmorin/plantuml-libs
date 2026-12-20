@@ -1,12 +1,15 @@
 ' definition of the Item azure/Item/General/ServiceTemplates
 
-sprite $ServiceTemplatesXs [10x10/16z] Oq00DX312MTnWPZiO1Q8oGvNny70mCB6mWnXiGBPO1OCS6Ao
+sprite $ServiceTemplatesXs [10x10/16z] JOc74G0X20JXIF_QVx_EJj9Lu8A55670da89jP71z0W5dF1Gf8HnYBVDgo91TW
 
-sprite $ServiceTemplatesSm [12x12/16z] NSU50G0X30F0r6N_VTy5g5umbbmt1tSEFiBhYF3RTpmj1Z-Sbq4WlNtNQNrTYzygx
+sprite $ServiceTemplatesSm [12x12/16z] LSh50S0034BH2DJstxVow--K056zgu1YDvYxkHT_RXxkL3lP8xcxgzN5NGNkmE-k25ztxxSkpjW
 
-sprite $ServiceTemplatesMd [16x16/16z] ZSq50e1020J0HPh__zVkNhqOhd29wPXSh1XJSV9IM3mMDdjc-ixKHpUFaV4zS6DzhmITJTfJUB6oae9NBvdiFxqSpLs03W
+sprite $ServiceTemplatesMd [16x16/16z] RSe55eGm34NHB_NzxnTD67rGkJa5T8T8vY6sbYREoef1lAmh1e_dFGYxZpvAEAj_RC55igt7AkTVqZmIGBJRsMr_ML-kLDOFivQi6jW1
 
-sprite $ServiceTemplatesLg [20x20/16z] bSs50KGX30FGK6_tt_VqknFyOJYCZV65ZPF80wiuiCe36q_wQ5wVvDh4lf7H5Zao_JqDC4p8I1elJJ_5H1QcdsfGWStsI_kLqVP_vBrPZtckmi0R
+sprite $ServiceTemplatesLg [20x20/16z] {
+fSi73iGW34HHspCOyFtlcvuCqghlfpy9CtyprNcNAMlFYUe_nlcXh8JvsOioZ3bdfUn2WaX_JL7chxNhrgzV3aOBoEX0M0FvMS0PO8JBrcGgmux67rPS6vU1
+M3ja1m
+}
 
 !procedure ServiceTemplates($id, $name="", $tech="", $desc="")
   IconElement($id, 'IconElement', 'azure/Item/General/ServiceTemplates', $name, $tech, $desc)

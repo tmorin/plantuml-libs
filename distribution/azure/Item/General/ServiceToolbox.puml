@@ -1,12 +1,15 @@
 ' definition of the Item azure/Item/General/ServiceToolbox
 
-sprite $ServiceToolboxXs [10x10/16z] JSQ50G0W24JHiyZzvxNhAV3nAyEgFNI0Zr7kFaeM9kISHn51imwzw6W
+sprite $ServiceToolboxXs [10x10/16z] JSA55G1H20Cm7DhzzpsNdnTPwLLKtLJDLRCVQU5niUWUShh3g-VKSHWCkgBGE4tAPmS
 
-sprite $ServiceToolboxSm [12x12/16z] RSY54S0m30J1DuFwxpVt0-4rw4PwgVQtHEEfNrGk6eY80KtilUSSNRME2T9TbxdvAT0t1m
+sprite $ServiceToolboxSm [12x12/16z] LSQ95GGX20HHXLwgUUOVxrvpVmLgF4NCEMFh_ArVPvrI78aYC_NrFI53hzM04jlTzg-bya-LnAlwXsyt-0SqRZu
 
-sprite $ServiceToolboxMd [16x16/16z] ZSm53i0W3030XjJx__SErzXk0bNu0rD5AqxjtsCi22kkF-0Ro0tIhTUZy5xNgiNbB369BdKV8iwKZ1Z5cXQN0steyGKU6G
+sprite $ServiceToolboxMd [16x16/16z] RSk50S0m20J0mCD3wFxprhszADR-wEeC8MqcEEFRetIUd8fuWD9lg887GKP43hFr0-IYLzNyBFFEo5sGK3Fpx6jC1a0_uauILlE_DZt2n1walKm
 
-sprite $ServiceToolboxLg [20x20/16z] bSg54O0m343HL6B7_lFYKBS7jN-19VY9stjsch-Glxod1IfWjN41mHRSEoVRvRdJspHjac0Y0kynplIqIpn6W5T2VJrDbRpNtzjIV3Qad8MA0m
+sprite $ServiceToolboxLg [20x20/16z] {
+bSq50WCX30H0ih65_l-_FQokSqgq_4DS1ySrXlslpp6PCGcFEnw2Z0S9v1E8FH7HoVhTGGNChfqEBJi299DPPumSiKZU6dlT_2QSAtQ8kij6B7gGTPbrZHbU
+jru8RGzOjSYJyieP
+}
 
 !procedure ServiceToolbox($id, $name="", $tech="", $desc="")
   IconElement($id, 'IconElement', 'azure/Item/General/ServiceToolbox', $name, $tech, $desc)
