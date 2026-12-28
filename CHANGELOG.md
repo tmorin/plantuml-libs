@@ -2,6 +2,13 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+## [19.2.0](https://github.com/tmorin/plantuml-libs/compare/v19.1.0...v19.2.0) (2026-12-28)
+
+
+### Features
+
+* **simpleicons:** update icons to 16.42.0 ([2b18a49](https://github.com/tmorin/plantuml-libs/commit/2b18a494226b1e0c81d3fc435409236ad62c243e)), closes [#109](https://github.com/tmorin/plantuml-libs/issues/109)
+
 ## [19.1.0](https://github.com/tmorin/plantuml-libs/compare/v19.0.1...v19.1.0) (2026-12-20)
 
 
