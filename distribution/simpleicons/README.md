@@ -41,7 +41,7 @@ The package provides 27 modules.
 - [simpleicons/P](../simpleicons/P/README.md) with 238 items
 - [simpleicons/Q](../simpleicons/Q/README.md) with 40 items
 - [simpleicons/R](../simpleicons/R/README.md) with 166 items
-- [simpleicons/S](../simpleicons/S/README.md) with 315 items
+- [simpleicons/S](../simpleicons/S/README.md) with 317 items
 - [simpleicons/T](../simpleicons/T/README.md) with 205 items
 - [simpleicons/U](../simpleicons/U/README.md) with 52 items
 - [simpleicons/V](../simpleicons/V/README.md) with 87 items

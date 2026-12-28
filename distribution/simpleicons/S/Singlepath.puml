@@ -1,0 +1,19 @@
+' definition of the Item simpleicons/S/Singlepath
+
+sprite $SinglepathXs [10x10/16z] 7Sl50G0m3090wfR0_jFMxXC5Nn69h2U1GTvwuogAoW12BHcIkzl0DUos4dAfuOxvlfN56t458kd985Nm7G
+
+sprite $SinglepathSm [12x12/16z] 9Ss54S003090g4iA-s_Ro9_bOc3Gje0puWi9Y_5aPvgcHJ2RYTaf2mc4cswaMsu1a0kAJAUbZgkkJdkGJId3ufmcCNu
+
+sprite $SinglepathMd [16x16/16z] {
+HSq15W0H20JG0GJC_M-xmTi-01L-aMe0yFcOp6aGg7mcaAYTTix48AFpthjEBX9pts-k596utqk8AdXiWIP19Pg0pT__XHo88gKuR2VrAT9FmRZVcVUz9THk
+vmfmfCoP3mzWK4NyFW
+}
+
+sprite $SinglepathLg [20x20/16z] {
+VS_L0O0m34NHLnpQvEu_BUvsFkFHMSSaQX8MERWvZ972s9WaHwhW4ZCKW7jT3THPFigARLupPnUHIJV5N3S5u5sSTMsn18qp-maMxTRhGA4RX-PuUs5JR3sp
+MAwU7n1-tnA4tMALxdLMIDkyF2mkRvyD
+}
+
+!procedure Singlepath($id, $name="", $tech="", $desc="")
+  IconElement($id, 'IconElement', 'simpleicons/S/Singlepath', $name, $tech, $desc)
+!endprocedure

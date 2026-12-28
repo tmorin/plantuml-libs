@@ -1,6 +1,6 @@
 # S
 
-The module contains 315 items.
+The module contains 317 items.
 
 
 
@@ -112,12 +112,14 @@ The module contains 315 items.
 | ![illustration of simpleicons/S/Simpleanalytics](../../simpleicons/S/Simpleanalytics.png) | [simpleicons/S/Simpleanalytics](../../simpleicons/S/Simpleanalytics.md) |
 | ![illustration of simpleicons/S/Simpleicons](../../simpleicons/S/Simpleicons.png) | [simpleicons/S/Simpleicons](../../simpleicons/S/Simpleicons.md) |
 | ![illustration of simpleicons/S/Simpleiconscdn](../../simpleicons/S/Simpleiconscdn.png) | [simpleicons/S/Simpleiconscdn](../../simpleicons/S/Simpleiconscdn.md) |
+| ![illustration of simpleicons/S/Simpleiconsstandard](../../simpleicons/S/Simpleiconsstandard.png) | [simpleicons/S/Simpleiconsstandard](../../simpleicons/S/Simpleiconsstandard.md) |
 | ![illustration of simpleicons/S/Simplelocalize](../../simpleicons/S/Simplelocalize.png) | [simpleicons/S/Simplelocalize](../../simpleicons/S/Simplelocalize.md) |
 | ![illustration of simpleicons/S/Simplelogin](../../simpleicons/S/Simplelogin.png) | [simpleicons/S/Simplelogin](../../simpleicons/S/Simplelogin.md) |
 | ![illustration of simpleicons/S/Simplenote](../../simpleicons/S/Simplenote.png) | [simpleicons/S/Simplenote](../../simpleicons/S/Simplenote.md) |
 | ![illustration of simpleicons/S/Simplex](../../simpleicons/S/Simplex.png) | [simpleicons/S/Simplex](../../simpleicons/S/Simplex.md) |
 | ![illustration of simpleicons/S/Sinaweibo](../../simpleicons/S/Sinaweibo.png) | [simpleicons/S/Sinaweibo](../../simpleicons/S/Sinaweibo.md) |
 | ![illustration of simpleicons/S/Singaporeairlines](../../simpleicons/S/Singaporeairlines.png) | [simpleicons/S/Singaporeairlines](../../simpleicons/S/Singaporeairlines.md) |
+| ![illustration of simpleicons/S/Singlepath](../../simpleicons/S/Singlepath.png) | [simpleicons/S/Singlepath](../../simpleicons/S/Singlepath.md) |
 | ![illustration of simpleicons/S/Singlestore](../../simpleicons/S/Singlestore.png) | [simpleicons/S/Singlestore](../../simpleicons/S/Singlestore.md) |
 | ![illustration of simpleicons/S/Sitecore](../../simpleicons/S/Sitecore.png) | [simpleicons/S/Sitecore](../../simpleicons/S/Sitecore.md) |
 | ![illustration of simpleicons/S/Sitepoint](../../simpleicons/S/Sitepoint.png) | [simpleicons/S/Sitepoint](../../simpleicons/S/Sitepoint.md) |
